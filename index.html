@@ -20,8 +20,8 @@
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;600;700&family=Source+Serif+4:opsz,wght@8..60,600;8..60,650&display=swap" rel="stylesheet" />
-    <script type="module" crossorigin src="/assets/index-DfCLtLFA.js"></script>
-    <link rel="stylesheet" crossorigin href="/assets/index-stZ3uMec.css">
+    <script type="module" crossorigin src="/assets/index-BztlhgUD.js"></script>
+    <link rel="stylesheet" crossorigin href="/assets/index-AFCMmQgF.css">
   </head>
   <body>
     <a class="skip" href="#main">Skip to content</a>
@@ -45,6 +45,8 @@
         <a href="#farmers">Farmers</a>
         <a href="#food">What we eat</a>
         <a href="#plan">Model and transition</a>
+        <a href="#sources">Sources and data</a>
+        <a href="#help">How you can help</a>
       </nav>
     </header>
 
@@ -526,7 +528,7 @@
           <div class="downloads" id="downloads"></div>
 
           <h3>Sources</h3>
-          <p class="note">Every model table on this page is read from the verified CSV files. Where an earlier draft used a different figure, the CSV value is the one shown. Regional map allocations stay on the Central scenario.</p>
+          <p class="note">Every model table on this page is read from the verified CSV files. Where an earlier draft used a different figure, the CSV value is the one shown. Regional map allocations stay on the Central scenario. The full catalog is in <a href="#sources">Sources and data</a>.</p>
           <div class="sources eu-only">
             <a href="https://ec.europa.eu/eurostat/web/products-eurostat-news/w/ddn-20240521-2">Eurostat livestock, 2023</a>
             <a href="https://www.who.int/europe/publications/i/item/9789289057738">WHO European obesity report, 2022</a>
@@ -544,6 +546,92 @@
           </div>
         </div>
       </section>
+
+      <section id="sources">
+        <div class="wrap">
+          <h2>Sources and data</h2>
+          <p>These are the statistical tables, research notes, farm practice sources and tools behind the Europe and USA models, plus further reading. Search by name, author or topic. Filter by category, or by whether a source was used in the model.</p>
+          <p class="note">The catalog holds 144 verified sources. A source marked Used in model fed a figure, a map or a check on this page. Further reading is listed so you can follow the same trail.</p>
+          <div class="source-toolbar">
+            <label class="source-search-label" for="source-search">Search sources</label>
+            <input id="source-search" type="search" placeholder="Name, author, organization or topic" autocomplete="off" />
+            <div class="source-filters" role="group" aria-label="Source filters">
+              <button class="btn" type="button" data-source-filter="all" aria-pressed="true">All</button>
+              <button class="btn" type="button" data-source-filter="used" aria-pressed="false">Used in our model</button>
+              <button class="btn" type="button" data-source-filter="further" aria-pressed="false">Further reading</button>
+              <button class="btn" type="button" data-source-filter="statistical_data_europe" aria-pressed="false">Europe and Ukraine data</button>
+              <button class="btn" type="button" data-source-filter="statistical_data_usa" aria-pressed="false">USA data</button>
+              <button class="btn" type="button" data-source-filter="global_and_scientific_benchmarks" aria-pressed="false">Global and scientific benchmarks</button>
+              <button class="btn" type="button" data-source-filter="regenerative_agronomy_practitioners" aria-pressed="false">Regenerative agronomy practitioners</button>
+              <button class="btn" type="button" data-source-filter="australian_soil_research" aria-pressed="false">Australian soil hubs</button>
+              <button class="btn" type="button" data-source-filter="ai_and_knowledge_tools" aria-pressed="false">AI and knowledge tools</button>
+            </div>
+            <p class="note" id="source-count" aria-live="polite"></p>
+            <p><a id="source-download" href="/data/sources-catalog.json" download>Download the full JSON catalog</a></p>
+          </div>
+          <div class="source-list" id="source-list"></div>
+        </div>
+      </section>
+
+      <section id="help">
+        <div class="wrap">
+          <h2>How you can help</h2>
+          <p>If a number, a local fact or a missing feature looks wrong, tell me. You can point at the part of the page you mean, or write a note in the form below.</p>
+          <p><button class="btn" type="button" id="help-point">Point at something</button></p>
+
+          <h3 id="about">About me</h3>
+          <p>I am a serial entrepreneur, trained as a regenerative agronomist through Nicole Masters' <a href="https://www.integritysoils.com/pages/create">CREATE program</a>, and I have spent over ten years building and advising regenerative food businesses.</p>
+          <p>Based on my own experience and the work of <a href="https://www.advancingecoag.com/">AEA</a> (John Kempf), <a href="https://understandingag.com/">Understanding Ag</a> (Gabe Brown), and <a href="https://www.integritysoils.com/pages/founder-nicole-masters">Nicole Masters</a>, I built an adversarial agent network to model Europe and the US. We used European and US statistical data, regenerative practices I have seen work in the field, and existing research to model production efficiencies, land usage, and transition programs, and turned them into interactive models.</p>
+          <p>The inherent shortcomings are a lack of local context and certainly some silly outcomes I have not had time to prune in detail myself.</p>
+          <p>Please leave messages here on corrections, improvements, or feature requests. You can point directly at any section, chart, or number on the page. I will make sure every message gets a reply, and I will do my best to incorporate what you flag.</p>
+
+          <h3 id="leave-note">Leave a note</h3>
+          <p class="note">Choose a type, write the message, and send it as a public GitHub issue or by email. Email needs no account. If your mail app does not open, copy the formatted message and paste it into webmail.</p>
+          <form class="feedback-form" id="help-form">
+            <label>Region
+              <select id="help-region" name="region">
+                <option value="Europe">Europe</option>
+                <option value="USA">USA</option>
+              </select>
+            </label>
+            <label>Section
+              <input id="help-section" name="section" type="text" value="How you can help" />
+            </label>
+            <input id="help-section-id" type="hidden" value="help" />
+            <label>Quoted excerpt
+              <textarea id="help-quote" name="quote" rows="3" placeholder="Optional. Paste the sentence, chart label or number you mean."></textarea>
+            </label>
+            <fieldset>
+              <legend>Type</legend>
+              <label class="choice"><input type="radio" name="help-category" value="Correction" checked /> Correction</label>
+              <label class="choice"><input type="radio" name="help-category" value="Local context" /> Local context</label>
+              <label class="choice"><input type="radio" name="help-category" value="Feature request" /> Feature request</label>
+              <label class="choice"><input type="radio" name="help-category" value="Question" /> Question</label>
+            </fieldset>
+            <label>Message
+              <textarea id="help-message" name="message" rows="5" required></textarea>
+            </label>
+            <div class="pair">
+              <label>Name (optional)
+                <input id="help-name" name="name" type="text" autocomplete="name" />
+              </label>
+              <label>Location (optional)
+                <input id="help-location" name="location" type="text" autocomplete="country-name" />
+              </label>
+            </div>
+            <div class="feedback-actions">
+              <a class="btn" id="help-github" href="https://github.com/martinenjoyslife/modernagriculture/issues/new">Post publicly on GitHub</a>
+              <a class="btn" id="help-email" href="mailto:enjoyslife+modernag@mail.grokbot.com">Email directly</a>
+              <button class="btn" type="button" id="help-copy">Copy formatted message</button>
+            </div>
+            <p class="note" id="help-status" hidden></p>
+          </form>
+
+          <h3 id="public-notes">Public notes and replies</h3>
+          <p class="note">Public GitHub notes appear here after they are posted. Email notes appear after I publish them.</p>
+          <div class="feedback-feed" id="feedback-feed" aria-live="polite"></div>
+        </div>
+      </section>
     </main>
 
     <footer>
@@ -552,5 +640,58 @@
         <p>Figures on this page are read from the verified CSV files. Where an earlier draft used a different figure, the CSV value is the one shown.</p>
       </div>
     </footer>
+    <button class="point-fab" type="button" id="point-fab">Point &amp; comment</button>
+    <div class="point-banner" id="point-banner" hidden>
+      <p>Click a section, chart, map, table or number. Press Escape to cancel.</p>
+    </div>
+    <div class="point-tip" id="point-tip" hidden>Click to comment on this</div>
+
+    <div class="drawer-backdrop" id="drawer-backdrop" hidden></div>
+    <aside class="drawer" id="comment-drawer" hidden aria-labelledby="drawer-title">
+      <div class="drawer-head">
+        <h2 id="drawer-title">Comment on this</h2>
+        <button class="btn" type="button" id="drawer-close">Close</button>
+      </div>
+      <form class="feedback-form" id="drawer-form">
+        <label>Region
+          <select id="drawer-region" name="region">
+            <option value="Europe">Europe</option>
+            <option value="USA">USA</option>
+          </select>
+        </label>
+        <label>Section
+          <input id="drawer-section" name="section" type="text" />
+        </label>
+        <p class="note">Section ID: <span id="drawer-section-id">help</span></p>
+        <label>Quoted excerpt
+          <textarea id="drawer-quote" name="quote" rows="4"></textarea>
+        </label>
+        <fieldset>
+          <legend>Type</legend>
+          <label class="choice"><input type="radio" name="drawer-category" value="Correction" checked /> Correction</label>
+          <label class="choice"><input type="radio" name="drawer-category" value="Local context" /> Local context</label>
+          <label class="choice"><input type="radio" name="drawer-category" value="Feature request" /> Feature request</label>
+          <label class="choice"><input type="radio" name="drawer-category" value="Question" /> Question</label>
+        </fieldset>
+        <label>Message
+          <textarea id="drawer-message" name="message" rows="5" required></textarea>
+        </label>
+        <div class="pair">
+          <label>Name (optional)
+            <input id="drawer-name" name="name" type="text" autocomplete="name" />
+          </label>
+          <label>Location (optional)
+            <input id="drawer-location" name="location" type="text" autocomplete="country-name" />
+          </label>
+        </div>
+        <div class="feedback-actions">
+          <a class="btn" id="drawer-github" href="https://github.com/martinenjoyslife/modernagriculture/issues/new">Post publicly on GitHub</a>
+          <a class="btn" id="drawer-email" href="mailto:enjoyslife+modernag@mail.grokbot.com">Email directly</a>
+          <button class="btn" type="button" id="drawer-copy">Copy formatted message</button>
+        </div>
+        <p class="note" id="drawer-status" hidden></p>
+      </form>
+    </aside>
+
   </body>
 </html>
