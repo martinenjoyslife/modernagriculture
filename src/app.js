@@ -33,25 +33,25 @@ const COUNTRY_ZONE = {
 };
 
 const TODAY_FILL = {
-  pasture: "#6f8f62",
-  arable: "#c4a15a",
-  livestock: "#8c4a32",
-  mixed: "#7d8b62",
-  orchard: "#6d7f8c",
-  cereals: "#b08948",
-  restore: "#8aa090",
-  outside: "#efeae1",
-  inactive: "#e4e0d8",
+  pasture: "#3f8a5c",
+  arable: "#D68033",
+  livestock: "#A85A22",
+  mixed: "#5a8f6a",
+  orchard: "#6b7f62",
+  cereals: "#EC9A51",
+  restore: "#7aa888",
+  outside: "#F7F6F0",
+  inactive: "#D9D9D9",
 };
 const TOMORROW_FILL = {
-  pasture: "#3f6b4e",
-  arable: "#8a6a32",
-  mixed: "#1f4d38",
-  orchard: "#3d5566",
-  restore: "#6d8a78",
-  cereals: "#8a6a32",
-  outside: "#efeae1",
-  inactive: "#e4e0d8",
+  pasture: "#0F804C",
+  arable: "#D68033",
+  mixed: "#085738",
+  orchard: "#3d7a55",
+  restore: "#009D55",
+  cereals: "#EC9A51",
+  outside: "#F7F6F0",
+  inactive: "#D9D9D9",
 };
 
 const EU_SYSTEM = {
@@ -320,21 +320,21 @@ function renderLandBars() {
   if (!row) { host.innerHTML = ""; return; }
   const parts = state.region === "usa"
     ? [
-        ["Arable food", row.arable_food_mha, "#8a6a32"],
-        ["Pig and poultry feed", row.mono_feed_mha, "#8c4a32"],
-        ["Aquaculture feed", row.aqua_feed_mha, "#3d5566"],
-        ["Fertility leys", row.fertility_leys_mha, "#6f8f62"],
-        ["Permanent crops", row.perm_crops_mha, "#1f4d38"],
-        ["Humid pasture", row.humid_grass_used_mha, "#3f6b4e"],
-        ["Arid rangeland", row.arid_range_used_mha, "#6d8a78"],
+        ["Arable food", row.arable_food_mha, "#D68033"],
+        ["Pig and poultry feed", row.mono_feed_mha, "#A85A22"],
+        ["Aquaculture feed", row.aqua_feed_mha, "#085738"],
+        ["Fertility leys", row.fertility_leys_mha, "#0F804C"],
+        ["Permanent crops", row.perm_crops_mha, "#014B33"],
+        ["Humid pasture", row.humid_grass_used_mha, "#0F804C"],
+        ["Arid rangeland", row.arid_range_used_mha, "#3d7a55"],
       ]
     : [
-        ["Arable food", row.arable_food_mha, "#8a6a32"],
-        ["Pig and poultry feed", row.mono_feed_mha, "#8c4a32"],
-        ["Aquaculture feed", row.aqua_feed_mha, "#3d5566"],
-        ["Fertility leys", row.fertility_leys_mha, "#6f8f62"],
-        ["Permanent crops", row.perm_crops_mha, "#1f4d38"],
-        ["Permanent grassland", row.perm_grass_used_mha, "#3f6b4e"],
+        ["Arable food", row.arable_food_mha, "#D68033"],
+        ["Pig and poultry feed", row.mono_feed_mha, "#A85A22"],
+        ["Aquaculture feed", row.aqua_feed_mha, "#085738"],
+        ["Fertility leys", row.fertility_leys_mha, "#0F804C"],
+        ["Permanent crops", row.perm_crops_mha, "#014B33"],
+        ["Permanent grassland", row.perm_grass_used_mha, "#0F804C"],
       ];
   const total = parts.reduce((sum, part) => sum + Number(part[1] || 0), 0) || 1;
   host.innerHTML = `<div class="stack" role="img" aria-label="Land split for the active scenario">${parts.map((part) => `<span style="width:${(Number(part[1]) / total) * 100}%;background:${part[2]}" title="${esc(part[0])}"></span>`).join("")}</div>`
@@ -543,7 +543,7 @@ function bindRegion(path, id) {
 function paintSelection() {
   document.querySelectorAll("#map-frame path[data-region]").forEach((path) => {
     const on = path.getAttribute("data-region") === state.selected;
-    path.setAttribute("stroke", on ? "#17211c" : "rgba(250,248,244,0.55)");
+    path.setAttribute("stroke", on ? "#111111" : "rgba(247,246,240,0.7)");
     path.setAttribute("stroke-width", on ? "1.8" : "0.45");
   });
 }
@@ -637,7 +637,7 @@ function renderEuropeMap() {
     const border = svgEl("path");
     border.setAttribute("d", d);
     border.setAttribute("fill", "none");
-    border.setAttribute("stroke", "rgba(23,33,28,0.22)");
+    border.setAttribute("stroke", "rgba(17,17,17,0.22)");
     border.setAttribute("stroke-width", "0.55");
     border.setAttribute("fill-rule", "evenodd");
     border.setAttribute("pointer-events", "none");
@@ -651,7 +651,8 @@ function renderEuropeMap() {
     text.setAttribute("text-anchor", "middle");
     text.setAttribute("font-size", "11");
     text.setAttribute("letter-spacing", "0.08em");
-    text.setAttribute("fill", QUIET_LABELS.has(lab.name) ? "rgba(77,88,82,0.28)" : "rgba(23,33,28,0.42)");
+    text.setAttribute("font-family", "Libre Franklin, sans-serif");
+    text.setAttribute("fill", QUIET_LABELS.has(lab.name) ? "rgba(102,102,102,0.38)" : "rgba(17,17,17,0.48)");
     text.setAttribute("pointer-events", "none");
     text.textContent = lab.name;
     svg.append(text);
@@ -665,8 +666,8 @@ function renderEuropeMap() {
     box.setAttribute("y", String(y1 - 8));
     box.setAttribute("width", String(x2 - x1 + 16));
     box.setAttribute("height", String(y2 - y1 + 28));
-    box.setAttribute("fill", "#fff");
-    box.setAttribute("stroke", "#ddd6c8");
+    box.setAttribute("fill", "#FFFFFF");
+    box.setAttribute("stroke", "#D9D9D9");
     svg.append(box);
     const path = svgEl("path");
     path.setAttribute("d", area.d);
@@ -679,7 +680,8 @@ function renderEuropeMap() {
     label.setAttribute("y", String(y2 + 14));
     label.setAttribute("text-anchor", "middle");
     label.setAttribute("font-size", "16");
-    label.setAttribute("fill", "#17211c");
+    label.setAttribute("font-family", "Libre Franklin, sans-serif");
+    label.setAttribute("fill", "#111111");
     label.textContent = area.name;
     svg.append(label);
   });
@@ -692,13 +694,14 @@ function renderEuropeMap() {
       c.setAttribute("cx", String(x));
       c.setAttribute("cy", String(y));
       c.setAttribute("r", "11");
-      c.setAttribute("fill", "#17211c");
+      c.setAttribute("fill", "#085738");
       const t = svgEl("text");
       t.setAttribute("x", String(x));
       t.setAttribute("y", String(y + 4));
       t.setAttribute("text-anchor", "middle");
       t.setAttribute("font-size", "12");
-      t.setAttribute("fill", "#faf8f4");
+      t.setAttribute("font-family", "Libre Franklin, sans-serif");
+      t.setAttribute("fill", "#F7F6F0");
       t.textContent = String(n);
       g.append(c, t);
       const tip = svgEl("title");
@@ -732,7 +735,7 @@ function renderUsaMap() {
     const path = svgEl("path");
     path.setAttribute("d", st.d);
     const region = st.region || (st.name === "Texas" ? "US03" : "");
-    path.setAttribute("fill", region ? fillFor(region) : "#d9d0c0");
+    path.setAttribute("fill", region ? fillFor(region) : "#D9D9D9");
     path.setAttribute("fill-opacity", region ? "0.72" : "1");
     path.setAttribute("stroke", "none");
     svg.append(path);
@@ -754,7 +757,7 @@ function renderUsaMap() {
     const border = svgEl("path");
     border.setAttribute("d", st.d);
     border.setAttribute("fill", "none");
-    border.setAttribute("stroke", "rgba(23,33,28,0.20)");
+    border.setAttribute("stroke", "rgba(17,17,17,0.20)");
     border.setAttribute("stroke-width", "0.55");
     border.setAttribute("pointer-events", "none");
     svg.append(border);
