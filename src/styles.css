@@ -173,9 +173,10 @@ caption { caption-side: top; text-align: left; padding: 0 0 8px; color: var(--mu
 .sheet-close { display: none; }
 .bar-fill.alt { background: var(--terra); }
 
-.map-layout { display: grid; grid-template-columns: 1.45fr 0.75fr; gap: 24px; margin-top: 18px; }
-.map-frame { background: #f3eee4; border: 1px solid var(--line); min-height: 420px; scroll-margin-top: calc(var(--header) + 16px); }
+.map-layout { display: grid; grid-template-columns: 1.45fr 0.75fr; gap: 24px; margin-top: 18px; align-items: start; }
+.map-frame { background: #f3eee4; border: 1px solid var(--line); min-height: 0; scroll-margin-top: calc(var(--header) + 16px); }
 .map-frame svg { display: block; width: 100%; height: auto; }
+.scope-disclaimer { margin: 0 0 16px; }
 .map-frame path[role="button"]:hover, .map-frame path[role="button"]:focus { stroke: #17211c; stroke-width: 1.4; outline: none; }
 .map-frame path:focus, .map-frame path:focus-visible { outline: none; }
 .stack { display: flex; height: 18px; margin: 16px 0 8px; background: #efeae1; }

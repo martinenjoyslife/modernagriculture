@@ -2,7 +2,7 @@ import europe from "./data/europe-map.json";
 import usaMap from "./data/usa-map.json";
 import { initSources } from "./sources.js";
 import { initFeedback, markCommentable } from "./feedback.js";
-import { EUROPE_ZONES, QUIET_LABELS, UK_ZONE_IDS } from "./zones.js";
+import { EUROPE_ZONES, QUIET_LABELS } from "./zones.js";
 
 const FILES = [
   "v2-diet-and-land.csv",
@@ -19,11 +19,17 @@ const FILES = [
 ];
 
 const COUNTRY_REGION = {
-  0: "R01", 2: "R03", 3: "R08", 4: "R08", 5: "R02", 6: "R02", 7: "R02",
-  8: "R04", 10: "R04", 11: "R09", 13: "R05",
+  0: "R01", 1: "ANNEX_UK", 2: "R03", 3: "R08", 4: "R08", 5: "R02", 6: "R02", 7: "R02",
+  8: "R04", 9: "ANNEX_CH_NO", 10: "R04", 11: "R09", 13: "R05", 14: "ANNEX_CH_NO",
   15: "R06", 16: "R06", 17: "R06", 18: "R07", 19: "R07", 20: "R10", 21: "R10",
   22: "R10", 23: "R10", 30: "R12", 31: "R11", 32: "R11", 34: "UA", 36: "R05",
-  37: "R05", 38: "R05", 40: "R12", 41: "R12",
+  37: "R05", 38: "R05", 40: "R12", 41: "R12", 42: "R12",
+  49: "ANNEX_UK", 50: "ANNEX_UK", 51: "ANNEX_UK",
+};
+
+const COUNTRY_ZONE = {
+  1: "uk", 9: "switzerland", 14: "norway", 34: "ukraine",
+  49: "uk", 50: "uk", 51: "uk",
 };
 
 const TODAY_FILL = {
@@ -62,6 +68,8 @@ const EU_SYSTEM = {
   R11: { today: "mixed", tomorrow: "mixed", todayText: "Hay meadows, smallholder mosaics, cereals and sunflower.", tomorrowText: "Keep biodiverse meadows and smallholder mosaics. Rebuild soil organic matter." },
   R12: { today: "orchard", tomorrow: "orchard", todayText: "Rain-fed olives, sheep and goats, pulses, citrus and winter vegetables.", tomorrowText: "Rain-fed organic olives, durum wheat, citrus and winter vegetables inside basin water caps." },
   UA: { today: "cereals", tomorrow: "arable", todayText: "Steppe and forest-steppe wheat, maize, sunflower, soy and rapeseed. Continental Ukraine grows no olives and no rice.", tomorrowText: "Food cereals, legumes and oilseeds, with fertility leys for export dairy and beef. Olives and rice stay at 0.00 million hectares." },
+  ANNEX_UK: { today: "mixed", tomorrow: "mixed", todayText: "Eastern England cereals, rapeseed, sugar beet and vegetables. Welsh and Scottish sheep. Deep peat in the Fens.", tomorrowText: "Keep pasture, mixed farms and peat restoration. UK farmland stays in this Europe map and outside the EU totals." },
+  ANNEX_CH_NO: { today: "pasture", tomorrow: "pasture", todayText: "Alpine and fjord dairy, sheep and hay meadows.", tomorrowText: "Keep alpine and northern pasture. Swiss and Norwegian farmland stays in this Europe map and outside the EU totals." },
 };
 
 const US_SYSTEM = {
@@ -344,11 +352,11 @@ function renderSpecies() {
 }
 
 function renderRegions() {
-  const eu = state.data.euRegions.filter((r) => r.region_id === "EU27_TOTAL" || String(r.region_id).startsWith("R"));
+  const eu = state.data.euRegions.filter((r) => r.region_id === "EU27_TOTAL" || String(r.region_id).startsWith("R") || String(r.region_id).startsWith("ANNEX"));
   $("eu-region-table").innerHTML = table(
     [{ label: "ID" }, { label: "Region" }, { label: "UAA (M ha)", num: true }, { label: "Habitat (M ha)", num: true }, { label: "Productive (M ha)", num: true }, { label: "Rewilding (M ha)", num: true }, { label: "Role" }],
     eu.map((r) => [r.region_id, r.region_name, r.uaa_mha, r.habitat_10pct_mha, r.central_productive_mha, r.central_rewilding_mha, r.agronomic_role_and_constraints]),
-  );
+  ) + `<p class="note">United Kingdom, Switzerland and Norway are listed from the verified annex rows. Their land is not added to the EU-27 totals.</p>`;
   const us = state.data.usaRegions;
   $("us-region-table").innerHTML = table(
     [{ label: "ID" }, { label: "Region" }, { label: "UAA (M ha)", num: true }, { label: "UAA (M ac)", num: true }, { label: "Habitat (M ha)", num: true }, { label: "Productive (M ha)", num: true }, { label: "Surplus (M ha)", num: true }, { label: "Tomorrow" }],
@@ -420,10 +428,19 @@ function usaZone(id) {
   return (usaMap.areas || []).find((area) => area.id === id);
 }
 
+const COUNTRY_ZONE_NAMES = {
+  uk: "United Kingdom",
+  switzerland: "Switzerland",
+  norway: "Norway",
+};
+
 function selectedEuropeMeta() {
   const area = europeZone(state.selected);
   const zone = EUROPE_ZONES[state.selected];
-  if (area && zone) return { area, zone, regionId: zone.region };
+  if (zone) {
+    const named = area || (COUNTRY_ZONE_NAMES[state.selected] ? { name: COUNTRY_ZONE_NAMES[state.selected] } : null);
+    return { area: named, zone, regionId: zone.region };
+  }
   if (EU_SYSTEM[state.selected]) return { area: null, zone: null, regionId: state.selected };
   return { area: europeZone("ireland"), zone: EUROPE_ZONES.ireland, regionId: "R01" };
 }
@@ -435,9 +452,9 @@ function selectedUsaMeta() {
 
 function ukrainePanel(title, todayText, tomorrowText, note) {
   const u = Object.fromEntries(state.data.ukraine.map((r) => [r.metric, r]));
-  const inactive = state.scope === "eu27";
+  const inModel = state.scope === "combined";
   return `<button class="sheet-close" type="button" data-sheet-close>Close</button><h3>${esc(title)}</h3>
-    <p class="note">${inactive ? "Outside the active EU-27 scope." : "Active in the EU-27 + Ukraine scope. Regional figures stay on the full-territory Central allocation."}</p>
+    <p class="note">${inModel ? "Active in the EU-27 + Ukraine model. Regional figures stay on the full-territory Central allocation." : "Shown on the Europe map. The active model totals stay EU-27 until the switch adds Ukraine."}</p>
     <div class="pair"><div><strong>Today</strong><p>${esc(todayText)}</p></div><div><strong>Tomorrow</strong><p>${esc(tomorrowText)}</p></div></div>
     <p>Pre-war farmland ${esc(u["Ukraine pre-war UAA (FAOSTAT)"].value)} million hectares. War-accessible farmland ${esc(u["Ukraine war-accessible UAA (2026)"].value)} million hectares. Domestic productive land ${esc(u["Ukraine domestic productive land (Central)"].value)} million hectares. Export land ${esc(u["Ukraine regenerative export land (50% cropland headroom)"].value)} million hectares.</p>
     <p>Olive groves ${esc(u["Ukraine domestic olive groves"].value)} million hectares. Rice ${esc(u["Ukraine domestic rice area"].value)} million hectares.</p>
@@ -470,15 +487,17 @@ function renderPanel() {
   const row = regionRecord(regionId);
   const sys = EU_SYSTEM[regionId];
   if (!row || !sys) { panel.innerHTML = "<p>Select a farming region.</p>"; return; }
+  const annex = String(regionId).startsWith("ANNEX");
   const todayText = zone ? zone.todayText : sys.todayText;
   const tomorrowText = zone ? zone.tomorrowText : sys.tomorrowText;
-  panel.innerHTML = `<button class="sheet-close" type="button" data-sheet-close>Close</button><h3>${esc(area ? area.name : row.region_name)}</h3>
-    <p class="note">${esc(row.region_name)}. Central scenario. Soil, climate and farming system first; the verified regional totals sit underneath.</p>
+  const title = area ? area.name : row.region_name;
+  panel.innerHTML = `<button class="sheet-close" type="button" data-sheet-close>Close</button><h3>${esc(title)}</h3>
+    <p class="note">${esc(row.region_name)}. Central scenario.${annex ? " These verified annex figures stay outside the EU totals." : " Soil, climate and farming system first; the verified regional totals sit underneath."}</p>
     <div class="pair"><div><strong>Today</strong><p>${esc(todayText)}</p></div><div><strong>Tomorrow</strong><p>${esc(tomorrowText)}</p></div></div>
     ${area && area.note ? `<p class="note">${esc(area.note)}</p>` : ""}
     <p>Farmland ${esc(row.uaa_mha)} million hectares. Habitat ${esc(row.habitat_10pct_mha)}. Productive ${esc(row.central_productive_mha)}. Rewilding ${esc(row.central_rewilding_mha)}.</p>
     <p class="note">${esc(row.agronomic_role_and_constraints)}</p>
-    <p class="note">EU-27 average cost change: +25.5 billion euros a year. No separate regional price forecast.</p>`;
+    <p class="note">${annex ? "No separate price forecast in the verified model." : "EU-27 average cost change: +25.5 billion euros a year. No separate regional price forecast."}</p>`;
 }
 
 function renderPanelUkraine(area, zone) {
@@ -493,7 +512,6 @@ function renderPanelUkraine(area, zone) {
 function fillFor(id, kind) {
   const palette = state.view === "today" ? TODAY_FILL : TOMORROW_FILL;
   if (kind === "outside") return palette.outside;
-  if (id === "UA" && state.scope === "eu27") return palette.inactive;
   const sys = state.region === "usa" ? US_SYSTEM[id] : EU_SYSTEM[id];
   if (!sys) return palette.outside;
   return palette[state.view === "today" ? sys.today : sys.tomorrow] || palette.mixed;
@@ -502,7 +520,6 @@ function fillFor(id, kind) {
 function zoneFill(zone) {
   const palette = state.view === "today" ? TODAY_FILL : TOMORROW_FILL;
   if (!zone) return palette.mixed;
-  if (zone.region === "UA" && state.scope === "eu27") return palette.inactive;
   return palette[state.view === "today" ? zone.today : zone.tomorrow] || palette.mixed;
 }
 
@@ -536,17 +553,12 @@ function svgEl(name) {
 }
 
 function activeEuropeIds() {
-  const ids = new Set(Object.values(COUNTRY_REGION).filter((id) => id !== "UA"));
-  if (state.scope === "combined") ids.add("UA");
-  return ids;
+  return new Set(Object.values(COUNTRY_REGION));
 }
 
 function europeZoneActive(area) {
-  if (UK_ZONE_IDS.has(area.id) || area.inset) return false;
-  const zone = EUROPE_ZONES[area.id];
-  if (!zone) return false;
-  if (zone.region === "UA" && state.scope === "eu27") return false;
-  return true;
+  if (area.inset) return false;
+  return Boolean(EUROPE_ZONES[area.id]);
 }
 
 function renderEuropeMap() {
@@ -575,10 +587,10 @@ function renderEuropeMap() {
     const path = svgEl("path");
     path.setAttribute("d", d);
     path.setAttribute("fill-rule", "evenodd");
-    if (!id || (id === "UA" && state.scope === "eu27") || !active.has(id)) {
-      path.setAttribute("fill", id === "UA" && state.scope === "eu27" ? TODAY_FILL.inactive : TODAY_FILL.outside);
+    if (!id || !active.has(id)) {
+      path.setAttribute("fill", TODAY_FILL.outside);
     } else {
-      path.setAttribute("fill", state.view === "today" ? "#d8c9a6" : "#c9d2be");
+      path.setAttribute("fill", fillFor(id));
     }
     path.setAttribute("stroke", "none");
     svg.append(path);
@@ -586,6 +598,17 @@ function renderEuropeMap() {
 
   const zones = svgEl("g");
   zones.setAttribute("clip-path", "url(#eu-scope-clip)");
+  europe.countries.forEach((d, i) => {
+    const zoneId = COUNTRY_ZONE[i];
+    if (!zoneId) return;
+    const path = svgEl("path");
+    path.setAttribute("d", d);
+    path.setAttribute("fill", zoneFill(EUROPE_ZONES[zoneId]));
+    path.setAttribute("fill-rule", "evenodd");
+    path.setAttribute("fill-opacity", "0.92");
+    bindRegion(path, zoneId);
+    zones.append(path);
+  });
   europe.areas
     .filter((area) => europeZoneActive(area))
     .slice()
@@ -600,6 +623,14 @@ function renderEuropeMap() {
       bindRegion(path, area.id);
       zones.append(path);
     });
+  [["switzerland", 9], ["norway", 14]].forEach(([zoneId, index]) => {
+    const path = svgEl("path");
+    path.setAttribute("d", europe.countries[index]);
+    path.setAttribute("fill", "transparent");
+    path.setAttribute("fill-rule", "evenodd");
+    bindRegion(path, zoneId);
+    zones.append(path);
+  });
   svg.append(zones);
 
   europe.countries.forEach((d) => {
@@ -655,7 +686,6 @@ function renderEuropeMap() {
 
   if (state.overlay) {
     EU_MARKERS.forEach(([n, x, y, title]) => {
-      if (n === 8 && state.scope === "eu27") return;
       const g = svgEl("g");
       g.setAttribute("pointer-events", "none");
       const c = svgEl("circle");
@@ -684,7 +714,7 @@ function renderEuropeMap() {
 function renderUsaMap() {
   const host = $("map-frame");
   const svg = svgEl("svg");
-  svg.setAttribute("viewBox", `0 0 ${usaMap.w} ${usaMap.h}`);
+  svg.setAttribute("viewBox", `0 89 ${usaMap.w} 431`);
   svg.setAttribute("role", "img");
   svg.setAttribute("aria-label", "United States farming geography, " + state.view + " view");
   const defs = svgEl("defs");
@@ -743,8 +773,9 @@ function renderLegend() {
       : [["pasture", "Pasture and dairy"], ["arable", "Mixed arable and leys"], ["mixed", "Mixed regenerative"], ["orchard", "Orchards and silvopasture"], ["restore", "Rewetted peat, wetland and restored slopes"]]);
   const palette = state.view === "today" ? TODAY_FILL : TOMORROW_FILL;
   $("map-legend").innerHTML = items.map(([k, label]) => `<span><i class="swatch" style="background:${palette[k]}"></i>${label}</span>`).join("")
-    + `<span><i class="swatch" style="background:${TODAY_FILL.outside}"></i>Outside the active scope</span>`
-    + (state.region === "europe" && state.scope === "eu27" ? `<span><i class="swatch" style="background:${palette.inactive}"></i>Ukraine outside the active EU-27 scope</span>` : "");
+    + (state.region === "usa"
+      ? `<span><i class="swatch" style="background:${TODAY_FILL.outside}"></i>Outside the mapped farmland</span>`
+      : `<span><i class="swatch" style="background:${TODAY_FILL.outside}"></i>Outside Europe</span>`);
 }
 
 function renderMap() {
@@ -754,7 +785,7 @@ function renderMap() {
   renderPanel();
   $("map-note").textContent = state.region === "usa"
     ? "Central scenario. The map follows farming country: Corn Belt loess, the Great Plains, Pacific valleys, the Delta, Appalachian hills and the arid West. State borders are drawn only for orientation. Click a geographic zone to see its Today and Tomorrow story and the verified usa-regions.csv totals. Alaska and Hawaii are outside this map. Federal BLM and USFS grazing land stays outside the private total."
-    : "Central scenario. The map follows climate, soil, topography and farming system. Country borders are drawn only for orientation. Click a geographic zone to see its Today and Tomorrow story and the verified Eurostat or Ukraine regional totals. The United Kingdom, Switzerland, Norway and other non-EU land stay as quiet background. The Azores and Canary Islands are drawn in the inset and belong to Iberia."
+    : "Central scenario. The map follows climate, soil, topography and farming system across Europe, including the United Kingdom, Switzerland, Norway and Ukraine. Country borders are drawn only for orientation. Click a geographic zone to see its Today and Tomorrow story and the verified Eurostat, annex or Ukraine regional totals. The Azores and Canary Islands are drawn in the inset and belong to Iberia."
       + (state.wartime ? " Wartime accessible Ukrainian farmland is 33.811 million hectares. No contamination boundary is drawn." : "");
 }
 
@@ -789,7 +820,7 @@ function syncControls() {
   document.querySelectorAll(".eu-only").forEach((el) => { el.hidden = state.region !== "europe"; });
   document.querySelectorAll(".us-only").forEach((el) => { el.hidden = state.region !== "usa"; });
   document.querySelectorAll(".scope-switch").forEach((el) => { el.hidden = state.region !== "europe"; });
-  document.querySelectorAll(".war-switch").forEach((el) => { el.hidden = !(state.region === "europe" && state.scope === "combined"); });
+  document.querySelectorAll(".war-switch").forEach((el) => { el.hidden = state.region !== "europe"; });
   const overlay = $("overlay-toggle");
   if (overlay) overlay.hidden = state.region !== "europe";
   const row = scenarioRow();
