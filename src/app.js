@@ -85,7 +85,6 @@ const US_SYSTEM = {
 
 const state = {
   region: "europe",
-  scope: "eu27",
   scenario: "Central",
   view: "tomorrow",
   selected: "ireland",
@@ -164,11 +163,6 @@ function scenarioRow() {
     const key = state.scenario === "Favorable" ? "Low_Land_Favorable" : state.scenario === "Adverse" ? "High_Land_Adverse" : "Central";
     return d.usaScenarios.find((r) => r.scenario_key === key);
   }
-  if (state.scope === "combined") {
-    if (state.scenario === "Favorable") return null;
-    const key = state.scenario === "Adverse" ? "EU_UA_High_Land_Adverse" : "EU_UA_Central";
-    return d.euScenarios.find((r) => r.scenario_key === key);
-  }
   const key = state.scenario === "Favorable" ? "Low_Land_Favorable" : state.scenario === "Adverse" ? "High_Land_Adverse" : "Central";
   return d.euScenarios.find((r) => r.scenario_key === key);
 }
@@ -177,7 +171,7 @@ function renderKpis() {
   const row = scenarioRow();
   const host = $("kpis");
   if (!row) {
-    host.innerHTML = `<div class="kpi"><b>No verified row</b><span>EU-27 + Ukraine has Central and Adverse rows only.</span></div>`;
+    host.innerHTML = `<div class="kpi"><b>No verified row</b><span>This scenario is not in the verified files.</span></div>`;
     return;
   }
   if (state.region === "usa") {
@@ -188,9 +182,8 @@ function renderKpis() {
       <div class="kpi"><b>2,273.0</b><span>kcal food plate, 94.5 g protein</span></div>`;
     return;
   }
-  const people = state.scope === "combined" ? "488.18M" : "449.20M";
   host.innerHTML = `
-    <div class="kpi"><b>${people}</b><span>people in the active Europe scope</span></div>
+    <div class="kpi"><b>449.20M</b><span>people fed in the EU-27 model</span></div>
     <div class="kpi"><b>${num(row.total_productive_mha)}M ha</b><span>${esc(row.scenario_label)} productive land</span></div>
     <div class="kpi"><b>${signed(row.rewilding_mha)}M ha</b><span>surplus or deficit after the habitat reserve</span></div>
     <div class="kpi"><b>2,272.6</b><span>kcal food plate, 94.5 g protein</span></div>`;
@@ -303,7 +296,7 @@ function renderScenarios() {
   const warn = $("scenario-warning");
   if (!row) {
     warn.hidden = false;
-    warn.textContent = "The verified files have no Favorable row for EU-27 + Ukraine. Choose Central or Adverse.";
+    warn.textContent = "This scenario is not in the verified files.";
   } else if (state.region === "europe" && (Number(row.cropland_headroom_mha) < 0 || Number(row.rewilding_mha) < 0)) {
     warn.hidden = false;
     warn.textContent = "This scenario does not fit. Cropland headroom is " + signed(row.cropland_headroom_mha) + " million hectares and the land balance is " + signed(row.rewilding_mha) + " million hectares.";
@@ -452,9 +445,8 @@ function selectedUsaMeta() {
 
 function ukrainePanel(title, todayText, tomorrowText, note) {
   const u = Object.fromEntries(state.data.ukraine.map((r) => [r.metric, r]));
-  const inModel = state.scope === "combined";
   return `<button class="sheet-close" type="button" data-sheet-close>Close</button><h3>${esc(title)}</h3>
-    <p class="note">${inModel ? "Active in the EU-27 + Ukraine model. Regional figures stay on the full-territory Central allocation." : "Shown on the Europe map. The active model totals stay EU-27 until the switch adds Ukraine."}</p>
+    <p class="note">Shown on the Europe map. EU-27 model totals stay the default Europe figures. Verified Ukraine accession numbers are in the tables below the map and in the land model.</p>
     <div class="pair"><div><strong>Today</strong><p>${esc(todayText)}</p></div><div><strong>Tomorrow</strong><p>${esc(tomorrowText)}</p></div></div>
     <p>Pre-war farmland ${esc(u["Ukraine pre-war UAA (FAOSTAT)"].value)} million hectares. War-accessible farmland ${esc(u["Ukraine war-accessible UAA (2026)"].value)} million hectares. Domestic productive land ${esc(u["Ukraine domestic productive land (Central)"].value)} million hectares. Export land ${esc(u["Ukraine regenerative export land (50% cropland headroom)"].value)} million hectares.</p>
     <p>Olive groves ${esc(u["Ukraine domestic olive groves"].value)} million hectares. Rice ${esc(u["Ukraine domestic rice area"].value)} million hectares.</p>
@@ -795,7 +787,7 @@ function renderMap() {
 function renderUkraineCap() {
   const host = $("ua-cap");
   if (!host || !state.data) return;
-  const show = state.region === "europe" && state.scope === "combined";
+  const show = state.region === "europe";
   host.hidden = !show;
   if (!show) { host.innerHTML = ""; return; }
   const rows = state.data.ukraine.filter((r) => r.section === "cap_accession" || r.section === "pooled" || r.metric.includes("olive") || r.metric.includes("rice"));
@@ -813,16 +805,13 @@ function renderDownloads() {
 
 function syncControls() {
   document.querySelectorAll(".region-switch [data-region]").forEach((btn) => btn.setAttribute("aria-pressed", String(btn.dataset.region === state.region)));
-  document.querySelectorAll(".scope-switch [data-scope]").forEach((btn) => btn.setAttribute("aria-pressed", String(btn.dataset.scope === state.scope)));
   document.querySelectorAll("[data-scenario]").forEach((btn) => {
     btn.setAttribute("aria-pressed", String(btn.dataset.scenario === state.scenario));
-    btn.disabled = state.region === "europe" && state.scope === "combined" && btn.dataset.scenario === "Favorable";
   });
   document.querySelectorAll("[data-view]").forEach((btn) => btn.setAttribute("aria-pressed", String(btn.dataset.view === state.view)));
   document.querySelectorAll("[data-war]").forEach((btn) => btn.setAttribute("aria-pressed", String((btn.dataset.war === "war") === state.wartime)));
   document.querySelectorAll(".eu-only").forEach((el) => { el.hidden = state.region !== "europe"; });
   document.querySelectorAll(".us-only").forEach((el) => { el.hidden = state.region !== "usa"; });
-  document.querySelectorAll(".scope-switch").forEach((el) => { el.hidden = state.region !== "europe"; });
   document.querySelectorAll(".war-switch").forEach((el) => { el.hidden = state.region !== "europe"; });
   const overlay = $("overlay-toggle");
   if (overlay) overlay.hidden = state.region !== "europe";
@@ -833,7 +822,7 @@ function syncControls() {
   if (status) {
     status.textContent = row
       ? "Active scenario: " + row.scenario_label + ". Productive land " + num(row.total_productive_mha) + " million hectares."
-      : "The verified files have no Favorable row for EU-27 + Ukraine.";
+      : "This scenario is not in the verified files.";
   }
   document.title = "Growing Better Food";
 }
@@ -882,11 +871,9 @@ document.addEventListener("click", (event) => {
   if (btn.dataset.region) {
     state.region = btn.dataset.region;
     state.selected = state.region === "usa" ? "corn-belt" : "ireland";
-    if (state.region === "usa") state.scope = "eu27";
     $("region-panel").classList.remove("open");
     renderAll();
   }
-  if (btn.dataset.scope) { state.scope = btn.dataset.scope; if (state.scope === "combined" && state.scenario === "Favorable") state.scenario = "Central"; renderAll(); }
   if (btn.dataset.scenario && !btn.disabled) { state.scenario = btn.dataset.scenario; renderAll(); }
   if (btn.dataset.view) { state.view = btn.dataset.view; syncControls(); renderMap(); }
   if (btn.dataset.war) { state.wartime = btn.dataset.war === "war"; syncControls(); renderMap(); }
