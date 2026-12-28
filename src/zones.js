@@ -1,5 +1,3 @@
-export const UK_ZONE_IDS = new Set(["devon", "wales", "highlands", "england", "hereford"]);
-
 export const EUROPE_ZONES = {
   ireland: {
     region: "R01",
@@ -216,7 +214,7 @@ export const EUROPE_ZONES = {
     today: "pasture",
     tomorrow: "restore",
     todayText: "Northern Sweden and Finland: boreal forest, fells, mires and short-season forage.",
-    tomorrowText: "Rewet peat and keep short-season oats, rye and ley dairy. Norway stays outside the active scope.",
+    tomorrowText: "Rewet peat and keep short-season oats, rye and ley dairy across northern Sweden, Finland and Norway.",
   },
   dutchpeat: {
     region: "R02",
@@ -274,6 +272,62 @@ export const EUROPE_ZONES = {
     todayText: "Subtropical fruit under a hard water constraint.",
     tomorrowText: "Keep subtropical fruit inside a hard water cap. No new groundwater plantations.",
   },
+  devon: {
+    region: "ANNEX_UK",
+    today: "pasture",
+    tomorrow: "pasture",
+    todayText: "Devon and Cornwall pasture. Sheltered valleys carry winter grazing, and wet ground still limits cattle.",
+    tomorrowText: "Keep valley pasture. Hold cattle off waterlogged ground.",
+  },
+  wales: {
+    region: "ANNEX_UK",
+    today: "pasture",
+    tomorrow: "pasture",
+    todayText: "Welsh lowland and valley pasture, with lighter sheep grazing on the high ground.",
+    tomorrowText: "Keep valley pasture and lighter sheep grazing on the high ground.",
+  },
+  highlands: {
+    region: "ANNEX_UK",
+    today: "pasture",
+    tomorrow: "restore",
+    todayText: "Scottish Highland glens, sheep hills, blanket bog and native woodland.",
+    tomorrowText: "Graze the better glens in summer. Blanket bog and native woodland stay in the rewilding account.",
+  },
+  england: {
+    region: "ANNEX_UK",
+    today: "arable",
+    tomorrow: "mixed",
+    todayText: "Eastern England cereals, rapeseed, sugar beet and vegetables on heavy clay. Deep peat sits in the Fens.",
+    tomorrowText: "Move heavy clay toward mixed ley-arable and rotational grazing. Rewet deep Fen peat or use it for wet farming.",
+  },
+  hereford: {
+    region: "ANNEX_UK",
+    today: "orchard",
+    tomorrow: "orchard",
+    todayText: "Herefordshire apple and pear orchards.",
+    tomorrowText: "Keep apple and pear trees grazed by sheep.",
+  },
+  uk: {
+    region: "ANNEX_UK",
+    today: "mixed",
+    tomorrow: "mixed",
+    todayText: "Eastern England cereals, rapeseed, sugar beet and vegetables. Welsh and Scottish sheep. Deep peat in the Fens.",
+    tomorrowText: "Keep pasture, mixed farms and peat restoration. UK farmland stays in this Europe map and outside the EU totals.",
+  },
+  switzerland: {
+    region: "ANNEX_CH_NO",
+    today: "pasture",
+    tomorrow: "pasture",
+    todayText: "Swiss alpine dairy, hay meadows and valley pasture.",
+    tomorrowText: "Keep alpine and valley pasture. Swiss farmland stays in this Europe map and outside the EU totals.",
+  },
+  norway: {
+    region: "ANNEX_CH_NO",
+    today: "pasture",
+    tomorrow: "pasture",
+    todayText: "Norwegian fjord dairy, sheep and hay meadows, with boreal forest and fells in the north.",
+    tomorrowText: "Keep fjord and northern pasture. Norwegian farmland stays in this Europe map and outside the EU totals.",
+  },
 };
 
-export const QUIET_LABELS = new Set(["UK", "NORWAY", "BELARUS", "TURKEY", "MOROCCO", "RUSSIA"]);
+export const QUIET_LABELS = new Set(["BELARUS", "TURKEY", "MOROCCO", "RUSSIA"]);
