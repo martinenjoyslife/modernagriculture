@@ -1,6 +1,6 @@
 # Modern Agriculture
 
-Public editorial site for modernagriculture.com. One balanced regenerative diet for Europe and the USA. Europe can be read as EU-27 or as EU-27 plus Ukraine. The United Kingdom, Switzerland and Norway stay outside the EU totals. Verified CSV files are in `public/data`.
+Public editorial site for modernagriculture.com. One balanced regenerative diet for Europe and the USA. Europe can be read as EU-27 or as EU-27 plus Ukraine. The maps follow climate, soil and farming country. The United Kingdom, Switzerland and Norway stay outside the active scope. Verified CSV files are in `public/data`.
 
 ```bash
 npm install
