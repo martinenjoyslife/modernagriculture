@@ -1,3 +1,5 @@
+import { t } from "./i18n/index.js";
+
 const GITHUB_ISSUES = "https://api.github.com/repos/martinenjoyslife/modernagriculture/issues?labels=reader-feedback&state=all&per_page=30";
 const GITHUB_NEW = "https://github.com/martinenjoyslife/modernagriculture/issues/new";
 const MAILTO = "mailto:enjoyslife+modernag@mail.grokbot.com";
@@ -27,6 +29,10 @@ const point = {
 function currentRegionLabel() {
   const pressed = document.querySelector('[data-region][aria-pressed="true"]');
   return pressed && pressed.dataset.region === "usa" ? "USA" : "Europe";
+}
+
+function regionDisplay(region) {
+  return region === "USA" || region === "usa" ? t("js.regionUsa") : t("js.regionEurope");
 }
 
 function $(id) {
@@ -64,7 +70,7 @@ function sectionInfo(el) {
   const own = el.matches(".kpi, .source-card, .map-frame, .bars, .table-wrap, .panel, .downloads")
     ? clip(el.innerText || "", 80)
     : "";
-  const title = (el.dataset.commentTitle || own || (heading && heading.textContent) || section.id || "Page").trim();
+  const title = (el.dataset.commentTitle || own || (heading && heading.textContent) || section.id || t("js.page")).trim();
   const id = el.id || section.id || "page";
   return { title, id: el.dataset.commentId || id, sectionId: section.id || id };
 }
@@ -94,7 +100,7 @@ function formValues(prefix) {
   const category = document.querySelector(`input[name="${prefix}-category"]:checked`);
   return {
     region: $(`${prefix}-region`).value,
-    section: $(`${prefix}-section`).value.trim() || "How you can help",
+    section: $(`${prefix}-section`).value.trim() || t("js.helpSection"),
     sectionId: prefix === "drawer" ? $("drawer-section-id").textContent.trim() : $("help-section-id").value,
     quote: $(`${prefix}-quote`).value.trim(),
     category: category ? category.value : "Correction",
@@ -106,7 +112,7 @@ function formValues(prefix) {
 
 function shortSummary(values) {
   const source = values.message || values.quote || values.section;
-  return clip(source, 72) || "Reader note";
+  return clip(source, 72) || t("js.readerNote");
 }
 
 function issueTitle(values) {
@@ -176,12 +182,12 @@ function bindForm(prefix) {
         await navigator.clipboard.writeText(text);
         if (status) {
           status.hidden = false;
-          status.textContent = "Copied. Paste the message into your email.";
+          status.textContent = t("js.copied");
         }
       } catch {
         if (status) {
           status.hidden = false;
-          status.textContent = "Copy failed. Select the message fields and copy them yourself.";
+          status.textContent = t("js.copyFailed");
         }
       }
     });
@@ -197,7 +203,7 @@ function bindForm(prefix) {
         const status = $(`${prefix}-status`);
         if (status) {
           status.hidden = false;
-          status.textContent = "Write a message before you send it.";
+          status.textContent = t("js.writeMessage");
         }
         $(`${prefix}-message`).focus();
         return;
@@ -303,7 +309,7 @@ function renderFeed(items) {
   const host = $("feedback-feed");
   if (!host) return;
   if (!items.length) {
-    host.innerHTML = `<p class="feed-empty">No public notes yet. If you see something to correct, leave the first one.</p>`;
+    host.innerHTML = `<p class="feed-empty">${t("js.noNotes")}</p>`;
     return;
   }
   host.innerHTML = items.map((item) => {
@@ -312,15 +318,15 @@ function renderFeed(items) {
         <p class="feedback-reply-label">${escapeHtml(reply.author || "Martin Reiter")}</p>
         <p>${escapeHtml(reply.body)}</p>
       </div>`).join("");
-    return `<article class="feedback-card" data-commentable data-comment-id="note-${escapeHtml(item.id)}" data-comment-title="${escapeHtml(item.section || "Public note")}">
+    return `<article class="feedback-card" data-commentable data-comment-id="note-${escapeHtml(item.id)}" data-comment-title="${escapeHtml(item.section || t("js.publicNote"))}">
       <p class="source-meta">
-        ${item.region ? `<span class="badge">${escapeHtml(item.region)}</span>` : ""}
+        ${item.region ? `<span class="badge">${escapeHtml(regionDisplay(item.region))}</span>` : ""}
         ${item.section ? `<span class="badge">${escapeHtml(item.section)}</span>` : ""}
         ${item.category ? `<span class="badge">${escapeHtml(item.category)}</span>` : ""}
       </p>
       ${item.quote ? `<blockquote>${escapeHtml(item.quote)}</blockquote>` : ""}
       <p>${escapeHtml(item.comment)}</p>
-      <p class="note">${escapeHtml(item.name || "A reader")}${item.location ? ", " + escapeHtml(item.location) : ""}${item.url ? ` · <a href="${escapeHtml(item.url)}">Open on GitHub</a>` : ""}</p>
+      <p class="note">${escapeHtml(item.name || t("js.aReader"))}${item.location ? ", " + escapeHtml(item.location) : ""}${item.url ? ` · <a href="${escapeHtml(item.url)}">${escapeHtml(t("js.openGithub"))}</a>` : ""}</p>
       ${replies}
     </article>`;
   }).join("");
@@ -341,7 +347,7 @@ async function loadGithubNotes() {
         const comments = await commentsRes.json();
         comments.forEach((comment) => {
           replies.push({
-            author: comment.user && comment.user.login === OWNER ? "Martin Reiter" : (comment.user && comment.user.login) || "Reply",
+            author: comment.user && comment.user.login === OWNER ? "Martin Reiter" : (comment.user && comment.user.login) || t("js.reply"),
             body: comment.body,
           });
         });
@@ -355,7 +361,7 @@ async function loadGithubNotes() {
       category: parsed.category,
       quote: parsed.quote === "(none)" ? "" : parsed.quote,
       comment: parsed.comment,
-      name: parsed.name || (issue.user && issue.user.login) || "A reader",
+      name: parsed.name || (issue.user && issue.user.login) || t("js.aReader"),
       location: parsed.location,
       url: issue.html_url,
       createdAt: issue.created_at,
@@ -379,7 +385,7 @@ async function loadStaticNotes() {
       category: item.category || "",
       quote: item.quote || "",
       comment: item.comment || item.message || "",
-      name: item.name || "A reader",
+      name: item.name || t("js.aReader"),
       location: item.location || "",
       url: item.url || "",
       createdAt: item.createdAt || "",
@@ -390,6 +396,13 @@ async function loadStaticNotes() {
   }
 }
 
+let lastFeed = [];
+
+export function refreshFeedback() {
+  renderFeed(lastFeed);
+  markCommentable();
+}
+
 export async function loadFeedbackFeed() {
   const [githubNotes, staticNotes] = await Promise.all([
     loadGithubNotes().catch(() => []),
@@ -398,6 +411,7 @@ export async function loadFeedbackFeed() {
   const seen = new Set(githubNotes.map((item) => item.id));
   const merged = githubNotes.concat(staticNotes.filter((item) => !seen.has(item.id)));
   merged.sort((a, b) => String(b.createdAt).localeCompare(String(a.createdAt)));
+  lastFeed = merged;
   renderFeed(merged);
   markCommentable();
 }

@@ -1,13 +1,18 @@
 import { markCommentable } from "./feedback.js";
+import { t } from "./i18n/index.js";
 
-const CATEGORY_LABELS = {
-  statistical_data_europe: "Europe and Ukraine data",
-  statistical_data_usa: "USA data",
-  global_and_scientific_benchmarks: "Global and scientific benchmarks",
-  regenerative_agronomy_practitioners: "Regenerative agronomy practitioners",
-  australian_soil_research: "Australian soil hubs",
-  ai_and_knowledge_tools: "AI and knowledge tools",
+const CATEGORY_KEYS = {
+  statistical_data_europe: "js.catEurope",
+  statistical_data_usa: "js.catUsa",
+  global_and_scientific_benchmarks: "js.catGlobal",
+  regenerative_agronomy_practitioners: "js.catRegen",
+  australian_soil_research: "js.catSoil",
+  ai_and_knowledge_tools: "js.catAi",
 };
+
+function categoryLabel(category) {
+  return CATEGORY_KEYS[category] ? t(CATEGORY_KEYS[category]) : category;
+}
 
 const sourceState = {
   filter: "all",
@@ -29,7 +34,7 @@ function matchesFilter(item) {
 function matchesQuery(item) {
   const q = sourceState.query.trim().toLowerCase();
   if (!q) return true;
-  const hay = [item.name, item.organization_or_author, item.what_it_covers, item.region, CATEGORY_LABELS[item.category]]
+  const hay = [item.name, item.organization_or_author, item.what_it_covers, item.region, categoryLabel(item.category)]
     .join(" ")
     .toLowerCase();
   return hay.includes(q);
@@ -42,22 +47,22 @@ function renderSources() {
   const visible = sourceState.items.filter((item) => matchesFilter(item) && matchesQuery(item));
   if (count) {
     count.textContent = visible.length === 1
-      ? "1 source shown."
-      : visible.length + " sources shown.";
+      ? t("js.sourcesOne")
+      : t("js.sourcesMany", { n: visible.length });
   }
   if (!visible.length) {
-    host.innerHTML = `<p class="note">No sources match that search.</p>`;
+    host.innerHTML = `<p class="note">${t("js.noSources")}</p>`;
     return;
   }
   host.innerHTML = visible.map((item) => {
     const used = item.used_in_project
-      ? `<span class="badge badge-used">Used in model</span>`
-      : `<span class="badge">Further reading</span>`;
+      ? `<span class="badge badge-used">${t("js.usedInModel")}</span>`
+      : `<span class="badge">${t("js.furtherReading")}</span>`;
     return `<article class="source-card" data-commentable data-comment-id="source-${escapeAttr(item.name)}" data-comment-title="${escapeAttr(item.name)}">
       <p class="source-meta">
         <span class="badge">${escapeHtml(item.region)}</span>
         ${used}
-        <span class="badge">${escapeHtml(CATEGORY_LABELS[item.category] || item.category)}</span>
+        <span class="badge">${escapeHtml(categoryLabel(item.category))}</span>
       </p>
       <h3><a href="${escapeAttr(item.url)}" target="_blank" rel="noopener noreferrer">${escapeHtml(item.name)}</a></h3>
       <p class="source-org">${escapeHtml(item.organization_or_author)}</p>
@@ -102,4 +107,9 @@ export async function initSources() {
   });
   renderSources();
   return sourceState.items.length;
+}
+
+export function refreshSources() {
+  if (!sourceState.items.length) return;
+  renderSources();
 }
