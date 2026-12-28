@@ -1,0 +1,34 @@
+record_type,line_item,scope,usd_bn_per_yr_38_8b,usd_bn_per_yr_26_7b,eligible_mha,eligible_mac,rate_usd_per_ha,rate_usd_per_ac,notes
+farm_bill_destination,Regenerative farm contracts — Tier 1 (first 100 ha/247 ac),USA,4.41,3.03,38.32,94.69,115.0,46.54,Higher per-hectare rate for family farms (~25% of US enrolled acres)
+farm_bill_destination,"Regenerative farm contracts — Tier 2 (>100 ha, $100k owner cap)",USA,6.9,4.75,114.95,284.05,60.0,24.28,"Lower marginal rate above 100 ha; hard $100,000/yr cap per beneficial owner"
+farm_bill_destination,Independent agronomy & farmer transition advisory,USA,1.2,0.83,153.27,378.74,7.83,3.17,NRCS & public soil-health agronomists
+farm_bill_destination,Transition yield-dip bridge (Years 1-5 on converting arable),USA,3.5,2.41,60.45,149.38,57.9,23.43,Tapers to $0 after Year 6; recycles into whole-farm conservation
+farm_bill_destination,"CAFO buyouts, lender debt-floors & worker retraining",USA,6.5,4.47,0.0,0.0,0.0,0.0,Debt-protection floor for mortgaged barns + worker retraining; tapers after Year 7
+farm_bill_destination,10% on-farm habitat reserve (strictly on enrolled farms),USA,1.7,1.17,17.03,42.08,100.0,40.47,"17.03M ha hedgerows, prairie strips, riparian buffers on enrolled farms"
+farm_bill_destination,"Priority prairie, Ogallala & wetland restoration",USA,3.6,2.48,45.0,111.2,80.0,32.37,55.00M ha (135.9M ac) publicly funded restoration; remaining private surplus stays unpaid private use/ranching
+farm_bill_destination,Wildfire-resilient mixed-canopy forestry & grazed firebreaks,USA,1.5,1.03,0.0,0.0,0.0,0.0,Fuel-load reduction & prescribed/grazed firebreaks on Western/Southern forests
+farm_bill_destination,"2,500 regional USDA-inspected abattoirs + FSIS inspectors + IQF/fiber mills",USA,3.6,2.48,0.0,0.0,0.0,0.0,Built in Years 1-5 BEFORE binding CAFO phase-out; funds FSIS veterinary inspectors
+farm_bill_destination,"Aquifer metering & water conservation (Ogallala, CA SGMA, Colorado)",USA,1.8,1.24,0.0,0.0,0.0,0.0,State-compact groundwater metering & basin recharge
+farm_bill_destination,Satellite monitoring & 5-year regional soil benchmarks,USA,0.8,0.55,313.74,775.27,2.55,1.03,Soil organic carbon & nitrate verification
+farm_bill_destination,Whole-farm weather & market stabilization reserve,USA,3.29,2.26,0.0,0.0,0.0,0.0,Replaces distortive monoculture crop insurance with whole-farm resilience
+farm_bill_total,TOTAL US NON-SNAP FARM BILL REWIRING BUDGET (STEADY STATE),USA,38.8,26.7,153.27,378.74,253.15,102.45,CBO Feb 2026 FY27-36: $98.50B SNAP untouched + $38.80B non-SNAP = $137.30B total; exact $26.70B reduced floor; $100k owner cap
+farm_bill_10yr_schedule,Year 1 US non-SNAP Farm Bill cash flow (Legacy 21.60 + Regen 3.20 + Transition 6.50 + Nature/Water 5.50 + Reserve 2.00),USA,38.8,,,,,,20%/yr legacy phase-out starts Year 1; zero Y1-Y2 double-spending
+farm_bill_10yr_schedule,Year 2 US non-SNAP Farm Bill cash flow (Legacy 16.20 + Regen 6.00 + Transition 8.50 + Nature/Water 6.10 + Reserve 2.00),USA,38.8,,,,,,20%/yr legacy phase-out starts Year 1; zero Y1-Y2 double-spending
+farm_bill_10yr_schedule,Year 3 US non-SNAP Farm Bill cash flow (Legacy 10.80 + Regen 8.50 + Transition 10.50 + Nature/Water 7.00 + Reserve 2.00),USA,38.8,,,,,,20%/yr legacy phase-out starts Year 1; zero Y1-Y2 double-spending
+farm_bill_10yr_schedule,Year 4 US non-SNAP Farm Bill cash flow (Legacy 5.40 + Regen 9.50 + Transition 12.50 + Nature/Water 8.40 + Reserve 3.00),USA,38.8,,,,,,20%/yr legacy phase-out starts Year 1; zero Y1-Y2 double-spending
+farm_bill_10yr_schedule,Year 5 US non-SNAP Farm Bill cash flow (Legacy 0.00 + Regen 11.31 + Transition 12.60 + Nature/Water 9.50 + Reserve 5.39),USA,38.8,,,,,,20%/yr legacy phase-out starts Year 1; zero Y1-Y2 double-spending
+farm_bill_10yr_schedule,Year 6 US non-SNAP Farm Bill cash flow (Legacy 0.00 + Regen 11.31 + Transition 11.50 + Nature/Water 10.50 + Reserve 5.49),USA,38.8,,,,,,20%/yr legacy phase-out starts Year 1; zero Y1-Y2 double-spending
+farm_bill_10yr_schedule,Year 7 US non-SNAP Farm Bill cash flow (Legacy 0.00 + Regen 11.31 + Transition 9.50 + Nature/Water 12.00 + Reserve 5.99),USA,38.8,,,,,,20%/yr legacy phase-out starts Year 1; zero Y1-Y2 double-spending
+farm_bill_10yr_schedule,Year 8 US non-SNAP Farm Bill cash flow (Legacy 0.00 + Regen 11.31 + Transition 7.50 + Nature/Water 13.50 + Reserve 6.49),USA,38.8,,,,,,20%/yr legacy phase-out starts Year 1; zero Y1-Y2 double-spending
+farm_bill_10yr_schedule,Year 9 US non-SNAP Farm Bill cash flow (Legacy 0.00 + Regen 11.31 + Transition 5.50 + Nature/Water 15.00 + Reserve 6.99),USA,38.8,,,,,,20%/yr legacy phase-out starts Year 1; zero Y1-Y2 double-spending
+farm_bill_10yr_schedule,Year 10 US non-SNAP Farm Bill cash flow (Legacy 0.00 + Regen 11.31 + Transition 3.50 + Nature/Water 16.50 + Reserve 7.49),USA,38.8,,,,,,20%/yr legacy phase-out starts Year 1; zero Y1-Y2 double-spending
+input_saving,"Synthetic N/P/K fertilizers avoided (-70% net of ~$34B USDA ERS spend; retains 30% for lime, rock P/K)",USA,-23.8,,,,,,Exact 70% net saving on $34.0B USDA ERS fertilizer baseline
+input_saving,Synthetic pesticides & herbicides eliminated (USDA ERS $20.0B spend net of $2.5B biologicals),USA,-17.5,,,,,,Exact $20.0B - $2.5B = $17.5B net saving; no biological double-count
+input_saving,Veterinary & confinement antibiotic savings,USA,-1.5,,,,,,Lower stocking density & pasture immunity (domestic feed NOT double-counted)
+input_saving,Farm fuel & diesel (realistic organic parity: less N-spreading offset by mechanical weeding),USA,0.0,,,,,,Conservative parity matching Europe v2
+new_cost,Higher on-farm labor (~0.65M net new US FTE at $55k loaded wage),USA,35.75,,,,,,Realistic US agricultural wages including payroll taxes & benefits
+new_cost,"Decentralized regional USDA-inspected abattoirs (2,500 units + FSIS inspectors, 4% WACC + opex)",USA,7.5,,,,,,Breaks Big Four bottleneck (85% beef / 67% pork) with 4% WACC + FSIS staffing
+new_cost,"Cold-chain, IQF freezing, root-cellar & domestic hemp/flax/wool mills",USA,4.5,,,,,,Regional food processing & natural fiber infrastructure at 4% WACC
+new_cost,"Cover-crop seed, soil/sap diagnostics & advisory (excl. $2.5B biologicals netted above)",USA,3.75,,,,,,No double-count with biologicals netted in pesticide line
+new_cost,"Silvopasture fencing, water infrastructure, HPAI/feral-hog biosecurity & forestry co-opex",USA,7.0,,,,,,"Includes double-fencing, HPAI shelters & 4% WACC on transition capex"
+net_cost,NET STEADY-STATE US FARM-TO-PROCESSING COST DELTA (Central),USA,15.7,,,,,,"Honest range: +$4B to +$32B/yr (+0.16% to +1.27% of $2.51T US total food spend, buffered by lower meat/UPF share)"

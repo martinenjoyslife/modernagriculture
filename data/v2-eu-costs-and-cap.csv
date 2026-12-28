@@ -1,0 +1,36 @@
+record_type,line_item,scope,eur_bn_per_yr,eligible_mha,rate_eur_per_ha,notes
+cap_destination,Regenerative farm contracts — Tier 1 (first 100 ha/farm),EU-27,11.66,59.82,195.0,Higher per-hectare rate for small/medium family farms; requires 25% ley + 10% habitat
+cap_destination,"Regenerative farm contracts — Tier 2 (>100 ha, €100k owner cap)",EU-27,8.41,73.12,115.0,"Lower marginal rate above 100 ha; hard €100,000/yr cap per beneficial owner"
+cap_destination,Independent agronomy & farmer transition advisory,EU-27,1.5,132.94,11.28,Public soil-health agronomists replacing agrochemical sales reps
+cap_destination,"Transition yield-dip bridge (Years 1-5, €90/ha on 50M ha/yr converting cohort)",EU-27,4.5,50.0,90.0,Covers 81M ha staggered across Years 1-5 at €90/ha; tapers to €0 after Year 6
+cap_destination,"CAFO livestock buyouts, lender debt-floors & retraining",EU-27,8.0,0.0,0.0,Debt-protection floor for mortgaged barns + worker retraining; tapers after Year 7
+cap_destination,10% mandatory on-farm habitat reserve,EU-27,2.83,15.74,180.0,"15.74M ha hedgerows, wetlands, wildflower strips, riparian buffers"
+cap_destination,Drained peatland rewetting & paludiculture,EU-27,1.05,3.0,350.0,"3.00M ha priority EU peatlands (DE, NL, PL, IE, Baltics)"
+cap_destination,Extensive conservation grazing & firebreak restoration,EU-27,0.86,5.72,150.0,5.72M ha conservation grassland & Mediterranean grazed firebreaks
+cap_destination,Monoculture forest conversion co-funding (Dauerwald),EU-27,2.0,0.0,0.0,Co-funds spruce/pine monoculture conversion to mixed native uneven-aged forest
+cap_destination,"Local processing, 3,500 regional abattoirs, IQF & fiber mills",EU-27,5.0,0.0,0.0,Builds abattoir capacity & OV veterinary staffing in Years 1-5 BEFORE binding CAFO phase-out
+cap_destination,"Water metering, rainwater ponds & basin reuse",EU-27,2.5,0.0,0.0,"Mandatory groundwater metering in Iberian, Po & southern basins"
+cap_destination,Satellite monitoring & 5-year regional soil benchmarks,EU-27,0.8,157.4,5.08,Remote sensing + soil organic carbon verification
+cap_destination,Drought crisis & market stabilization reserve,EU-27,5.89,0.0,0.0,Whole-farm weather & market buffer; absorbs transition timing variance
+cap_total,TOTAL EU-27 CAP REWIRING BUDGET (STEADY STATE),EU-27,55.0,132.94,413.72,Annualized €55.00B/yr; €100k/owner cap; Y1-Y10 schedule below stays <= €55.00B every year
+cap_10yr_schedule,Year 1 EU-27 CAP cash flow (Legacy 30.80 + Regen 4.50 + Transition 9.50 + Nature/Water 6.20 + Reserve 4.00),EU-27,55.0,,,20%/yr legacy phase-out starts Year 1; zero Y1-Y2 double-spending
+cap_10yr_schedule,Year 2 EU-27 CAP cash flow (Legacy 23.10 + Regen 9.00 + Transition 12.50 + Nature/Water 6.90 + Reserve 3.50),EU-27,55.0,,,20%/yr legacy phase-out starts Year 1; zero Y1-Y2 double-spending
+cap_10yr_schedule,Year 3 EU-27 CAP cash flow (Legacy 15.40 + Regen 13.50 + Transition 15.00 + Nature/Water 7.60 + Reserve 3.50),EU-27,55.0,,,20%/yr legacy phase-out starts Year 1; zero Y1-Y2 double-spending
+cap_10yr_schedule,Year 4 EU-27 CAP cash flow (Legacy 7.70 + Regen 16.50 + Transition 18.00 + Nature/Water 8.80 + Reserve 4.00),EU-27,55.0,,,20%/yr legacy phase-out starts Year 1; zero Y1-Y2 double-spending
+cap_10yr_schedule,Year 5 EU-27 CAP cash flow (Legacy 0.00 + Regen 19.00 + Transition 20.50 + Nature/Water 10.50 + Reserve 5.00),EU-27,55.0,,,20%/yr legacy phase-out starts Year 1; zero Y1-Y2 double-spending
+cap_10yr_schedule,Year 6 EU-27 CAP cash flow (Legacy 0.00 + Regen 20.07 + Transition 18.50 + Nature/Water 11.50 + Reserve 4.93),EU-27,55.0,,,20%/yr legacy phase-out starts Year 1; zero Y1-Y2 double-spending
+cap_10yr_schedule,Year 7 EU-27 CAP cash flow (Legacy 0.00 + Regen 20.07 + Transition 16.50 + Nature/Water 12.50 + Reserve 5.93),EU-27,55.0,,,20%/yr legacy phase-out starts Year 1; zero Y1-Y2 double-spending
+cap_10yr_schedule,Year 8 EU-27 CAP cash flow (Legacy 0.00 + Regen 20.07 + Transition 13.50 + Nature/Water 14.00 + Reserve 7.43),EU-27,55.0,,,20%/yr legacy phase-out starts Year 1; zero Y1-Y2 double-spending
+cap_10yr_schedule,Year 9 EU-27 CAP cash flow (Legacy 0.00 + Regen 20.07 + Transition 10.50 + Nature/Water 15.50 + Reserve 8.93),EU-27,55.0,,,20%/yr legacy phase-out starts Year 1; zero Y1-Y2 double-spending
+cap_10yr_schedule,Year 10 EU-27 CAP cash flow (Legacy 0.00 + Regen 20.07 + Transition 7.50 + Nature/Water 17.50 + Reserve 9.93),EU-27,55.0,,,20%/yr legacy phase-out starts Year 1; zero Y1-Y2 double-spending
+input_saving,"Synthetic N/P/K fertilizers avoided (-70% net; retains 30% for lime, rock P/K, trace minerals)",EU-27,-15.0,,,Eurostat EU-27 fertilizer spend minus mineral P/K replacement
+input_saving,Synthetic pesticides & herbicides eliminated (net of €2.5B biologicals/copper alternatives),EU-27,-11.5,,,Eurostat plant protection spend net of biologicals
+input_saving,Imported soy & overseas confinement feed avoided (imports only; no domestic double-count),EU-27,-14.0,,,Reconciled strictly to imported soy/feed (~30 Mt EU soy imports avoided); domestic feed is already priced inside crop labor/land
+input_saving,Veterinary & antibiotic savings (lower confinement density),EU-27,-1.5,,,EU-27 scope
+input_saving,Farm fuel & diesel (realistic organic parity: less N-spreading offset by mechanical weeding),EU-27,0.0,,,EU FADN organic fuel parity
+new_cost,Higher on-farm labor (~0.9M net new EU-27 FTE at €45k loaded cost),EU-27,40.5,,,Western/Central EU loaded agricultural wage
+new_cost,"Decentralized local abattoirs (3,500 regional/mobile units + OV inspectors, 4% WACC + opex)",EU-27,9.0,,,Includes official veterinarian staffing & 4% cost of capital
+new_cost,"Cold-chain, IQF freezing, root-cellar & fiber processing mills (flax/hemp/wool)",EU-27,5.5,,,Includes €10B fiber mill + €25B cold-chain at 4% WACC + opex
+new_cost,"Cover-crop seed, soil/sap diagnostics & advisory (excl. biologicals already netted above)",EU-27,4.5,,,No double-count with €2.5B biologicals netted in pesticide line
+new_cost,"Silvopasture fencing, water ponds, biosecurity (ASF/HPAI) & forestry conversion co-opex",EU-27,8.0,,,Includes 4% WACC on transition capex + ASF double-fencing & HPAI shelters
+net_cost,NET STEADY-STATE EU-27 FARM-TO-PROCESSING COST DELTA (Central),EU-27,25.5,,,"Honest range: +€10B to +€42B/yr (+0.7% to +3.1% of €1,350B EU-27 retail food spend, buffered by lower meat share)"

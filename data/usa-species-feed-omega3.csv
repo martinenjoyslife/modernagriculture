@@ -1,0 +1,8 @@
+species,us_primary_output_mt,basis,central_fcr_or_dm_ratio,forage_offset_pct,net_feed_or_dm_mt,arable_feed_or_grass_mha,target_n6_n3_ratio,biosecurity_and_nutrition_notes
+"Dairy cattle (100% forage, incl. 10% calf milk)",67.91,gross_raw_milk,1.4 kg DM/kg gross milk,100% forage,95.1,Shared forage pool,1:1 to 2:1,5.2 t/cow/yr; 13.06M cows produce 67.91 Mt gross milk (61.73 human + 6.17 calf); covers 22% replacement heifers
+Beef cattle (dairy-beef + grass-fed suckler),3.88,carcass,20.0 dairy-calf / 32.0 suckler kg DM/kg,100% forage,68.0,Humid + 25% Western range,1:1 to 2:1,3.35 Mt dairy-origin + 0.53 Mt suckler; zero feedlot corn
+Sheep & goats (rangeland/silvopasture),0.86,carcass,30.0 kg DM/kg carcass,100% forage,25.7,Humid + 25% Western range,1:1 to 2:1,Western rangeland + silvopasture; wool co-product
+Pigs (outdoor/extensive heritage),2.25,carcass,5.0 kg feed/kg carcass,6%,10.55,Part of 13.40M ha mono feed,3:1 to 5:1,Double-fencing against feral hogs (ASF reservoir if it arrives); 2.5% extruded flaxseed + whey + BSG
+Broiler chickens (slow-growing pastured),3.24,carcass,4.1 kg feed/kg carcass,4%,12.76,Part of 13.40M ha mono feed,3:1 to 5:1,HPAI winter shelter protocols; realistic slow-growing broiler FCR
+Laying hens (pastured/organic),6.35,shell_on_eggs,2.75 kg feed/kg egg,6%,16.41,Part of 13.40M ha mono feed,2:1 to 4:1,Explicit 12% shell weight included; HPAI covered verandas in migration zones
+Aquaculture (fed trout + catfish only; bivalves unfed),0.69,edible_fillet,1.4 kg feed/kg live (50% fillet),0%,1.93,0.6,<1:1,Total feed 1.93 Mt (1.25 Mt plant + 35% marine trimmings/algae oil); bivalves excluded from fed row

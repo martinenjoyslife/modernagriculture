@@ -1,0 +1,8 @@
+species,eu27_primary_output_mt,basis,central_fcr_or_dm_ratio,forage_offset_pct,net_feed_or_dm_mt,arable_feed_or_grass_mha,target_n6_n3_ratio,biosecurity_and_nutrition_notes
+"Dairy cattle (100% forage, incl. 10% calf milk)",89.12,gross_raw_milk,1.4 kg DM/kg gross milk,100% forage,124.8,Shared forage pool,1:1 to 2:1,5.0 t/cow/yr; 17.82M dairy cows produce 89.12 Mt gross milk (81.01 Mt human + 8.10 Mt organic calf milk); covers 22% replacement heifers
+Beef cattle (dairy-beef + suckler),4.96,carcass,20.0 dairy-calf / 32.0 suckler kg DM/kg,100% forage,81.9,Shared forage pool,1:1 to 2:1,4.57 Mt dairy-origin + 0.39 Mt suckler; zero grain finishing
+Sheep & goats (upland/orchard),1.13,carcass,30.0 kg DM/kg carcass,100% forage,33.8,Shared forage pool,1:1 to 2:1,Upland/alpine + orchard/vineyard grazing; produces wool co-product
+Pigs (outdoor/extensive heritage),2.95,carcass,5.0 kg feed/kg carcass,6%,13.85,Part of 19.23M ha mono feed,3:1 to 5:1,ASF double-fencing mandatory; 2.5% extruded linseed + whey + BSG
+Broiler chickens (slow-growing),4.25,carcass,4.1 kg feed/kg carcass,4%,16.75,Part of 19.23M ha mono feed,3:1 to 5:1,HPAI winter housing protocols; realistic slow-growing broiler FCR
+Laying hens (organic/free-range),8.33,shell_on_eggs,2.75 kg feed/kg egg,6%,21.53,Part of 19.23M ha mono feed,2:1 to 4:1,Explicit 12% shell weight included; HPAI covered verandas in winter
+Aquaculture (fed carp + trout only; bivalves unfed),0.9,edible_fillet,1.4 kg feed/kg live (50% fillet),0%,2.53,0.84,<1:1,Total feed 2.53 Mt (1.64 Mt plant + 35% marine trimmings/algae oil); bivalves excluded from fed row
