@@ -1,0 +1,18 @@
+section,metric,value,unit,notes
+baseline,Ukraine pre-war UAA (FAOSTAT),41.311,M ha,32.924 arable + 0.853 perm crops + 7.534 perm grass
+baseline,Ukraine war-accessible UAA (2026),33.811,M ha,Excludes ~6.50M ha occupied + ~1.00M ha front-line unsafe
+domestic,Ukraine domestic productive land (Central),10.963,M ha,Feeds 38.98M Ukrainians; imports Med olive oil & rice via EU trade (0.00 ha Ukrainian olives/rice)
+domestic,Ukraine domestic olive groves,0.0,M ha,Not grown in Ukraine's continental/steppe climate: Continental/steppe Ukraine does not grow olives
+domestic,Ukraine domestic rice area,0.0,M ha,Not grown in Ukraine's continental/steppe climate: Imported via Med EU trade
+export_rotation,Ukraine regenerative export land (50% cropland headroom),11.27,M ha,Realistic steppe/chernozem export rotation with zero olives/rice and zero orphaned forage
+export_rotation,Export fertility leys (25% -> feeds export grass-fed dairy/beef),2.817,M ha,Paired with export grass-fed ruminants; zero orphaned DM
+export_rotation,"Export organic food cereals (35%: wheat, oats, barley)",3.944,M ha,Replaces conventional grain exports
+export_rotation,"Export grain legumes (25%: peas, lentils, organic soy)",2.817,M ha,Supplies EU-27 protein deficit
+export_rotation,"Export oilseeds (15%: high-oleic sunflower, rapeseed, flax)",1.69,M ha,Climate-native Ukrainian oilseeds
+export_rotation,Export olive groves & rice,0.0,M ha,Zero; continental steppe rotation
+totals,Ukraine total enrolled productive land (domestic + export),22.233,M ha,Active regenerative farming
+totals,Ukraine 10% habitat + restoration land,19.078,M ha,4.13M ha habitat + 14.95M ha steppe/wetland/shelterbelt restoration
+cap_accession,Ukraine regenerative CAP uncapped,10.308,EUR B/yr,Before €100k/owner cap
+cap_accession,Ukraine regenerative CAP capped (€100k/owner),8.951,EUR B/yr,Saves €1.357B/yr from agroholdings; below Council (€13.79B/yr) & Bruegel (€12.14B/yr) legacy estimates
+pooled,EU-27 + Ukraine Central cropland headroom,23.04,M ha,Pooled peacetime Central; olive groves strictly inside EU-27 Med cap
+pooled,EU-27 + Ukraine Adverse cropland headroom,-15.65,M ha,Honest stress test under Adverse yields + 20% waste
