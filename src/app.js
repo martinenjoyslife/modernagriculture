@@ -1,5 +1,7 @@
 import europe from "./data/europe-map.json";
 import usaMap from "./data/usa-map.json";
+import { initSources } from "./sources.js";
+import { initFeedback, markCommentable } from "./feedback.js";
 
 const FILES = [
   "v2-diet-and-land.csv",
@@ -649,6 +651,7 @@ function renderAll() {
   renderMap();
   renderUkraineCap();
   renderDownloads();
+  markCommentable();
 }
 
 async function load() {
@@ -700,6 +703,12 @@ document.addEventListener("change", (event) => {
     state.overlay = event.target.checked;
     renderMap();
   }
+});
+
+initFeedback();
+initSources().catch((err) => {
+  $("load-error").hidden = false;
+  $("load-error").textContent = err.message;
 });
 
 load().catch((err) => {
