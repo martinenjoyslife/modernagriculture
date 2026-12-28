@@ -19,9 +19,9 @@
     <link rel="icon" href="/og.jpg" />
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;600;700&family=Source+Serif+4:opsz,wght@8..60,600;8..60,650&display=swap" rel="stylesheet" />
-    <script type="module" crossorigin src="/assets/index-BztlhgUD.js"></script>
-    <link rel="stylesheet" crossorigin href="/assets/index-AFCMmQgF.css">
+    <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600;700&family=Source+Serif+4:opsz,wght@8..60,500;8..60,600;8..60,650&display=swap" rel="stylesheet" />
+    <script type="module" crossorigin src="/assets/index-CbTxRpxy.js"></script>
+    <link rel="stylesheet" crossorigin href="/assets/index-B_zoVVsf.css">
   </head>
   <body>
     <a class="skip" href="#main">Skip to content</a>
@@ -53,8 +53,12 @@
     <main id="main">
       <p class="wrap warning" id="load-error" hidden></p>
 
-      <section class="hero wrap" id="intro">
-        <p class="jump"><a href="#plan">Jump to the model</a></p>
+      <section class="hero" id="intro">
+        <figure class="hero-photo">
+          <img src="/images/hero-fields.jpg" alt="Rolling green crop fields with scattered trees under an open sky" width="1920" height="1080" loading="eager" />
+        </figure>
+        <div class="wrap hero-copy">
+        <p class="kicker">Europe and the USA</p>
         <h1>Growing Better Food</h1>
         <div class="eu-only">
           <p class="lede">AI is about to deliver productivity gains on the scale of the first Industrial Revolution. Many people conclude that we should use those gains to live a life of leisure on universal basic income. I think that would be horrible, because it treats work as a chore. Work is an essential part of a human life.</p>
@@ -92,6 +96,7 @@
           <button class="btn" type="button" data-scope="combined" aria-pressed="false">EU-27 + Ukraine</button>
         </div>
         <div class="kpis" id="kpis"></div>
+        </div>
       </section>
 
       <section id="today">
@@ -214,8 +219,8 @@
         <div class="wrap">
                     <h2 class="eu-only">What we grow where</h2>
           <h2 class="us-only" hidden>What we grow where</h2>
-          <p class="eu-only">EU-27 has 157.40M ha of farmland and can feed 449.20M people on 132.94M ha. The map opens on that future. Switch to Today to see the specialized grain belts, dense livestock regions and drained peat we start from.</p>
-          <p class="us-only" hidden>America's 313.74M ha (775.27M ac) of private utilized agricultural area divides across eight adapted USDA Farm Resource Regions. Federal public grazing lands (BLM and USFS, 92.27M ha / 228.0M ac) sit outside private farmland so zero land is double-counted.</p>
+          <p class="eu-only">EU-27 has 157.40M ha of farmland and can feed 449.20M people on 132.94M ha. The map opens on that future and follows climate, soil and farming country. Switch to Today to see the specialized grain belts, dense livestock regions and drained peat we start from.</p>
+          <p class="us-only" hidden>America's 313.74M ha (775.27M ac) of private utilized agricultural area is drawn as farming country: Corn Belt loess, the Great Plains, Pacific valleys, the Delta and the arid West. Federal public grazing lands (BLM and USFS, 92.27M ha / 228.0M ac) sit outside private farmland so zero land is double-counted.</p>
           <div class="scope-switch" role="group" aria-label="Europe scope for the map">
             <button class="btn" type="button" data-scope="eu27" aria-pressed="true">EU-27</button>
             <button class="btn" type="button" data-scope="combined" aria-pressed="false">EU-27 + Ukraine</button>
@@ -254,8 +259,6 @@
                 </tbody>
               </table>
             </div>
-            <h3>Outside the EU</h3>
-            <p>The United Kingdom has 16.80M ha of agricultural land. In the Central plan it produces food on 13.6M ha, reserves 1.68M ha for habitat and restores 1.52M ha. Switzerland and Norway together have 2.02M ha, of which 1.64M ha remain productive, 0.20M ha become habitat and 0.18M ha are restored. Their national farm programs pay for these changes. None of this land or spending enters the EU-27 totals.</p>
             <h3>Places that must change</h3>
             <p>Factory livestock has overloaded Brittany, the Low Countries and the Po Valley with manure. Brittany had 6.66M pigs, 54% of all French pigs, and 84.20M poultry in the 2023 Eurostat farm survey. The Netherlands had 10.83M pigs, Flanders 5.04M and Denmark 10.82M. Lombardy in the Po Valley had 4.18M pigs. Catalonia had 7.78M, the most of any EU region. These farms import feed and produce more manure than the surrounding land can absorb.</p>
             <p>Farmers here receive the same barn buyouts and are paid to convert to pasture, vegetables or mixed rotations. The Netherlands and Flanders, together with Denmark and northwest Germany, return drained fen and peat pasture to wetland. Brittany moves to grass dairy alongside fiber flax and orchards. The Po Valley keeps rice and other cereals, plus legumes and hay-fed Parmigiano-Reggiano dairy.</p>
@@ -263,8 +266,6 @@
             <p>Single-species Norway spruce plantations across Austria, Germany, Czechia and Poland suffer from drought and windthrow, followed by bark beetles. We convert these plantations into continuous-cover mixed forests of beech and oak mixed with silver fir, larch or sycamore. Clear-felling above 0.25 ha ends, as do public grants for replanting single-species spruce. Most of this happens outside agricultural land and gets its own €2.00B/yr of EU co-funding.</p>
             <h3>Iberia</h3>
             <p>Portugal and Galicia, like other parts of Iberia, are covered with large blocks of eucalyptus and maritime pine. We break up these blocks with cork oaks and holm oaks mixed with sweet chestnuts, plus grazed firebreaks, and do the same in France's Landes pine forests. Southern and eastern Iberia operate under a hard cap of zero aquifer depletion in Almeria, Donana, the Segura basin and the Canary Islands. Winter vegetables stay only where rainfall or stored rainwater covers them. The rest moves to rain-fed olives and almonds. Iberico pork stays a regional specialty under the oaks.</p>
-            <h3>The Fens</h3>
-            <p>Eastern England grows cereals, rapeseed, sugar beet, potatoes or vegetables, partly on drained peat. About 16,500 ha of the Fens still hold deep peat more than 40 cm thick. We rewet that deep peat first or use it for wet farming, and move vegetables to mineral soils. The UK pays for this through its own Environmental Land Management schemes.</p>
             <h3>Ukrainian Steppe</h3>
             <p>Ukraine harvested 6.67M ha of sunflower, 7.10M ha of wheat and 5.48M ha of maize in 2021. The Steppe receives only 350 to 480 mm of rain a year. We replant tree shelterbelts and grow chickpeas and lentils with drought-tolerant alfalfa, plus a smaller area of high-oleic sunflower. Continental Ukraine grows 0.00 ha of olives and 0.00 ha of rice. No field returns to farming until it is cleared of mines and its soil has been tested.</p>
             <h3>Peat and clover</h3>
@@ -277,7 +278,6 @@
               <li>Austria, southern Germany, Czechia and Carpathian spruce: forest conversion.</li>
               <li>Galicia, Portugal, central Iberia and Landes plantations: forest conversion and firebreaks.</li>
               <li>Almeria, Donana and the Canary Islands: water cap.</li>
-              <li>Eastern English Fens: peat, non-EU annex.</li>
               <li>Ukrainian Steppe: crop diversification and demining.</li>
               <li>Irish and Baltic peatlands: peat.</li>
             </ol>
@@ -287,6 +287,10 @@
           </div>
         </div>
       </section>
+
+      <figure class="editorial-break">
+        <img src="/images/forested-farmland.jpg" alt="Forested hills and farmland under cloud" width="1920" height="1234" loading="lazy" />
+      </figure>
 
       <section id="farming">
         <div class="wrap">
@@ -572,6 +576,10 @@
           <div class="source-list" id="source-list"></div>
         </div>
       </section>
+
+      <figure class="editorial-break">
+        <img src="/images/grain-sunset.jpg" alt="Golden grain field at sunset" width="1920" height="1279" loading="lazy" />
+      </figure>
 
       <section id="help">
         <div class="wrap">
