@@ -65,7 +65,6 @@ button, a, select, input { touch-action: manipulation; }
   gap: 6px;
 }
 .region-switch { margin-left: auto; }
-.topbar .scope-switch { margin-left: 0; }
 .btn {
   appearance: none;
   border: 1px solid var(--ink);

@@ -809,8 +809,8 @@ function renderDownloads() {
 }
 
 function syncControls() {
-  document.querySelectorAll("[data-region]").forEach((btn) => btn.setAttribute("aria-pressed", String(btn.dataset.region === state.region)));
-  document.querySelectorAll("[data-scope]").forEach((btn) => btn.setAttribute("aria-pressed", String(btn.dataset.scope === state.scope)));
+  document.querySelectorAll(".region-switch [data-region]").forEach((btn) => btn.setAttribute("aria-pressed", String(btn.dataset.region === state.region)));
+  document.querySelectorAll(".scope-switch [data-scope]").forEach((btn) => btn.setAttribute("aria-pressed", String(btn.dataset.scope === state.scope)));
   document.querySelectorAll("[data-scenario]").forEach((btn) => {
     btn.setAttribute("aria-pressed", String(btn.dataset.scenario === state.scenario));
     btn.disabled = state.region === "europe" && state.scope === "combined" && btn.dataset.scenario === "Favorable";
