@@ -20,8 +20,8 @@
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link href="https://fonts.googleapis.com/css2?family=Cormorant:ital,wght@0,400;0,500;0,600;1,400&family=Libre+Franklin:wght@300;400;500;600&display=swap" rel="stylesheet" />
-    <script type="module" crossorigin src="/assets/index-BOZ1RnaL.js"></script>
-    <link rel="stylesheet" crossorigin href="/assets/index-CCwVmi7k.css">
+    <script type="module" crossorigin src="/assets/index-Cd2bYjnC.js"></script>
+    <link rel="stylesheet" crossorigin href="/assets/index-fvtD0xSZ.css">
   </head>
   <body>
     <a class="skip" href="#main">Skip to content</a>
@@ -87,10 +87,6 @@
           <p>Modernagriculture.com is a pro bono information platform. Its job is to strip away every excuse used to defend industrial farming, whether cost or pasture math, and to point operators and investors to the real bottlenecks where capital needs to go. Those bottlenecks are concrete: 2,500 regional USDA-inspected abattoirs, FSIS veterinary inspectors, cold-chain freezing, domestic fiber mills and transition credit for farmers switching off chemicals.</p>
         </div>
 
-        <div class="scope-switch" role="group" aria-label="Europe scope">
-          <button class="btn" type="button" data-scope="eu27" aria-pressed="true">EU-27</button>
-          <button class="btn" type="button" data-scope="combined" aria-pressed="false">EU-27 + Ukraine</button>
-        </div>
         <div class="kpis" id="kpis"></div>
         </div>
       </section>
@@ -218,10 +214,6 @@
           <p class="eu-only">EU-27 has 157.40M ha of farmland and can feed 449.20M people on 132.94M ha. The map opens on that future and follows climate, soil and farming country. Switch to Today to see the specialized grain belts, dense livestock regions and drained peat we start from.</p>
           <p class="eu-only scope-disclaimer">I think of Europe as one agricultural region, including the United Kingdom, Switzerland, Norway and Ukraine, because climate, soil and food systems do not stop at borders. The policy proposals and budget figures in this model are targeted at the EU.</p>
           <p class="us-only" hidden>America's 313.74M ha (775.27M ac) of private utilized agricultural area is drawn as farming country: Corn Belt loess, the Great Plains, Pacific valleys, the Delta and the arid West. Federal public grazing lands (BLM and USFS, 92.27M ha / 228.0M ac) sit outside private farmland so zero land is double-counted.</p>
-          <div class="scope-switch" role="group" aria-label="Europe scope for the map">
-            <button class="btn" type="button" data-scope="eu27" aria-pressed="true">EU-27</button>
-            <button class="btn" type="button" data-scope="combined" aria-pressed="false">EU-27 + Ukraine</button>
-          </div>
           <div class="view-switch" role="group" aria-label="Today or tomorrow">
             <button class="btn" type="button" data-view="today" aria-pressed="false">Today</button>
             <button class="btn" type="button" data-view="tomorrow" aria-pressed="true">Tomorrow</button>
@@ -433,10 +425,6 @@
           <p class="eu-only scope-disclaimer">I think of Europe as one agricultural region, including the United Kingdom, Switzerland, Norway and Ukraine, because climate, soil and food systems do not stop at borders. The policy proposals and budget figures in this model are targeted at the EU.</p>
           <p class="eu-only">EU-27 uses 157.40M ha of agricultural land today: 98.00M ha of arable land, 47.80M ha of permanent grassland and 11.60M ha of permanent crops. We reserve 10% in every region (15.74M ha) for hedges, wetlands and riparian buffers. That leaves 141.66M ha for production. The Central scenario produces the food on 132.94M ha, clears the cropland ceiling with +1.11M ha to spare, and uses 35.40M ha of permanent grassland. With the habitat reserve, 24.46M ha serve nature. We plow zero permanent grassland.</p>
           <p class="us-only" hidden>Unlike Europe's tight cropland balance, America clears both its cropland ceiling and total land ceiling in all three scenarios without plowing permanent grassland or touching federal BLM and USFS grazing lands. In Central, 14.52M ha of surplus cropland stays in regenerative exports. Another 45.00M ha receives public Farm Bill funding for priority restoration. The remaining private surplus stays in unpaid private ownership or extensive ranching.</p>
-          <div class="scope-switch" role="group" aria-label="Europe scope for the model">
-            <button class="btn" type="button" data-scope="eu27" aria-pressed="true">EU-27</button>
-            <button class="btn" type="button" data-scope="combined" aria-pressed="false">EU-27 + Ukraine</button>
-          </div>
           <div class="scenario-switch" role="group" aria-label="Scenario">
             <button class="btn" type="button" data-scenario="Favorable" aria-pressed="false">Favorable</button>
             <button class="btn" type="button" data-scenario="Central" aria-pressed="true">Central</button>
@@ -463,7 +451,7 @@
           <p class="us-only" hidden>CBO's February 2026 baseline puts total Farm Bill outlays at $137.30B/yr: $98.50B/yr for SNAP, left untouched, plus $38.80B/yr for non-SNAP programs. The reduced floor in the CSV is $26.70B. Every year from Year 1 through Year 10 stays inside $38.80B.</p>
           <div class="eu-only" id="eu-cap-table"></div>
           <div class="eu-only" id="eu-cap-years"></div>
-          <div class="eu-only" id="ua-cap" hidden></div>
+          <div class="eu-only" id="ua-cap"></div>
           <div class="us-only" id="us-bill-table" hidden></div>
           <div class="us-only" id="us-bill-years" hidden></div>
           <p class="eu-only">Under the same €100,000 cap per beneficial owner, Ukraine's accession costs €8.951B/yr. The uncapped figure is €10.308B/yr. The cap saves €1.357B/yr.</p>
@@ -646,7 +634,7 @@
         <p>Figures on this page are read from the verified CSV files. Where an earlier draft used a different figure, the CSV value is the one shown.</p>
       </div>
     </footer>
-    <button class="point-fab" type="button" id="point-fab">Point &amp; comment</button>
+    <button class="point-fab" type="button" id="point-fab" aria-label="Point and comment"><span class="fab-full">Point &amp; comment</span><span class="fab-short">Comment</span></button>
     <div class="point-banner" id="point-banner" hidden>
       <p>Click a section, chart, map, table or number. Press Escape to cancel.</p>
     </div>
