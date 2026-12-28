@@ -1,0 +1,1675 @@
+{
+  "statistical_data_europe": [
+    {
+      "name": "Eurostat farm survey crop data (ef_lus_allcrops)",
+      "organization_or_author": "Eurostat",
+      "url": "https://ec.europa.eu/eurostat/databrowser/view/ef_lus_allcrops/default/table",
+      "region": "Europe",
+      "category": "statistical_data_europe",
+      "what_it_covers": "Crop areas by region and farm size from the Eurostat farm survey. Used for the regional crop baseline.",
+      "used_in_project": true,
+      "project_references": [
+        "Europe S18"
+      ]
+    },
+    {
+      "name": "Eurostat main farm land use (ef_lus_main)",
+      "organization_or_author": "Eurostat",
+      "url": "https://ec.europa.eu/eurostat/databrowser/view/ef_lus_main/default/table",
+      "region": "Europe",
+      "category": "statistical_data_europe",
+      "what_it_covers": "Regional figures for utilised agricultural area, split into arable land, grassland and permanent crops.",
+      "used_in_project": true,
+      "project_references": [
+        "Europe model"
+      ]
+    },
+    {
+      "name": "Eurostat livestock by region (ef_lsk_main)",
+      "organization_or_author": "Eurostat",
+      "url": "https://ec.europa.eu/eurostat/databrowser/view/ef_lsk_main/default/table",
+      "region": "Europe",
+      "category": "statistical_data_europe",
+      "what_it_covers": "Regional livestock numbers from the Eurostat farm survey, used to describe where animals are concentrated.",
+      "used_in_project": true,
+      "project_references": [
+        "Europe regional crosscheck"
+      ]
+    },
+    {
+      "name": "Eurostat crop production (apro_cpsh1)",
+      "organization_or_author": "Eurostat",
+      "url": "https://ec.europa.eu/eurostat/databrowser/view/apro_cpsh1/default/table",
+      "region": "Europe",
+      "category": "statistical_data_europe",
+      "what_it_covers": "Annual crop areas, harvests and yields by country. Used to check yields and calculate the land needed for biofuel crops.",
+      "used_in_project": true,
+      "project_references": [
+        "Europe S35"
+      ]
+    },
+    {
+      "name": "Eurostat regional crop production (apro_cpshr)",
+      "organization_or_author": "Eurostat",
+      "url": "https://ec.europa.eu/eurostat/databrowser/view/apro_cpshr/default/table",
+      "region": "Europe",
+      "category": "statistical_data_europe",
+      "what_it_covers": "Annual crop production and harvested area for European regions, used to check the regional figures.",
+      "used_in_project": true,
+      "project_references": [
+        "Europe regional crosscheck"
+      ]
+    },
+    {
+      "name": "Eurostat pig population (apro_mt_lspig)",
+      "organization_or_author": "Eurostat",
+      "url": "https://ec.europa.eu/eurostat/databrowser/view/apro_mt_lspig/default/table",
+      "region": "Europe",
+      "category": "statistical_data_europe",
+      "what_it_covers": "Counts of pigs by country, used as a check on livestock numbers in the regional audit.",
+      "used_in_project": true,
+      "project_references": [
+        "Europe regional crosscheck"
+      ]
+    },
+    {
+      "name": "Eurostat population on 1 January (demo_pjan)",
+      "organization_or_author": "Eurostat",
+      "url": "https://ec.europa.eu/eurostat/databrowser/view/demo_pjan/default/table",
+      "region": "Europe",
+      "category": "statistical_data_europe",
+      "what_it_covers": "Official population figures. The European model uses the 2024 EU-27 population of 449.2 million.",
+      "used_in_project": true,
+      "project_references": [
+        "Europe model"
+      ]
+    },
+    {
+      "name": "Eurostat economic accounts for agriculture (aact_eaa01)",
+      "organization_or_author": "Eurostat",
+      "url": "https://ec.europa.eu/eurostat/databrowser/view/aact_eaa01/default/table",
+      "region": "Europe",
+      "category": "statistical_data_europe",
+      "what_it_covers": "Agricultural output, input costs and farm income. Used for the European economic baseline.",
+      "used_in_project": true,
+      "project_references": [
+        "Europe model"
+      ]
+    },
+    {
+      "name": "Decline in EU livestock population in 2023",
+      "organization_or_author": "Eurostat",
+      "url": "https://ec.europa.eu/eurostat/web/products-eurostat-news/w/ddn-20240521-2",
+      "region": "Europe",
+      "category": "statistical_data_europe",
+      "what_it_covers": "Eurostat report on the fall in EU livestock numbers during 2023.",
+      "used_in_project": true,
+      "project_references": [
+        "Europe S20"
+      ]
+    },
+    {
+      "name": "Share of main livestock types in total livestock units (tai06)",
+      "organization_or_author": "Eurostat",
+      "url": "https://ec.europa.eu/eurostat/databrowser/view/tai06/default/table",
+      "region": "Europe",
+      "category": "statistical_data_europe",
+      "what_it_covers": "Compares cattle, pigs, sheep and other livestock using Eurostat livestock units, which convert different animals to a common measure.",
+      "used_in_project": true,
+      "project_references": [
+        "Europe S39"
+      ]
+    },
+    {
+      "name": "EU farms in 2020 compared with 2005",
+      "organization_or_author": "Eurostat",
+      "url": "https://ec.europa.eu/eurostat/web/products-eurostat-news/w/DDN-20230403-2",
+      "region": "Europe",
+      "category": "statistical_data_europe",
+      "what_it_covers": "Shows the loss of 5.3 million EU farms between 2005 and 2020.",
+      "used_in_project": true,
+      "project_references": [
+        "Europe S41"
+      ]
+    },
+    {
+      "name": "Farmers and the agricultural labour force",
+      "organization_or_author": "Eurostat",
+      "url": "https://ec.europa.eu/eurostat/statistics-explained/index.php?title=Farmers_and_the_agricultural_labour_force_-_statistics",
+      "region": "Europe",
+      "category": "statistical_data_europe",
+      "what_it_covers": "Statistics on farm workers and the ages of farm managers.",
+      "used_in_project": true,
+      "project_references": [
+        "Europe S42"
+      ]
+    },
+    {
+      "name": "Farm Accountancy Data Network and Farm Sustainability Data Network",
+      "organization_or_author": "European Commission, DG AGRI",
+      "url": "https://agriculture.ec.europa.eu/data-and-analysis/farm-structures-and-economics/fsdn_en",
+      "region": "Europe",
+      "category": "statistical_data_europe",
+      "what_it_covers": "EU survey of farm accounts, formerly FADN. Used for the comparison of fuel costs on organic farms.",
+      "used_in_project": true,
+      "project_references": [
+        "Europe model"
+      ]
+    },
+    {
+      "name": "Common Agricultural Policy funds",
+      "organization_or_author": "European Commission, DG AGRI",
+      "url": "https://agriculture.ec.europa.eu/common-agricultural-policy/financing-cap/cap-funds_en",
+      "region": "Europe",
+      "category": "statistical_data_europe",
+      "what_it_covers": "Explains how the EU funds the Common Agricultural Policy. The transition plan redirects this existing farm budget.",
+      "used_in_project": true,
+      "project_references": [
+        "Europe S27"
+      ]
+    },
+    {
+      "name": "Approved CAP Strategic Plans 2023 to 2027",
+      "organization_or_author": "European Commission, DG AGRI",
+      "url": "https://agriculture.ec.europa.eu/document/download/7b3a0485-c335-4e1b-a53a-9fe3733ca48f_en?filename=approved-28-cap-strategic-plans-2023-27.pdf",
+      "region": "Europe",
+      "category": "statistical_data_europe",
+      "what_it_covers": "June 2023 overview of the national CAP plans approved for 2023 to 2027.",
+      "used_in_project": true,
+      "project_references": [
+        "Europe S28"
+      ]
+    },
+    {
+      "name": "Distribution of direct aid to farmers, 2023",
+      "organization_or_author": "European Commission, DG AGRI",
+      "url": "https://agriculture.ec.europa.eu/document/download/dbffd2f0-a4e0-4ce4-adc0-82c037b01b1c_en?filename=direct-aid-indicative-figures-2023_en.pdf",
+      "region": "Europe",
+      "category": "statistical_data_europe",
+      "what_it_covers": "Shows how direct farm payments were distributed among recipients in financial year 2023.",
+      "used_in_project": true,
+      "project_references": [
+        "Europe S29"
+      ]
+    },
+    {
+      "name": "European Commission report on CAP Strategic Plans, November 2023",
+      "organization_or_author": "European Commission",
+      "url": "https://ec.europa.eu/commission/presscorner/api/files/document/print/en/ip_23_5986/IP_23_5986_EN.pdf",
+      "region": "Europe",
+      "category": "statistical_data_europe",
+      "what_it_covers": "Commission summary of the CAP Strategic Plans, including figures on farm income and subsidies.",
+      "used_in_project": true,
+      "project_references": [
+        "Europe S43"
+      ]
+    },
+    {
+      "name": "Capitalisation of CAP subsidies into land rents and land values",
+      "organization_or_author": "European Commission, Joint Research Centre",
+      "url": "https://ideas.repec.org/p/ipt/iptwpa/jrc125220.html",
+      "region": "Europe",
+      "category": "statistical_data_europe",
+      "what_it_covers": "2021 study of how farm subsidies feed into the price of buying or renting agricultural land.",
+      "used_in_project": true,
+      "project_references": [
+        "Europe S30"
+      ]
+    },
+    {
+      "name": "CAP support for animal products (2024)",
+      "organization_or_author": "Kortleve et al., Nature Food",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/38561459/",
+      "region": "Europe",
+      "category": "statistical_data_europe",
+      "what_it_covers": "Estimates how much EU farm support goes to animal products and their emissions.",
+      "used_in_project": true,
+      "project_references": [
+        "Europe S31"
+      ]
+    },
+    {
+      "name": "EU protein supply and demand factsheet",
+      "organization_or_author": "European Commission, DG AGRI",
+      "url": "https://agriculture.ec.europa.eu/document/download/0f8a25bb-0813-43ae-82b1-01f75a7606b4_en?filename=factsheet-protein-supply-and-demand_en%281%29.pdf",
+      "region": "Europe",
+      "category": "statistical_data_europe",
+      "what_it_covers": "Shows how much EU farmland grows animal feed and how much livestock feed protein is imported.",
+      "used_in_project": true,
+      "project_references": [
+        "Europe S38"
+      ]
+    },
+    {
+      "name": "EU Biofuels Annual, July 2026",
+      "organization_or_author": "USDA Foreign Agricultural Service",
+      "url": "https://www.fas.usda.gov/data/gain-report/2026/07/Biofuels%20Annual_The%20Hague_European%20Union_E42026-0052.pdf",
+      "region": "Europe",
+      "category": "statistical_data_europe",
+      "what_it_covers": "USDA estimates of the crops used by EU biofuel plants. Used to calculate the land occupied by biofuels.",
+      "used_in_project": true,
+      "project_references": [
+        "Europe S34"
+      ]
+    },
+    {
+      "name": "Biofuels as an obstacle to real climate solutions (2023)",
+      "organization_or_author": "Transport & Environment and IFEU",
+      "url": "https://www.transportenvironment.org/articles/biofuels-an-obstacle-to-real-climate-solutions",
+      "region": "Europe",
+      "category": "statistical_data_europe",
+      "what_it_covers": "Estimates the land used worldwide to grow biofuels consumed in the EU and UK.",
+      "used_in_project": true,
+      "project_references": [
+        "Europe S36"
+      ]
+    },
+    {
+      "name": "Cultivation of renewable raw materials in Germany, 2024",
+      "organization_or_author": "FNR, reported by Renewable Carbon News",
+      "url": "https://renewable-carbon.eu/news/cultivation-of-renewable-raw-materials-at-just-under-2-3-million-hectares-in-2024/",
+      "region": "Germany",
+      "category": "statistical_data_europe",
+      "what_it_covers": "German acreage planted with crops for energy and industrial raw materials, based on FNR data.",
+      "used_in_project": true,
+      "project_references": [
+        "Europe S37"
+      ]
+    },
+    {
+      "name": "Pesticide residues in food, 2023 results",
+      "organization_or_author": "European Food Safety Authority",
+      "url": "https://www.efsa.europa.eu/en/news/pesticides-residues-food-whats-situation-eu",
+      "region": "Europe",
+      "category": "statistical_data_europe",
+      "what_it_covers": "EFSA results from testing food for pesticide residues, including the share of samples above legal limits.",
+      "used_in_project": true,
+      "project_references": [
+        "Europe S11"
+      ]
+    },
+    {
+      "name": "Glyphosate approval in the EU",
+      "organization_or_author": "European Commission",
+      "url": "https://food.ec.europa.eu/plants/pesticides/hot-topics-plant-protection/glyphosate_en",
+      "region": "Europe",
+      "category": "statistical_data_europe",
+      "what_it_covers": "The European Commission page on the approval of glyphosate, renewed in 2023.",
+      "used_in_project": true,
+      "project_references": [
+        "Europe S13"
+      ]
+    },
+    {
+      "name": "EFSA explanation of the glyphosate assessment",
+      "organization_or_author": "European Food Safety Authority",
+      "url": "https://www.efsa.europa.eu/en/factsheets/efsa-explains-scientific-assessment-glyphosate",
+      "region": "Europe",
+      "category": "statistical_data_europe",
+      "what_it_covers": "Explains how EFSA assessed glyphosate and what it concluded in 2023.",
+      "used_in_project": true,
+      "project_references": [
+        "Europe S16"
+      ]
+    },
+    {
+      "name": "Nitrate in groundwater",
+      "organization_or_author": "European Environment Agency",
+      "url": "https://www.eea.europa.eu/en/analysis/indicators/nitrate-in-groundwater-8th-eap/nitrate-in-groundwater-nitrates-directive-reporting",
+      "region": "Europe",
+      "category": "statistical_data_europe",
+      "what_it_covers": "Nitrate measurements at European groundwater stations reported under the Nitrates Directive for 2016 to 2019.",
+      "used_in_project": true,
+      "project_references": [
+        "Europe S23"
+      ]
+    },
+    {
+      "name": "EU Grassland Butterfly Index 1991 to 2023",
+      "organization_or_author": "van Swaay et al.",
+      "url": "https://zenodo.org/records/17174718",
+      "region": "Europe",
+      "category": "statistical_data_europe",
+      "what_it_covers": "Technical report tracking changes in grassland butterfly populations across the EU.",
+      "used_in_project": true,
+      "project_references": [
+        "Europe S24"
+      ]
+    },
+    {
+      "name": "Common bird index in Europe",
+      "organization_or_author": "European Environment Agency",
+      "url": "https://www.eea.europa.eu/en/analysis/indicators/common-bird-index-in-europe",
+      "region": "Europe",
+      "category": "statistical_data_europe",
+      "what_it_covers": "Tracks European bird populations, including farmland birds.",
+      "used_in_project": true,
+      "project_references": [
+        "Europe S25"
+      ]
+    },
+    {
+      "name": "State of soil health across Europe (2023)",
+      "organization_or_author": "European Commission, Joint Research Centre",
+      "url": "https://joint-research-centre.ec.europa.eu/jrc-news-and-updates/new-tool-maps-state-soil-health-across-europe-2023-03-13_en",
+      "region": "Europe",
+      "category": "statistical_data_europe",
+      "what_it_covers": "JRC mapping of soil degradation, behind the estimate that 60% to 70% of EU soils are unhealthy.",
+      "used_in_project": true,
+      "project_references": [
+        "Europe S26"
+      ]
+    },
+    {
+      "name": "European Regional Obesity Report 2022",
+      "organization_or_author": "WHO Regional Office for Europe",
+      "url": "https://www.who.int/europe/publications/i/item/9789289057738",
+      "region": "Europe",
+      "category": "statistical_data_europe",
+      "what_it_covers": "WHO figures on overweight and obesity among adults and children in the European Region.",
+      "used_in_project": true,
+      "project_references": [
+        "Europe S22"
+      ]
+    },
+    {
+      "name": "Regulation (EU) 2019/6 on veterinary medicinal products",
+      "organization_or_author": "European Union",
+      "url": "https://eur-lex.europa.eu/eli/reg/2019/6/oj",
+      "region": "Europe",
+      "category": "statistical_data_europe",
+      "what_it_covers": "EU rules on veterinary medicines, including limits on preventive antibiotic use in livestock.",
+      "used_in_project": true,
+      "project_references": [
+        "Europe S9"
+      ]
+    },
+    {
+      "name": "Animal welfare rules for laying hens",
+      "organization_or_author": "European Commission",
+      "url": "https://food.ec.europa.eu/animals/animal-welfare/eu-animal-welfare-legislation/animal-welfare-farm/laying-hens_en",
+      "region": "Europe",
+      "category": "statistical_data_europe",
+      "what_it_covers": "EU minimum welfare requirements for laying hens.",
+      "used_in_project": true,
+      "project_references": [
+        "Europe S21"
+      ]
+    },
+    {
+      "name": "Nitrates Directive 91/676/EEC",
+      "organization_or_author": "Council of the European Communities",
+      "url": "https://eur-lex.europa.eu/eli/dir/1991/676/oj",
+      "region": "Europe",
+      "category": "statistical_data_europe",
+      "what_it_covers": "EU law limiting water pollution from agricultural nitrates, including limits on spreading livestock manure.",
+      "used_in_project": true,
+      "project_references": [
+        "Europe S40"
+      ]
+    },
+    {
+      "name": "Regulation (EU) 2023/594 on African swine fever",
+      "organization_or_author": "European Commission",
+      "url": "https://eur-lex.europa.eu/eli/reg_impl/2023/594/oj",
+      "region": "Europe",
+      "category": "statistical_data_europe",
+      "what_it_covers": "EU disease control measures for African swine fever, relevant to keeping outdoor pigs away from wild boar.",
+      "used_in_project": true,
+      "project_references": [
+        "Europe spec"
+      ]
+    },
+    {
+      "name": "Regulation (EU) 2018/848 on organic production",
+      "organization_or_author": "European Union",
+      "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=uriserv:OJ.L_.2018.150.01.0001.01.ENG",
+      "region": "Europe",
+      "category": "statistical_data_europe",
+      "what_it_covers": "EU rules for organic farming, livestock feed and labelling.",
+      "used_in_project": true,
+      "project_references": [
+        "Europe spec"
+      ]
+    },
+    {
+      "name": "Label Rouge poultry specifications",
+      "organization_or_author": "French Ministry of Agriculture",
+      "url": "https://info.agriculture.gouv.fr/boagri/document_administratif-47bccdb8-fe78-4744-8381-8142c57f0774/telechargement",
+      "region": "France",
+      "category": "statistical_data_europe",
+      "what_it_covers": "Official French specifications for raising Label Rouge poultry.",
+      "used_in_project": true,
+      "project_references": [
+        "Europe S2"
+      ]
+    },
+    {
+      "name": "Agriculture in the United Kingdom 2024",
+      "organization_or_author": "UK Department for Environment, Food & Rural Affairs",
+      "url": "https://www.gov.uk/government/statistics/agriculture-in-the-united-kingdom-2024/summary",
+      "region": "United Kingdom",
+      "category": "statistical_data_europe",
+      "what_it_covers": "UK farmland, crop and livestock statistics, used to check the UK figures in the European annex.",
+      "used_in_project": true,
+      "project_references": [
+        "Europe regional crosscheck"
+      ]
+    },
+    {
+      "name": "Switzerland livestock and agricultural area, 2024",
+      "organization_or_author": "Swiss Federal Statistical Office",
+      "url": "https://statistik.admin.ch/rm/news/2025-0410",
+      "region": "Switzerland",
+      "category": "statistical_data_europe",
+      "what_it_covers": "Swiss national figures for agricultural land and livestock in 2024.",
+      "used_in_project": true,
+      "project_references": [
+        "Europe regional crosscheck"
+      ]
+    },
+    {
+      "name": "Environmental land management schemes in England",
+      "organization_or_author": "UK Government",
+      "url": "https://www.gov.uk/government/collections/future-of-farming-in-england",
+      "region": "United Kingdom",
+      "category": "statistical_data_europe",
+      "what_it_covers": "Describes the schemes that pay farmers in England for environmental land management, including peat restoration.",
+      "used_in_project": true,
+      "project_references": [
+        "Europe spec"
+      ]
+    },
+    {
+      "name": "FAOSTAT land use",
+      "organization_or_author": "Food and Agriculture Organization of the United Nations",
+      "url": "https://www.fao.org/faostat/en/#data/RL",
+      "region": "Ukraine",
+      "category": "statistical_data_europe",
+      "what_it_covers": "Country data on agricultural land. Gives Ukraine its pre-war baseline of 41.311 million hectares of agricultural land.",
+      "used_in_project": true,
+      "project_references": [
+        "Europe model"
+      ]
+    },
+    {
+      "name": "FAOSTAT land and inputs data for Ukraine",
+      "organization_or_author": "FAO, via Humanitarian Data Exchange",
+      "url": "https://data.humdata.org/en/dataset/ukr-faostat-land-inputs",
+      "region": "Ukraine",
+      "category": "statistical_data_europe",
+      "what_it_covers": "A copy of FAOSTAT data on Ukrainian land use and agricultural inputs.",
+      "used_in_project": true,
+      "project_references": [
+        "Europe S19"
+      ]
+    },
+    {
+      "name": "FAOSTAT crops and livestock products",
+      "organization_or_author": "Food and Agriculture Organization of the United Nations",
+      "url": "https://www.fao.org/faostat/en/#data/QCL",
+      "region": "Ukraine",
+      "category": "statistical_data_europe",
+      "what_it_covers": "Crop area and production data, used for Ukrainian wheat, maize and sunflower areas.",
+      "used_in_project": true,
+      "project_references": [
+        "Ukraine model"
+      ]
+    },
+    {
+      "name": "Overview of soil conditions of arable land in Ukraine",
+      "organization_or_author": "FAO Knowledge Repository",
+      "url": "https://openknowledge.fao.org/handle/20.500.14283/ca7761en",
+      "region": "Ukraine",
+      "category": "statistical_data_europe",
+      "what_it_covers": "Assessment of Ukrainian arable soils, including the long-term loss of humus from chernozem.",
+      "used_in_project": true,
+      "project_references": [
+        "Europe spec"
+      ]
+    },
+    {
+      "name": "World Bank population data for Ukraine",
+      "organization_or_author": "World Bank",
+      "url": "https://data.worldbank.org/indicator/SP.POP.TOTL?locations=UA",
+      "region": "Ukraine",
+      "category": "statistical_data_europe",
+      "what_it_covers": "Population figures for Ukraine. The model uses 38.98 million people for the whole country.",
+      "used_in_project": true,
+      "project_references": [
+        "Ukraine model"
+      ]
+    },
+    {
+      "name": "Occupied Ukrainian farmland, December 2026",
+      "organization_or_author": "Ukrinform",
+      "url": "https://www.ukrinform.net/rubric-economy/4196287-nearly-20-of-ukraines-agricultural-land-under-occupation-vysotskyi.html",
+      "region": "Ukraine",
+      "category": "statistical_data_europe",
+      "what_it_covers": "Reports the Ukrainian agriculture ministry figures on occupied farmland and land near the front line.",
+      "used_in_project": true,
+      "project_references": [
+        "Ukraine model"
+      ]
+    },
+    {
+      "name": "The impact of Ukraine's accession to the EU on the CAP (2026)",
+      "organization_or_author": "Institute for Economic Research and Policy Consulting",
+      "url": "http://www.ier.com.ua/files/Projects/2026/EU_UA/The-Impact-of-Ukraines-Accession-to-the-EU-on-the-CAP_.pdf",
+      "region": "Ukraine",
+      "category": "statistical_data_europe",
+      "what_it_covers": "Compares estimates of what Ukraine's EU membership would cost the Common Agricultural Policy, including the Council and Bruegel estimates.",
+      "used_in_project": true,
+      "project_references": [
+        "Ukraine model"
+      ]
+    }
+  ],
+  "statistical_data_usa": [
+    {
+      "name": "2022 Census of Agriculture",
+      "organization_or_author": "USDA National Agricultural Statistics Service",
+      "url": "https://www.nass.usda.gov/publications/agcensus/2022",
+      "region": "USA",
+      "category": "statistical_data_usa",
+      "what_it_covers": "Counts US farmland, cropland, pasture and livestock. Provides the starting land area for the US model.",
+      "used_in_project": true,
+      "project_references": [
+        "US S10"
+      ]
+    },
+    {
+      "name": "Livestock Slaughter Annual Summary",
+      "organization_or_author": "USDA National Agricultural Statistics Service",
+      "url": "https://esmis.nal.usda.gov/publication/livestock-slaughter-annual-summary",
+      "region": "USA",
+      "category": "statistical_data_usa",
+      "what_it_covers": "Annual US figures for livestock slaughter and red meat production.",
+      "used_in_project": true,
+      "project_references": [
+        "US S2"
+      ]
+    },
+    {
+      "name": "Poultry Slaughter Annual Summary",
+      "organization_or_author": "USDA National Agricultural Statistics Service",
+      "url": "https://esmis.nal.usda.gov/publication/poultry-slaughter-annual-summary",
+      "region": "USA",
+      "category": "statistical_data_usa",
+      "what_it_covers": "Annual US figures for poultry slaughter and poultry meat production.",
+      "used_in_project": true,
+      "project_references": [
+        "US S2"
+      ]
+    },
+    {
+      "name": "Packers and Stockyards annual reports",
+      "organization_or_author": "USDA Agricultural Marketing Service",
+      "url": "https://www.ams.usda.gov/reports/psd-annual-reports",
+      "region": "USA",
+      "category": "statistical_data_usa",
+      "what_it_covers": "Annual reports on US livestock markets and the concentration of meatpacking.",
+      "used_in_project": true,
+      "project_references": [
+        "US S1"
+      ]
+    },
+    {
+      "name": "Food Availability (Per Capita) Data System",
+      "organization_or_author": "USDA Economic Research Service",
+      "url": "https://www.ers.usda.gov/data-products/food-availability-per-capita-data-system",
+      "region": "USA",
+      "category": "statistical_data_usa",
+      "what_it_covers": "US food supply per person, including meat and added sugars. Provides the current diet baseline.",
+      "used_in_project": true,
+      "project_references": [
+        "US S3"
+      ]
+    },
+    {
+      "name": "US food loss data",
+      "organization_or_author": "USDA Economic Research Service",
+      "url": "https://www.ers.usda.gov/data-products/food-availability-per-capita-data-system/food-loss",
+      "region": "USA",
+      "category": "statistical_data_usa",
+      "what_it_covers": "ERS estimates of food lost or wasted in shops and households.",
+      "used_in_project": true,
+      "project_references": [
+        "US S18"
+      ]
+    },
+    {
+      "name": "Farm income and wealth statistics",
+      "organization_or_author": "USDA Economic Research Service",
+      "url": "https://www.ers.usda.gov/data-products/farm-income-and-wealth-statistics",
+      "region": "USA",
+      "category": "statistical_data_usa",
+      "what_it_covers": "US farm income and production expenses, including fertilizer and agricultural chemicals.",
+      "used_in_project": true,
+      "project_references": [
+        "US S17"
+      ]
+    },
+    {
+      "name": "Food expenditure series",
+      "organization_or_author": "USDA Economic Research Service",
+      "url": "https://www.ers.usda.gov/data-products/food-expenditure-series",
+      "region": "USA",
+      "category": "statistical_data_usa",
+      "what_it_covers": "Measures how much the US spends on food at home and away from home.",
+      "used_in_project": true,
+      "project_references": [
+        "US S17"
+      ]
+    },
+    {
+      "name": "Farm Resource Regions",
+      "organization_or_author": "USDA Economic Research Service",
+      "url": "https://www.ers.usda.gov/publications/pub-details?pubid=42299",
+      "region": "USA",
+      "category": "statistical_data_usa",
+      "what_it_covers": "USDA division of the country into farm regions. The US model adapts these regions into eight.",
+      "used_in_project": true,
+      "project_references": [
+        "US spec"
+      ]
+    },
+    {
+      "name": "World Agricultural Supply and Demand Estimates",
+      "organization_or_author": "USDA World Agricultural Outlook Board",
+      "url": "https://www.usda.gov/oce/commodity/wasde",
+      "region": "USA",
+      "category": "statistical_data_usa",
+      "what_it_covers": "Monthly estimates of US and world crop supply and use, including corn used for ethanol.",
+      "used_in_project": true,
+      "project_references": [
+        "US S7"
+      ]
+    },
+    {
+      "name": "US bioenergy statistics",
+      "organization_or_author": "USDA Economic Research Service",
+      "url": "https://www.ers.usda.gov/data-products/u-s-bioenergy-statistics",
+      "region": "USA",
+      "category": "statistical_data_usa",
+      "what_it_covers": "Data on US biofuel production and the crops used to make it.",
+      "used_in_project": true,
+      "project_references": [
+        "US S7"
+      ]
+    },
+    {
+      "name": "2015 Energy Balance for the Corn-Ethanol Industry",
+      "organization_or_author": "Paul Gallagher et al., USDA Office of the Chief Economist",
+      "url": "https://www.usda.gov/sites/default/files/documents/2015EnergyBalanceCornEthanol.pdf",
+      "region": "USA",
+      "category": "statistical_data_usa",
+      "what_it_covers": "2016 USDA report comparing the energy used to produce corn ethanol with the energy in the fuel.",
+      "used_in_project": true,
+      "project_references": [
+        "US S8"
+      ]
+    },
+    {
+      "name": "Environmental outcomes of the US Renewable Fuel Standard (2022)",
+      "organization_or_author": "Lark et al., PNAS",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/35165202/",
+      "region": "USA",
+      "category": "statistical_data_usa",
+      "what_it_covers": "Studies how the US biofuel mandate changed land use, water quality and greenhouse gas emissions.",
+      "used_in_project": true,
+      "project_references": [
+        "Europe S33",
+        "US S9"
+      ]
+    },
+    {
+      "name": "Renewable Fuel Standard",
+      "organization_or_author": "US Environmental Protection Agency",
+      "url": "https://www.epa.gov/renewable-fuel-standard",
+      "region": "USA",
+      "category": "statistical_data_usa",
+      "what_it_covers": "Explains the federal requirement to blend renewable fuels, including corn ethanol, into US fuel.",
+      "used_in_project": true,
+      "project_references": [
+        "US spec"
+      ]
+    },
+    {
+      "name": "The Budget and Economic Outlook 2026 to 2036",
+      "organization_or_author": "Congressional Budget Office",
+      "url": "https://www.cbo.gov/publication/62105",
+      "region": "USA",
+      "category": "statistical_data_usa",
+      "what_it_covers": "CBO's February 2026 budget projections. The US plan uses this baseline for SNAP and other Farm Bill spending.",
+      "used_in_project": true,
+      "project_references": [
+        "US S16"
+      ]
+    },
+    {
+      "name": "Population and housing unit estimates",
+      "organization_or_author": "US Census Bureau",
+      "url": "https://www.census.gov/programs-surveys/popest.html",
+      "region": "USA",
+      "category": "statistical_data_usa",
+      "what_it_covers": "Official US population estimates. The model uses the Vintage 2026 estimate of 342.3 million people.",
+      "used_in_project": true,
+      "project_references": [
+        "US model"
+      ]
+    },
+    {
+      "name": "Adult overweight and obesity",
+      "organization_or_author": "CDC National Center for Health Statistics",
+      "url": "https://www.cdc.gov/nchs/fastats/obesity-overweight.htm",
+      "region": "USA",
+      "category": "statistical_data_usa",
+      "what_it_covers": "US adult overweight and obesity figures, based largely on the NHANES health survey.",
+      "used_in_project": true,
+      "project_references": [
+        "US S4"
+      ]
+    },
+    {
+      "name": "NOAA measurement of the Gulf hypoxic zone",
+      "organization_or_author": "NOAA National Centers for Coastal Ocean Science",
+      "url": "https://coastalscience.noaa.gov/news/noaa-partners-measure-smaller-than-anticipated-hypoxic-zone-in-gulf/",
+      "region": "USA",
+      "category": "statistical_data_usa",
+      "what_it_covers": "Reports NOAA's survey of the low-oxygen zone in the Gulf, which is fed by nutrient runoff from farmland.",
+      "used_in_project": true,
+      "project_references": [
+        "US S5"
+      ]
+    },
+    {
+      "name": "High Plains aquifer",
+      "organization_or_author": "US Geological Survey",
+      "url": "https://www.usgs.gov/mission-areas/water-resources/science/high-plains-aquifer",
+      "region": "USA",
+      "category": "statistical_data_usa",
+      "what_it_covers": "USGS monitoring and research on the High Plains aquifer, which includes the Ogallala aquifer.",
+      "used_in_project": true,
+      "project_references": [
+        "US S6"
+      ]
+    },
+    {
+      "name": "Antimicrobials sold for use in food-producing animals",
+      "organization_or_author": "US Food and Drug Administration, Center for Veterinary Medicine",
+      "url": "https://www.fda.gov/animal-veterinary/antimicrobial-stewardship-veterinary-settings/2023-summary-report-antimicrobials-sold-or-distributed-use-food-producing-animals",
+      "region": "USA",
+      "category": "statistical_data_usa",
+      "what_it_covers": "FDA report on sales of antibiotics and other antimicrobials for US livestock.",
+      "used_in_project": true,
+      "project_references": [
+        "US S12"
+      ]
+    },
+    {
+      "name": "Feral swine",
+      "organization_or_author": "USDA Animal and Plant Health Inspection Service",
+      "url": "https://www.aphis.usda.gov/operational-wildlife-activities/feral-swine",
+      "region": "USA",
+      "category": "statistical_data_usa",
+      "what_it_covers": "Describes damage caused by feral hogs and the federal program to control them.",
+      "used_in_project": true,
+      "project_references": [
+        "US S19"
+      ]
+    },
+    {
+      "name": "Avian influenza",
+      "organization_or_author": "USDA Animal and Plant Health Inspection Service",
+      "url": "https://www.aphis.usda.gov/livestock-poultry-disease/avian/avian-influenza",
+      "region": "USA",
+      "category": "statistical_data_usa",
+      "what_it_covers": "US information on avian influenza outbreaks and biosecurity for poultry.",
+      "used_in_project": true,
+      "project_references": [
+        "US S19"
+      ]
+    },
+    {
+      "name": "Agribusiness federal lobbying",
+      "organization_or_author": "OpenSecrets",
+      "url": "https://www.opensecrets.org/federal-lobbying/sectors/summary?cycle=2024&id=A",
+      "region": "USA",
+      "category": "statistical_data_usa",
+      "what_it_covers": "Summaries of federal lobbying disclosures by the US agribusiness sector.",
+      "used_in_project": true,
+      "project_references": [
+        "US S20"
+      ]
+    },
+    {
+      "name": "Livestock grazing on public lands",
+      "organization_or_author": "US Bureau of Land Management",
+      "url": "https://www.blm.gov/programs/natural-resources/rangelands-and-grazing/livestock-grazing",
+      "region": "USA",
+      "category": "statistical_data_usa",
+      "what_it_covers": "Describes livestock grazing on BLM land. The model keeps federal grazing land separate from private farmland.",
+      "used_in_project": true,
+      "project_references": [
+        "US model"
+      ]
+    },
+    {
+      "name": "National forest and grassland rangelands",
+      "organization_or_author": "USDA Forest Service",
+      "url": "https://www.fs.usda.gov/managing-land/national-forests-grasslands/rangelands",
+      "region": "USA",
+      "category": "statistical_data_usa",
+      "what_it_covers": "Describes grazing management on national forests and grasslands, which the model counts separately from private farms.",
+      "used_in_project": true,
+      "project_references": [
+        "US model"
+      ]
+    },
+    {
+      "name": "Sustainable Groundwater Management Act",
+      "organization_or_author": "California Department of Water Resources",
+      "url": "https://water.ca.gov/programs/groundwater-management/sgma-groundwater-management",
+      "region": "USA",
+      "category": "statistical_data_usa",
+      "what_it_covers": "California's framework for bringing groundwater pumping under local, sustainable management.",
+      "used_in_project": true,
+      "project_references": [
+        "US spec"
+      ]
+    },
+    {
+      "name": "FSMA final rule on produce safety",
+      "organization_or_author": "US Food and Drug Administration",
+      "url": "https://www.fda.gov/food/food-safety-modernization-act-fsma/fsma-final-rule-produce-safety",
+      "region": "USA",
+      "category": "statistical_data_usa",
+      "what_it_covers": "US food safety rules for growing and harvesting fruit and vegetables, relevant to grazing animals in orchards.",
+      "used_in_project": true,
+      "project_references": [
+        "US model"
+      ]
+    },
+    {
+      "name": "Lacey Act",
+      "organization_or_author": "US Fish and Wildlife Service",
+      "url": "https://www.fws.gov/law/lacey-act",
+      "region": "USA",
+      "category": "statistical_data_usa",
+      "what_it_covers": "US law on wildlife trade, relevant to why hunter-harvested game is kept separate from commercial meat.",
+      "used_in_project": true,
+      "project_references": [
+        "US model"
+      ]
+    }
+  ],
+  "global_and_scientific_benchmarks": [
+    {
+      "name": "Comparing the yields of organic and conventional agriculture (2012)",
+      "organization_or_author": "Seufert, Ramankutty and Foley, Nature",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/22535250/",
+      "region": "Global",
+      "category": "global_and_scientific_benchmarks",
+      "what_it_covers": "Meta-analysis comparing organic and conventional crop yields. Used for yield ranges in the regional audit.",
+      "used_in_project": true,
+      "project_references": [
+        "Europe regional crosscheck"
+      ]
+    },
+    {
+      "name": "Diversification practices reduce organic to conventional yield gap (2015)",
+      "organization_or_author": "Ponisio et al., Proceedings of the Royal Society B",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4286047/",
+      "region": "Global",
+      "category": "global_and_scientific_benchmarks",
+      "what_it_covers": "Meta-analysis finding that crop rotations and growing several crops together narrow the gap between organic and conventional yields.",
+      "used_in_project": true,
+      "project_references": [
+        "Europe regional crosscheck"
+      ]
+    },
+    {
+      "name": "The crop yield gap between organic and conventional agriculture (2012)",
+      "organization_or_author": "de Ponti, Rijk and van Ittersum, Agricultural Systems",
+      "url": "https://econpapers.repec.org/article/eeeagisys/v_3a108_3ay_3a2012_3ai_3ac_3ap_3a1-9.htm",
+      "region": "Global",
+      "category": "global_and_scientific_benchmarks",
+      "what_it_covers": "Review finding that organic yields averaged about 80% of conventional yields.",
+      "used_in_project": true,
+      "project_references": [
+        "Europe regional crosscheck"
+      ]
+    },
+    {
+      "name": "Rotational grazing on rangelands (2008)",
+      "organization_or_author": "Briske et al., Rangeland Ecology & Management",
+      "url": "https://www.ars.usda.gov/research/publications/publication/?seqNo115=213934",
+      "region": "Global",
+      "category": "global_and_scientific_benchmarks",
+      "what_it_covers": "Review that found no consistent advantage in animal production from rotational grazing over continuous grazing in experiments.",
+      "used_in_project": true,
+      "project_references": [
+        "Europe regional crosscheck"
+      ]
+    },
+    {
+      "name": "DOK long-term trial",
+      "organization_or_author": "FiBL and Agroscope",
+      "url": "https://www.fibl.org/en/locations/switzerland/departments/soil-sciences/bw-projekte/dok-trial",
+      "region": "Switzerland",
+      "category": "global_and_scientific_benchmarks",
+      "what_it_covers": "Swiss trial running since 1978 that compares organic and conventional farming on neighboring plots.",
+      "used_in_project": true,
+      "project_references": [
+        "Europe S6"
+      ]
+    },
+    {
+      "name": "Farming Systems Trial",
+      "organization_or_author": "Rodale Institute",
+      "url": "https://rodaleinstitute.org/science/farming-systems-trial/",
+      "region": "USA",
+      "category": "global_and_scientific_benchmarks",
+      "what_it_covers": "Pennsylvania trial comparing organic and conventional grain farming since 1981.",
+      "used_in_project": true,
+      "project_references": [
+        "Europe S7",
+        "US S11"
+      ]
+    },
+    {
+      "name": "Grass-fed and grain-fed beef review (2010)",
+      "organization_or_author": "Daley et al., Nutrition Journal",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2846864",
+      "region": "Global",
+      "category": "global_and_scientific_benchmarks",
+      "what_it_covers": "Review comparing the nutrient and fatty acid content of grass-fed and grain-fed beef.",
+      "used_in_project": true,
+      "project_references": [
+        "Europe S8"
+      ]
+    },
+    {
+      "name": "Aldehydes generated during frying (2019)",
+      "organization_or_author": "Moumtaz et al., Scientific Reports",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/30858398/",
+      "region": "Global",
+      "category": "global_and_scientific_benchmarks",
+      "what_it_covers": "Measures aldehydes formed when different cooking oils are heated for frying.",
+      "used_in_project": true,
+      "project_references": [
+        "Europe S10"
+      ]
+    },
+    {
+      "name": "Organic diets and children's pesticide exposure (2006)",
+      "organization_or_author": "Lu et al., Environmental Health Perspectives",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/16451864/",
+      "region": "USA",
+      "category": "global_and_scientific_benchmarks",
+      "what_it_covers": "Found that children's exposure to two organophosphorus pesticides dropped when they switched to organic food.",
+      "used_in_project": true,
+      "project_references": [
+        "Europe S12"
+      ]
+    },
+    {
+      "name": "Glyphosate and the rat gut microbiome (2021)",
+      "organization_or_author": "Mesnage et al., Environmental Health Perspectives",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/33502259/",
+      "region": "Global",
+      "category": "global_and_scientific_benchmarks",
+      "what_it_covers": "Laboratory study of glyphosate and Roundup effects on gut bacteria and metabolism in rats.",
+      "used_in_project": true,
+      "project_references": [
+        "Europe S14",
+        "US S13"
+      ]
+    },
+    {
+      "name": "Glyphosate and intestinal barrier function in weaned piglets (2020)",
+      "organization_or_author": "Qiu et al., Ecotoxicology and Environmental Safety",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/31677563/",
+      "region": "Global",
+      "category": "global_and_scientific_benchmarks",
+      "what_it_covers": "Study of how glyphosate affected the intestinal lining and barrier function of weaned piglets.",
+      "used_in_project": true,
+      "project_references": [
+        "Europe S15",
+        "US S14"
+      ]
+    },
+    {
+      "name": "Temporal trends in sperm count (2022)",
+      "organization_or_author": "Levine et al., Human Reproduction Update",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/36377604/",
+      "region": "Global",
+      "category": "global_and_scientific_benchmarks",
+      "what_it_covers": "Systematic review and meta-regression of changes in human sperm counts over several decades.",
+      "used_in_project": true,
+      "project_references": [
+        "Europe S17",
+        "US S15"
+      ]
+    },
+    {
+      "name": "Rotenone, paraquat and Parkinson's disease (2011)",
+      "organization_or_author": "Tanner et al., Environmental Health Perspectives",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/21269927/",
+      "region": "USA",
+      "category": "global_and_scientific_benchmarks",
+      "what_it_covers": "Study of the association between exposure to rotenone or paraquat and Parkinson's disease.",
+      "used_in_project": true,
+      "project_references": [
+        "Europe S44"
+      ]
+    },
+    {
+      "name": "Energy costs of ethanol and biodiesel (2005)",
+      "organization_or_author": "David Pimentel and Tad Patzek, Cornell Chronicle",
+      "url": "https://news.cornell.edu/stories/july05/ethanol.toocostly.ssl.html",
+      "region": "USA",
+      "category": "global_and_scientific_benchmarks",
+      "what_it_covers": "Cornell report on the Pimentel and Patzek calculation that producing ethanol and biodiesel takes more energy than the fuels return.",
+      "used_in_project": true,
+      "project_references": [
+        "Europe S32",
+        "US S8"
+      ]
+    },
+    {
+      "name": "WHO guidelines on antimicrobials in food-producing animals",
+      "organization_or_author": "World Health Organization",
+      "url": "https://www.who.int/publications/i/item/9789241550130",
+      "region": "Global",
+      "category": "global_and_scientific_benchmarks",
+      "what_it_covers": "WHO recommendations to reduce antibiotic use in healthy animals raised for food.",
+      "used_in_project": true,
+      "project_references": [
+        "US S12"
+      ]
+    },
+    {
+      "name": "GATT Article XX, general exceptions",
+      "organization_or_author": "World Trade Organization",
+      "url": "https://www.wto.org/english/res_e/publications_e/ai17_e/gatt1994_art20_jur.pdf",
+      "region": "Global",
+      "category": "global_and_scientific_benchmarks",
+      "what_it_covers": "WTO analysis of the exceptions that allow trade restrictions to protect human, animal or plant life and to conserve natural resources.",
+      "used_in_project": true,
+      "project_references": [
+        "Europe spec"
+      ]
+    },
+    {
+      "name": "A first-principles based, fact-based Primer on the U.S. Food System",
+      "organization_or_author": "Martin Reiter",
+      "url": "https://martinreiter.substack.com/p/us-food-system-primer",
+      "region": "USA",
+      "category": "global_and_scientific_benchmarks",
+      "what_it_covers": "My earlier essay on how the US food system works.",
+      "used_in_project": true,
+      "project_references": [
+        "Europe E3"
+      ]
+    },
+    {
+      "name": "The Global Health and Fertility Crisis",
+      "organization_or_author": "Martin Reiter",
+      "url": "https://martinreiter.substack.com/p/the-global-health-and-fertility-crisis",
+      "region": "Global",
+      "category": "global_and_scientific_benchmarks",
+      "what_it_covers": "My earlier essay on health, environmental exposures and declining fertility.",
+      "used_in_project": true,
+      "project_references": [
+        "Europe E2"
+      ]
+    },
+    {
+      "name": "Agricultural Primer",
+      "organization_or_author": "Martin Reiter",
+      "url": "https://medium.com/@martinenjoyslife/agricultural-primer-2024-19cf22d473d9",
+      "region": "Global",
+      "category": "global_and_scientific_benchmarks",
+      "what_it_covers": "My earlier overview of agriculture and regenerative farming.",
+      "used_in_project": true,
+      "project_references": [
+        "Europe E1"
+      ]
+    }
+  ],
+  "regenerative_agronomy_practitioners": [
+    {
+      "name": "Advancing Eco Agriculture",
+      "organization_or_author": "John Kempf, Advancing Eco Agriculture",
+      "url": "https://advancingecoag.com/",
+      "region": "Global",
+      "category": "regenerative_agronomy_practitioners",
+      "what_it_covers": "Consulting company founded by John Kempf that works on plant nutrition, soil biology and reducing fertilizer and pesticide use.",
+      "used_in_project": true,
+      "project_references": [
+        "Europe spec"
+      ]
+    },
+    {
+      "name": "The Regenerative Agriculture Podcast",
+      "organization_or_author": "John Kempf, Advancing Eco Agriculture",
+      "url": "https://advancingecoag.com/podcasts/",
+      "region": "Global",
+      "category": "regenerative_agronomy_practitioners",
+      "what_it_covers": "John Kempf's interviews with farmers and researchers about regenerative farming and plant health.",
+      "used_in_project": false,
+      "project_references": []
+    },
+    {
+      "name": "Plant Health Pyramid",
+      "organization_or_author": "John Kempf, Advancing Eco Agriculture",
+      "url": "https://advancingecoag.com/plant-health-pyramid/",
+      "region": "Global",
+      "category": "regenerative_agronomy_practitioners",
+      "what_it_covers": "Explains Kempf's stages of plant health and how plant nutrition affects resistance to pests and disease.",
+      "used_in_project": false,
+      "project_references": []
+    },
+    {
+      "name": "Plant sap analysis",
+      "organization_or_author": "Advancing Eco Agriculture",
+      "url": "https://advancingecoag.com/plant-sap-analysis/",
+      "region": "Global",
+      "category": "regenerative_agronomy_practitioners",
+      "what_it_covers": "Describes AEA's tests of plant sap, which show nutrient excesses and deficiencies before visible symptoms appear.",
+      "used_in_project": true,
+      "project_references": [
+        "Europe spec"
+      ]
+    },
+    {
+      "name": "AEA research and development",
+      "organization_or_author": "Advancing Eco Agriculture",
+      "url": "https://advancingecoag.com/research/",
+      "region": "Global",
+      "category": "regenerative_agronomy_practitioners",
+      "what_it_covers": "Describes AEA's laboratories and its database of plant sap analyses collected over 15 years.",
+      "used_in_project": false,
+      "project_references": []
+    },
+    {
+      "name": "AEA case studies",
+      "organization_or_author": "Advancing Eco Agriculture",
+      "url": "https://advancingecoag.com/case-studies/",
+      "region": "Global",
+      "category": "regenerative_agronomy_practitioners",
+      "what_it_covers": "Reports from farms that have used AEA's methods.",
+      "used_in_project": false,
+      "project_references": []
+    },
+    {
+      "name": "KindHarvest",
+      "organization_or_author": "John Kempf, KindHarvest",
+      "url": "https://kindharvest.ag/welcome/",
+      "region": "Global",
+      "category": "regenerative_agronomy_practitioners",
+      "what_it_covers": "Online community and library where farmers and educators share articles, courses and agricultural news.",
+      "used_in_project": false,
+      "project_references": []
+    },
+    {
+      "name": "Regen Ag Academy",
+      "organization_or_author": "KindHarvest",
+      "url": "https://kindharvest.ag/course-category/regen-academy/",
+      "region": "Global",
+      "category": "regenerative_agronomy_practitioners",
+      "what_it_covers": "Online courses on the Plant Health Pyramid, soil carbon, redox potential and other parts of regenerative farming.",
+      "used_in_project": false,
+      "project_references": []
+    },
+    {
+      "name": "Understanding Ag",
+      "organization_or_author": "Gabe Brown, Allen Williams, Shane New, Ray Archuleta and colleagues",
+      "url": "https://understandingag.com/",
+      "region": "Global",
+      "category": "regenerative_agronomy_practitioners",
+      "what_it_covers": "Consulting and education company teaching farmers to cover the soil, reduce disturbance, keep living roots and integrate livestock.",
+      "used_in_project": true,
+      "project_references": [
+        "Europe spec"
+      ]
+    },
+    {
+      "name": "The 6-3-4 explained",
+      "organization_or_author": "Understanding Ag",
+      "url": "https://understandingag.com/the-6-3-4tm-explained/",
+      "region": "Global",
+      "category": "regenerative_agronomy_practitioners",
+      "what_it_covers": "Explains Understanding Ag's framework of six soil health principles, three rules of adaptive stewardship and four ecosystem processes.",
+      "used_in_project": false,
+      "project_references": []
+    },
+    {
+      "name": "Understanding Ag case studies",
+      "organization_or_author": "Understanding Ag",
+      "url": "https://understandingag.com/regenerative-successes/case-studies/",
+      "region": "USA",
+      "category": "regenerative_agronomy_practitioners",
+      "what_it_covers": "Accounts from farmers and ranchers who changed to regenerative practices.",
+      "used_in_project": false,
+      "project_references": []
+    },
+    {
+      "name": "Understanding Ag fact sheets",
+      "organization_or_author": "Understanding Ag",
+      "url": "https://understandingag.com/resources/fact-sheets/",
+      "region": "Global",
+      "category": "regenerative_agronomy_practitioners",
+      "what_it_covers": "Short practical guides to soil health and regenerative farming and ranching.",
+      "used_in_project": false,
+      "project_references": []
+    },
+    {
+      "name": "How to implement adaptive dairy grazing",
+      "organization_or_author": "Understanding Ag",
+      "url": "https://understandingag.com/how-to-implement-adaptive-dairy-grazing/",
+      "region": "USA",
+      "category": "regenerative_agronomy_practitioners",
+      "what_it_covers": "Practical guide to moving dairy cattle between paddocks and adjusting grazing to pasture conditions.",
+      "used_in_project": false,
+      "project_references": []
+    },
+    {
+      "name": "Adaptive multi-paddock grazing and soil carbon (2021)",
+      "organization_or_author": "Mosier et al., Journal of Environmental Management",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/33827025/",
+      "region": "USA",
+      "category": "regenerative_agronomy_practitioners",
+      "what_it_covers": "Peer-reviewed comparison of adaptive multi-paddock grazing and conventional grazing on farms in the southeastern US.",
+      "used_in_project": false,
+      "project_references": []
+    },
+    {
+      "name": "Soil Health Academy",
+      "organization_or_author": "Soil Health Academy",
+      "url": "https://soilhealthacademy.org/",
+      "region": "Global",
+      "category": "regenerative_agronomy_practitioners",
+      "what_it_covers": "Runs training schools for farmers and ranchers on rebuilding soil health through regenerative practices.",
+      "used_in_project": false,
+      "project_references": []
+    },
+    {
+      "name": "Soil Health Academy case studies",
+      "organization_or_author": "Soil Health Academy",
+      "url": "https://soilhealthacademy.org/case-studies/",
+      "region": "USA",
+      "category": "regenerative_agronomy_practitioners",
+      "what_it_covers": "Farm and ranch case studies reporting changes in soil and costs after adopting soil health practices.",
+      "used_in_project": false,
+      "project_references": []
+    },
+    {
+      "name": "Regenified",
+      "organization_or_author": "Regenified",
+      "url": "https://regenified.com/",
+      "region": "Global",
+      "category": "regenerative_agronomy_practitioners",
+      "what_it_covers": "Certification program for farms and ranches that use regenerative practices.",
+      "used_in_project": false,
+      "project_references": []
+    },
+    {
+      "name": "Dirt to Soil",
+      "organization_or_author": "Gabe Brown",
+      "url": "https://www.chelseagreen.com/product/dirt-to-soil/",
+      "region": "USA",
+      "category": "regenerative_agronomy_practitioners",
+      "what_it_covers": "Gabe Brown's account of restoring the soil on his family farm in North Dakota.",
+      "used_in_project": false,
+      "project_references": []
+    },
+    {
+      "name": "Integrity Soils",
+      "organization_or_author": "Nicole Masters, Integrity Soils",
+      "url": "https://www.integritysoils.com/",
+      "region": "Global",
+      "category": "regenerative_agronomy_practitioners",
+      "what_it_covers": "Nicole Masters' education company, offering courses, workshops and coaching on soil health and grazing.",
+      "used_in_project": false,
+      "project_references": []
+    },
+    {
+      "name": "CREATE agroecological coach training",
+      "organization_or_author": "Nicole Masters, Integrity Soils",
+      "url": "https://www.integritysoils.com/pages/create",
+      "region": "Global",
+      "category": "regenerative_agronomy_practitioners",
+      "what_it_covers": "Thirty-week training that teaches people to read landscapes, assess soils and coach farmers. This link opens the current training cohort.",
+      "used_in_project": true,
+      "project_references": [
+        "Europe spec"
+      ]
+    },
+    {
+      "name": "For the Love of Soil",
+      "organization_or_author": "Nicole Masters",
+      "url": "https://www.integritysoils.com/products/for-the-love-of-soil-strategies-to-regenerate-our-food-production-systems",
+      "region": "Global",
+      "category": "regenerative_agronomy_practitioners",
+      "what_it_covers": "Nicole Masters' practical book on soil biology, nutrient cycling and reducing synthetic inputs.",
+      "used_in_project": false,
+      "project_references": []
+    },
+    {
+      "name": "Integrity Soils case studies",
+      "organization_or_author": "Integrity Soils",
+      "url": "https://www.integritysoils.com/pages/case-studies",
+      "region": "Global",
+      "category": "regenerative_agronomy_practitioners",
+      "what_it_covers": "Vineyard and pasture case studies from Integrity Soils clients and CREATE coaches.",
+      "used_in_project": false,
+      "project_references": []
+    },
+    {
+      "name": "Integrity Soils resources",
+      "organization_or_author": "Integrity Soils",
+      "url": "https://www.integritysoils.com/pages/resources",
+      "region": "Global",
+      "category": "regenerative_agronomy_practitioners",
+      "what_it_covers": "Collections of resources for crop farmers, graziers, orchard growers and gardeners.",
+      "used_in_project": false,
+      "project_references": []
+    },
+    {
+      "name": "Integrity Soils how-to guides",
+      "organization_or_author": "Integrity Soils",
+      "url": "https://www.integritysoils.com/blogs/resources-lists",
+      "region": "Global",
+      "category": "regenerative_agronomy_practitioners",
+      "what_it_covers": "Practical guides and reading lists on soil health and biological farming.",
+      "used_in_project": false,
+      "project_references": []
+    },
+    {
+      "name": "CREATE fellowship coaches",
+      "organization_or_author": "Integrity Soils",
+      "url": "https://www.integritysoils.com/pages/create-fellowship-coaches",
+      "region": "Global",
+      "category": "regenerative_agronomy_practitioners",
+      "what_it_covers": "Directory of certified Integrity Soils coaches who work with farmers and land managers.",
+      "used_in_project": false,
+      "project_references": []
+    },
+    {
+      "name": "Grassland management and clover",
+      "organization_or_author": "Teagasc",
+      "url": "https://teagasc.ie/animals/dairy/dairy-levy-research/grassland-management-and-clover/",
+      "region": "Ireland",
+      "category": "regenerative_agronomy_practitioners",
+      "what_it_covers": "Irish research and advice on grazing management and using clover to reduce nitrogen fertilizer.",
+      "used_in_project": true,
+      "project_references": [
+        "Europe S1"
+      ]
+    },
+    {
+      "name": "La Ferme du Bec Hellouin",
+      "organization_or_author": "La Ferme du Bec Hellouin",
+      "url": "https://www.fermedubec.com/a-propos/",
+      "region": "France",
+      "category": "regenerative_agronomy_practitioners",
+      "what_it_covers": "Small organic market garden in Normandy that grows a wide variety of vegetables, fruit and herbs by hand.",
+      "used_in_project": true,
+      "project_references": [
+        "Europe S3"
+      ]
+    },
+    {
+      "name": "Regenerative viticulture at Familia Torres",
+      "organization_or_author": "Familia Torres",
+      "url": "https://www.torres.es/en/news/beyond-sustainability/familia-torres-hosts-open-day-regenerative-viticulture",
+      "region": "Spain",
+      "category": "regenerative_agronomy_practitioners",
+      "what_it_covers": "Describes the regenerative practices Familia Torres uses in its vineyards.",
+      "used_in_project": true,
+      "project_references": [
+        "Europe S4"
+      ]
+    },
+    {
+      "name": "Pro Silva Europe",
+      "organization_or_author": "Pro Silva Europe",
+      "url": "https://www.prosilva.org/",
+      "region": "Europe",
+      "category": "regenerative_agronomy_practitioners",
+      "what_it_covers": "European network of foresters promoting continuous-cover forestry.",
+      "used_in_project": true,
+      "project_references": [
+        "Europe S5"
+      ]
+    },
+    {
+      "name": "White Oak Pastures",
+      "organization_or_author": "Will Harris, White Oak Pastures",
+      "url": "https://whiteoakpastures.com/",
+      "region": "USA",
+      "category": "regenerative_agronomy_practitioners",
+      "what_it_covers": "Will Harris's mixed farm in Georgia, where poultry and other animals follow cattle across pasture.",
+      "used_in_project": true,
+      "project_references": [
+        "Europe spec",
+        "US spec"
+      ]
+    },
+    {
+      "name": "Gut & Bösel",
+      "organization_or_author": "Benedikt Bösel",
+      "url": "https://www.gutundboesel.org/",
+      "region": "Germany",
+      "category": "regenerative_agronomy_practitioners",
+      "what_it_covers": "Farm in Brandenburg that combines arable crops with trees and livestock.",
+      "used_in_project": true,
+      "project_references": [
+        "Europe spec"
+      ]
+    },
+    {
+      "name": "Wildfarmed",
+      "organization_or_author": "Wildfarmed",
+      "url": "https://wildfarmed.com/",
+      "region": "United Kingdom",
+      "category": "regenerative_agronomy_practitioners",
+      "what_it_covers": "Works with farmers growing diverse wheat populations alongside other crops.",
+      "used_in_project": true,
+      "project_references": [
+        "Europe spec"
+      ]
+    },
+    {
+      "name": "Riverford",
+      "organization_or_author": "Riverford",
+      "url": "https://www.riverford.co.uk/",
+      "region": "United Kingdom",
+      "category": "regenerative_agronomy_practitioners",
+      "what_it_covers": "UK supplier of organic vegetable boxes.",
+      "used_in_project": true,
+      "project_references": [
+        "Europe spec"
+      ]
+    },
+    {
+      "name": "Aarstiderne",
+      "organization_or_author": "Aarstiderne",
+      "url": "https://www.aarstiderne.com/",
+      "region": "Denmark",
+      "category": "regenerative_agronomy_practitioners",
+      "what_it_covers": "Danish supplier delivering organic vegetables and other food to households.",
+      "used_in_project": true,
+      "project_references": [
+        "Europe spec"
+      ]
+    }
+  ],
+  "australian_soil_research": [
+    {
+      "name": "Soils for Life",
+      "organization_or_author": "Soils for Life",
+      "url": "https://soilsforlife.org.au/",
+      "region": "Australia",
+      "category": "australian_soil_research",
+      "what_it_covers": "Australian organization founded by Major General Michael Jeffery to support farmers restoring soils and landscapes.",
+      "used_in_project": false,
+      "project_references": []
+    },
+    {
+      "name": "Soils for Life case studies",
+      "organization_or_author": "Soils for Life",
+      "url": "https://soilsforlife.org.au/case-studies/",
+      "region": "Australia",
+      "category": "australian_soil_research",
+      "what_it_covers": "Documented case studies of Australian farms and grazing properties using regenerative land management.",
+      "used_in_project": false,
+      "project_references": []
+    },
+    {
+      "name": "Amazing Carbon",
+      "organization_or_author": "Dr Christine Jones",
+      "url": "https://amazingcarbon.com/",
+      "region": "Australia",
+      "category": "australian_soil_research",
+      "what_it_covers": "Free collection of Christine Jones's articles on soil carbon, pasture diversity and mycorrhizal fungi.",
+      "used_in_project": false,
+      "project_references": []
+    },
+    {
+      "name": "Liquid carbon pathway",
+      "organization_or_author": "Dr Christine Jones",
+      "url": "http://amazingcarbon.com/PDF/JONES-LiquidCarbonPathway(July08).pdf",
+      "region": "Australia",
+      "category": "australian_soil_research",
+      "what_it_covers": "Christine Jones's article on how green plants move carbon through their roots into the soil.",
+      "used_in_project": false,
+      "project_references": []
+    },
+    {
+      "name": "Regenerate Earth",
+      "organization_or_author": "Regenerate Earth",
+      "url": "https://regenerate-earth.org/",
+      "region": "Australia",
+      "category": "australian_soil_research",
+      "what_it_covers": "Organization working with farmers and researchers to restore soils and water cycles, drawing on Walter Jehne's work.",
+      "used_in_project": false,
+      "project_references": []
+    },
+    {
+      "name": "Walter Jehne's soil carbon sponge",
+      "organization_or_author": "Walter Jehne, Regenerate Earth",
+      "url": "https://regenerate-earth.org/walter-jehnes-soil-carbon-sponge-abcd/",
+      "region": "Australia",
+      "category": "australian_soil_research",
+      "what_it_covers": "Explains Walter Jehne's idea of the soil carbon sponge, where carbon-rich soil absorbs and holds rainwater.",
+      "used_in_project": false,
+      "project_references": []
+    },
+    {
+      "name": "Soil CRC",
+      "organization_or_author": "Cooperative Research Centre for High Performance Soils",
+      "url": "https://soilcrc.com.au/",
+      "region": "Australia",
+      "category": "australian_soil_research",
+      "what_it_covers": "Australian research collaboration between farmers, industry and universities, with public fact sheets, reports and case studies.",
+      "used_in_project": false,
+      "project_references": []
+    },
+    {
+      "name": "Soil carbon and regenerative agriculture",
+      "organization_or_author": "Soil CRC",
+      "url": "https://soilcrc.com.au/resources/soil-carbon-regen-ag/",
+      "region": "Australia",
+      "category": "australian_soil_research",
+      "what_it_covers": "Technical fact sheet reviewing what is known about regenerative agriculture and soil carbon.",
+      "used_in_project": false,
+      "project_references": []
+    },
+    {
+      "name": "Call of the Reed Warbler",
+      "organization_or_author": "Charles Massy",
+      "url": "https://www.chelseagreen.com/product/call-of-the-reed-warbler/",
+      "region": "Australia",
+      "category": "australian_soil_research",
+      "what_it_covers": "Charles Massy's book on Australian farmers who restored degraded land.",
+      "used_in_project": false,
+      "project_references": []
+    },
+    {
+      "name": "RCS Australia",
+      "organization_or_author": "Resource Consulting Services",
+      "url": "https://www.rcsaustralia.com.au/",
+      "region": "Australia",
+      "category": "australian_soil_research",
+      "what_it_covers": "Runs Grazing for Profit and other courses for Australian farming families, along with farm advisory services.",
+      "used_in_project": false,
+      "project_references": []
+    },
+    {
+      "name": "Mulloon Institute",
+      "organization_or_author": "Mulloon Institute",
+      "url": "https://mullooninstitute.org/",
+      "region": "Australia",
+      "category": "australian_soil_research",
+      "what_it_covers": "Works on restoring creeks and keeping water in farming landscapes, with research projects and case studies.",
+      "used_in_project": false,
+      "project_references": []
+    },
+    {
+      "name": "Natural Sequence Farming",
+      "organization_or_author": "Peter Andrews, Tarwyn Park Training",
+      "url": "https://www.tarwynparktraining.com.au/p/what-is-natural-sequence-farming",
+      "region": "Australia",
+      "category": "australian_soil_research",
+      "what_it_covers": "Introduces the method Peter Andrews developed to slow the flow of water and spread it across farmland.",
+      "used_in_project": false,
+      "project_references": []
+    },
+    {
+      "name": "Soil and Landscape Grid of Australia",
+      "organization_or_author": "CSIRO and Terrestrial Ecosystem Research Network",
+      "url": "https://esoil.io/TERNLandscapes/Public/Pages/SLGA/",
+      "region": "Australia",
+      "category": "australian_soil_research",
+      "what_it_covers": "National maps of Australian soil properties produced by CSIRO and its partners.",
+      "used_in_project": false,
+      "project_references": []
+    }
+  ],
+  "ai_and_knowledge_tools": [
+    {
+      "name": "John Kempf on Delphi",
+      "organization_or_author": "John Kempf",
+      "url": "https://www.delphi.co/johnkempf",
+      "region": "Global",
+      "category": "ai_and_knowledge_tools",
+      "what_it_covers": "AI chat that John Kempf introduced in June 2025, trained on more than four million words he had published or spoken. It answers questions about his podcast, his book Quality Agriculture and farm transitions.",
+      "used_in_project": false,
+      "project_references": []
+    },
+    {
+      "name": "FieldLark AI",
+      "organization_or_author": "Advancing Eco Agriculture",
+      "url": "https://fieldlark.ai/",
+      "region": "Global",
+      "category": "ai_and_knowledge_tools",
+      "what_it_covers": "AEA's AI agronomist, built on the company's knowledge and the experience of its consultants. It gives growers advice on plant health and reducing synthetic inputs.",
+      "used_in_project": false,
+      "project_references": []
+    },
+    {
+      "name": "SoilMentor Regen Platform",
+      "organization_or_author": "Integrity Soils",
+      "url": "https://www.integritysoils.com/pages/soilmentor-regen-platform",
+      "region": "Global",
+      "category": "ai_and_knowledge_tools",
+      "what_it_covers": "App for recording field observations on farms, orchards and cropping land.",
+      "used_in_project": false,
+      "project_references": []
+    }
+  ]
+}
