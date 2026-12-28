@@ -773,7 +773,9 @@ function renderLegend() {
       : [["pasture", "Pasture and dairy"], ["arable", "Mixed arable and leys"], ["mixed", "Mixed regenerative"], ["orchard", "Orchards and silvopasture"], ["restore", "Rewetted peat, wetland and restored slopes"]]);
   const palette = state.view === "today" ? TODAY_FILL : TOMORROW_FILL;
   $("map-legend").innerHTML = items.map(([k, label]) => `<span><i class="swatch" style="background:${palette[k]}"></i>${label}</span>`).join("")
-    + `<span><i class="swatch" style="background:${TODAY_FILL.outside}"></i>Outside Europe</span>`;
+    + (state.region === "usa"
+      ? `<span><i class="swatch" style="background:${TODAY_FILL.outside}"></i>Outside the mapped farmland</span>`
+      : `<span><i class="swatch" style="background:${TODAY_FILL.outside}"></i>Outside Europe</span>`);
 }
 
 function renderMap() {
