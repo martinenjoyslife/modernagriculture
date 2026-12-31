@@ -563,6 +563,114 @@
       "project_references": [
         "Ukraine model"
       ]
+    },
+    {
+      "name": "Eurostat bovine population (apro_mt_lscatl)",
+      "organization_or_author": "Eurostat",
+      "url": "https://ec.europa.eu/eurostat/databrowser/view/apro_mt_lscatl/default/table",
+      "region": "Europe",
+      "category": "statistical_data_europe",
+      "what_it_covers": "December cattle numbers, including non-dairy cows. Used for the EU suckler herd of 10.08 million and France's 3.63 million in December 2025.",
+      "used_in_project": true,
+      "project_references": [
+        "Europe suckler herd check"
+      ]
+    },
+    {
+      "name": "EU cattle population, December 2025",
+      "organization_or_author": "AHDB",
+      "url": "https://ahdb.org.uk/news/eu-cattle-population-falls-again-in-december-2025-as-breeding-herd-continues-to-shrink",
+      "region": "Europe",
+      "category": "statistical_data_europe",
+      "what_it_covers": "AHDB summary of Eurostat December 2025 cattle numbers, including 10.08 million suckler cows and France's 3.63 million.",
+      "used_in_project": true,
+      "project_references": [
+        "Europe suckler herd check"
+      ]
+    },
+    {
+      "name": "Statistique agricole annuelle 2025",
+      "organization_or_author": "Agreste",
+      "url": "https://agreste.agriculture.gouv.fr/agreste-web/download/publication/publie/Chd2613/cd2026-13_SAA2025-Definitive.pdf",
+      "region": "Europe",
+      "category": "statistical_data_europe",
+      "what_it_covers": "French farm statistics for 2025, including 3,629,174 suckler cows at 31 December 2025.",
+      "used_in_project": true,
+      "project_references": [
+        "Europe suckler herd check"
+      ]
+    },
+    {
+      "name": "ISOP grass growth, November 2026",
+      "organization_or_author": "Agreste",
+      "url": "https://agreste.agriculture.gouv.fr/agreste-web/download/publication/publie/IraPra26154/2026-154inforapprairies.pdf",
+      "region": "Europe",
+      "category": "statistical_data_europe",
+      "what_it_covers": "At 20 November 2026, cumulative grass growth on French permanent pasture was 40% below the 1989-2018 reference.",
+      "used_in_project": true,
+      "project_references": [
+        "Europe forage reserve"
+      ]
+    },
+    {
+      "name": "Note agro-climatique et prairies, November 2026",
+      "organization_or_author": "Institut de l'Elevage",
+      "url": "https://idele.fr/detail-article/novembre-2026-un-automne-toujours-sec-la-repousse-esperee-na-pas-eu-lieu",
+      "region": "Europe",
+      "category": "statistical_data_europe",
+      "what_it_covers": "Idele note on the 2026 forage deficit, exhausted stocks and the early move onto winter rations.",
+      "used_in_project": true,
+      "project_references": [
+        "Europe forage reserve"
+      ]
+    },
+    {
+      "name": "The role of science in combating lumpy skin disease",
+      "organization_or_author": "Office parlementaire d'evaluation des choix scientifiques et technologiques",
+      "url": "https://www.senat.fr/fileadmin/Office_et_delegations/OPECST/Synthese_en_anglais/2026-DNC_synthese_EN.pdf",
+      "region": "Europe",
+      "category": "statistical_data_europe",
+      "what_it_covers": "French Senate summary of the lumpy skin disease outbreak that began in Savoie on 29 June 2025, with 117 outbreaks by January 2026.",
+      "used_in_project": true,
+      "project_references": [
+        "Europe cattle health"
+      ]
+    },
+    {
+      "name": "Agriculture in the Pyrenees massif",
+      "organization_or_author": "DRAAF Occitanie",
+      "url": "https://draaf.occitanie.agriculture.gouv.fr/l-agriculture-au-sein-du-massif-des-pyrenees-a9907.html",
+      "region": "Europe",
+      "category": "statistical_data_europe",
+      "what_it_covers": "French Pyrenees farm census figures: 374,431 ha of utilised agricultural area in 2020 and 431,308 ha of collective summer pasture.",
+      "used_in_project": true,
+      "project_references": [
+        "Europe Pyrenees panel"
+      ]
+    },
+    {
+      "name": "Andorra agriculture report 2025",
+      "organization_or_author": "Govern d'Andorra",
+      "url": "https://www.transparencia.ad/documents/d/guest/memoria-2025-prioritats-2026-dar-signat-pdf",
+      "region": "Europe",
+      "category": "statistical_data_europe",
+      "what_it_covers": "Andorra utilised agricultural area of 1,971 ha, kept outside the EU land totals.",
+      "used_in_project": true,
+      "project_references": [
+        "Europe Pyrenees panel"
+      ]
+    },
+    {
+      "name": "Farming the EU's mountains, Analytical Brief 19",
+      "organization_or_author": "European Commission",
+      "url": "https://agriculture.ec.europa.eu/",
+      "region": "Europe",
+      "category": "statistical_data_europe",
+      "what_it_covers": "Mountain areas hold 21% of EU utilised agricultural area and about 38% of EU permanent grassland. Used to size suckler grazing on land that cannot be cropped.",
+      "used_in_project": true,
+      "project_references": [
+        "Europe suckler herd"
+      ]
     }
   ],
   "statistical_data_usa": [
@@ -1136,6 +1244,18 @@
       "used_in_project": true,
       "project_references": [
         "Europe E1"
+      ]
+    },
+    {
+      "name": "IPCC 2019 Refinement, livestock chapter",
+      "organization_or_author": "IPCC",
+      "url": "https://www.ipcc-nggip.iges.or.jp/public/2019rf/vol4.html",
+      "region": "Global",
+      "category": "global_and_scientific_benchmarks",
+      "what_it_covers": "Tier 1 enteric methane factors for Western Europe: 126 kg per dairy cow and 52 kg per other cattle. Used only for the suckler-herd methane comparison.",
+      "used_in_project": true,
+      "project_references": [
+        "Europe cattle emissions"
       ]
     }
   ],

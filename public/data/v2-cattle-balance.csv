@@ -1,0 +1,14 @@
+metric,before,after,unit,notes
+Suckler cows,1.39,2.40,million head,"Before figure is implied: 0.39 Mt / 280 kg. The old page did not publish a cow count. Eurostat non-dairy cows, December 2025: EU 10.08M, France 3.63M."
+Suckler beef,0.39,0.672,Mt carcass,"280 kg carcass per suckler cow per year, including the cow share of culls."
+Dairy-origin beef,4.57,4.57,Mt carcass,Every dairy calf is still raised. Cull dairy cow forage stays in the dairy budget.
+Beef production,4.96,5.242,Mt carcass,Diet plate stays 4.96 Mt. Surplus 0.282 Mt is exported.
+Dairy-beef share of production,92.1,87.2,percent,"Share falls because suckler production rises, not because dairy calves are left unraised."
+Beef forage,81.9,90.9,Mt DM,Excludes cull dairy cows. 3.471 Mt finished dairy calves at 20 kg DM/kg plus suckler beef at 32 kg DM/kg.
+Forage reserve,10,15,percent of ruminant intake,"9% stored hay and 6% standing grass. A 40% grass shortfall, as in France in 2026, is larger than this reserve."
+Permanent grassland used,35.40,42.16,M ha,Central yield 3.8 t DM/ha is the EU average. Mountain yields are lower, so the same forage needs more hectares there.
+Permanent grassland freed,7.62,0.86,M ha,Usable permanent grassland cap 43.02 M ha after the 10% habitat reserve.
+Productive land,132.94,139.69,M ha,Cropland unchanged. Extra land is grassland kept in grazing.
+Rewilding land,8.72,1.97,M ha,Falls because less grassland is released from grazing.
+Nature land including habitat,24.46,17.71,M ha,Habitat reserve stays 15.74 M ha.
+"Enteric methane, suckler system estimate",145,250,kt CH4,"Tier 1 other-cattle factor 52 kg/head, times 2.0 head per suckler cow. Estimate, not a national inventory."

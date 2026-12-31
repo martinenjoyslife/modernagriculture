@@ -18,7 +18,7 @@ export const EUROPE_ZONES = {
     today: "pasture",
     tomorrow: "pasture",
     todayText: "Mild winters and a long grazing season, with dairy, beef and mixed bocage farms.",
-    tomorrowText: "Keep the long grazing season. Cut spring surplus for winter forage and hold the remaining hedgerow country.",
+    tomorrowText: "Keep the long grazing season and Normande cattle. Cut spring surplus for winter forage and hold the remaining hedgerow country.",
   },
   cantabrian: {
     region: "R08",
@@ -32,14 +32,14 @@ export const EUROPE_ZONES = {
     today: "pasture",
     tomorrow: "pasture",
     todayText: "Summer pasture on productive slopes, with dairy valleys below and steep upper terrain above.",
-    tomorrowText: "Keep summer pasture on the productive slopes. Steep upper ground stays available for rewilding.",
+    tomorrowText: "Keep summer pasture on the productive slopes, with Brown Swiss and local dairy breeds. Steep upper ground stays available for rewilding.",
   },
   pyrenees: {
     region: "R08",
     today: "pasture",
     tomorrow: "pasture",
     todayText: "Hardy cattle, sheep and horses move between valley meadows and high summer pasture.",
-    tomorrowText: "Keep the seasonal movement: valley meadows in winter, high pasture in early summer.",
+    tomorrowText: "Keep the seasonal movement: valley meadows in winter, high pasture in early summer. Gasconne cattle and local sheep stay on this grassland.",
   },
   carpathians: {
     region: "R11",
@@ -53,7 +53,7 @@ export const EUROPE_ZONES = {
     today: "pasture",
     tomorrow: "pasture",
     todayText: "Volcanic summer pasture and hay meadows, with woodland on the steeper ground.",
-    tomorrowText: "Keep volcanic summer pasture and hay meadows. Woodland stays on the steeper ground.",
+    tomorrowText: "Keep volcanic summer pasture and hay meadows, with Salers and Aubrac cattle. Woodland stays on the steeper ground.",
   },
   dehesa: {
     region: "R08",
@@ -102,7 +102,7 @@ export const EUROPE_ZONES = {
     today: "mixed",
     tomorrow: "mixed",
     todayText: "Oak and chestnut woods, mixed farms, and a long tradition of pigs, walnuts and small livestock.",
-    tomorrowText: "Keep oak and chestnut woods for pigs, mushrooms and timber, with mixed farms on the better ground.",
+    tomorrowText: "Keep Limousin cattle on the grassland, and oak and chestnut woods for pigs, mushrooms and timber, with mixed farms on the better ground.",
   },
   ardennes: {
     region: "R02",

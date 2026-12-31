@@ -1,7 +1,7 @@
 record_type,line_item,scope,eur_bn_per_yr,eligible_mha,rate_eur_per_ha,notes
 cap_destination,Regenerative farm contracts — Tier 1 (first 100 ha/farm),EU-27,11.66,59.82,195.0,Higher per-hectare rate for small/medium family farms; requires 25% ley + 10% habitat
 cap_destination,"Regenerative farm contracts — Tier 2 (>100 ha, €100k owner cap)",EU-27,8.41,73.12,115.0,"Lower marginal rate above 100 ha; hard €100,000/yr cap per beneficial owner"
-cap_destination,Independent agronomy & farmer transition advisory,EU-27,1.5,132.94,11.28,Public soil-health agronomists replacing agrochemical sales reps
+cap_destination,Independent agronomy & farmer transition advisory,EU-27,1.5,139.69,10.74,Public soil-health agronomists replacing agrochemical sales reps
 cap_destination,"Transition yield-dip bridge (Years 1-5, €90/ha on 50M ha/yr converting cohort)",EU-27,4.5,50.0,90.0,Covers 81M ha staggered across Years 1-5 at €90/ha; tapers to €0 after Year 6
 cap_destination,"CAFO livestock buyouts, lender debt-floors & retraining",EU-27,8.0,0.0,0.0,Debt-protection floor for mortgaged barns + worker retraining; tapers after Year 7
 cap_destination,10% mandatory on-farm habitat reserve,EU-27,2.83,15.74,180.0,"15.74M ha hedgerows, wetlands, wildflower strips, riparian buffers"
@@ -12,7 +12,7 @@ cap_destination,"Local processing, 3,500 regional abattoirs, IQF & fiber mills",
 cap_destination,"Water metering, rainwater ponds & basin reuse",EU-27,2.5,0.0,0.0,"Mandatory groundwater metering in Iberian, Po & southern basins"
 cap_destination,Satellite monitoring & 5-year regional soil benchmarks,EU-27,0.8,157.4,5.08,Remote sensing + soil organic carbon verification
 cap_destination,Drought crisis & market stabilization reserve,EU-27,5.89,0.0,0.0,Whole-farm weather & market buffer; absorbs transition timing variance
-cap_total,TOTAL EU-27 CAP REWIRING BUDGET (STEADY STATE),EU-27,55.0,132.94,413.72,Annualized €55.00B/yr; €100k/owner cap; Y1-Y10 schedule below stays <= €55.00B every year
+cap_total,TOTAL EU-27 CAP REWIRING BUDGET (STEADY STATE),EU-27,55.0,139.69,393.73,Annualized €55.00B/yr; €100k/owner cap; Y1-Y10 schedule below stays <= €55.00B every year
 cap_10yr_schedule,Year 1 EU-27 CAP cash flow (Legacy 30.80 + Regen 4.50 + Transition 9.50 + Nature/Water 6.20 + Reserve 4.00),EU-27,55.0,,,20%/yr legacy phase-out starts Year 1; zero Y1-Y2 double-spending
 cap_10yr_schedule,Year 2 EU-27 CAP cash flow (Legacy 23.10 + Regen 9.00 + Transition 12.50 + Nature/Water 6.90 + Reserve 3.50),EU-27,55.0,,,20%/yr legacy phase-out starts Year 1; zero Y1-Y2 double-spending
 cap_10yr_schedule,Year 3 EU-27 CAP cash flow (Legacy 15.40 + Regen 13.50 + Transition 15.00 + Nature/Water 7.60 + Reserve 3.50),EU-27,55.0,,,20%/yr legacy phase-out starts Year 1; zero Y1-Y2 double-spending
