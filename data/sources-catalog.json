@@ -1293,6 +1293,116 @@
       "project_references": [
         "Europe cattle emissions"
       ]
+    },
+    {
+      "name": "Nature Restoration Regulation impact assessment, Annex I grassland area",
+      "organization_or_author": "European Commission",
+      "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:52022SC0167",
+      "region": "Europe",
+      "category": "global_and_scientific_benchmarks",
+      "what_it_covers": "SWD(2022) 167 reports 115,616 km2 of Annex I grassland in EU-27 excluding Romania, and 31,968 km2 of dehesa and wooded meadow. Used as the half-wild land floor.",
+      "used_in_project": true,
+      "project_references": ["Half-wild land"]
+    },
+    {
+      "name": "Regulation (EU) 2024/1991 on nature restoration",
+      "organization_or_author": "European Union",
+      "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32024R1991",
+      "region": "Europe",
+      "category": "global_and_scientific_benchmarks",
+      "what_it_covers": "Requires restoration of Annex I habitats not in good condition, and rising farmland-bird, grassland-butterfly and landscape-feature indicators.",
+      "used_in_project": true,
+      "project_references": ["Half-wild land"]
+    },
+    {
+      "name": "State of nature in the EU, 2013-2018",
+      "organization_or_author": "European Environment Agency",
+      "url": "https://www.eea.europa.eu/en/analysis/indicators/conservation-status-of-habitats-under",
+      "region": "Europe",
+      "category": "global_and_scientific_benchmarks",
+      "what_it_covers": "Article 17 reporting: about 49% of grassland habitat assessments were in bad status, and managed grasslands were in a particularly poor state.",
+      "used_in_project": true,
+      "project_references": ["Half-wild land"]
+    },
+    {
+      "name": "High Nature Value farmland in Europe",
+      "organization_or_author": "Paracchini, Petersen, Hoogeveen, Bamps, Burfield and van Swaay, JRC and EEA",
+      "url": "https://publications.jrc.ec.europa.eu/repository/handle/JRC47063",
+      "region": "Europe",
+      "category": "global_and_scientific_benchmarks",
+      "what_it_covers": "Maps high-nature-value farmland, including extensive grassland, dehesa and montado. The 2008 estimate was about 75 million hectares, a proxy rather than a census.",
+      "used_in_project": true,
+      "project_references": ["Half-wild land"]
+    },
+    {
+      "name": "How open were European primeval forests?",
+      "organization_or_author": "Mitchell, Journal of Ecology, 2005",
+      "url": "https://doi.org/10.1111/j.1365-2745.2004.00964.x",
+      "region": "Europe",
+      "category": "global_and_scientific_benchmarks",
+      "what_it_covers": "Tests the Vera hypothesis with pollen data and finds the evidence does not support a fully open, herbivore-maintained primeval landscape.",
+      "used_in_project": true,
+      "project_references": ["Half-wild land"]
+    },
+    {
+      "name": "Monitoring rewilding from space: the Knepp estate",
+      "organization_or_author": "Pettorelli and colleagues, University College London",
+      "url": "https://discovery.ucl.ac.uk/id/eprint/10164033/",
+      "region": "Europe",
+      "category": "global_and_scientific_benchmarks",
+      "what_it_covers": "Satellite record of Knepp from 2001 to 2020: shrub cover rose about sixfold and tree cover rose about 41% in the rewilded areas.",
+      "used_in_project": true,
+      "project_references": ["Half-wild land"]
+    },
+    {
+      "name": "Land abandonment and Mediterranean biodiversity",
+      "organization_or_author": "Navarro and Pereira, Ecology and Society, 2015",
+      "url": "https://ecologyandsociety.org/vol20/iss2/art7/",
+      "region": "Europe",
+      "category": "global_and_scientific_benchmarks",
+      "what_it_covers": "A 160-year Mediterranean case in which forest expansion after abandonment reduced the open mosaic and the species that depend on it.",
+      "used_in_project": true,
+      "project_references": ["Half-wild land"]
+    },
+    {
+      "name": "Grazed fuelbreaks in Andalusia",
+      "organization_or_author": "Ruiz-Mirazo and colleagues",
+      "url": "https://www.sciencedirect.com/science/article/abs/pii/S0167880911000405",
+      "region": "Europe",
+      "category": "global_and_scientific_benchmarks",
+      "what_it_covers": "Sheep and goat grazing reduced fuel on Andalusian firebreaks. High shrub volume was the main limit on that effect.",
+      "used_in_project": true,
+      "project_references": ["Half-wild land"]
+    },
+    {
+      "name": "Major Uses of Land in the United States, 2017",
+      "organization_or_author": "USDA Economic Research Service",
+      "url": "https://www.ers.usda.gov/publications/pub-details/?pubid=109971",
+      "region": "USA",
+      "category": "global_and_scientific_benchmarks",
+      "what_it_covers": "Grassland pasture and range covered 659 million acres in 2017. Private owners held about two-thirds of that land.",
+      "used_in_project": true,
+      "project_references": ["Half-wild land"]
+    },
+    {
+      "name": "Herbaceous production lost to tree encroachment in United States rangelands",
+      "organization_or_author": "Morford and colleagues, USDA NRCS Working Lands for Wildlife",
+      "url": "https://doi.org/10.1111/1365-2664.14288",
+      "region": "USA",
+      "category": "global_and_scientific_benchmarks",
+      "what_it_covers": "Tree cover on western rangelands rose by about 50% from 1990 to 2019, and Great Plains forage losses from woody encroachment were the largest share.",
+      "used_in_project": true,
+      "project_references": ["Half-wild land"]
+    },
+    {
+      "name": "Greater Sage-Grouse Initiative progress report, 2022",
+      "organization_or_author": "USDA Natural Resources Conservation Service",
+      "url": "https://www.nrcs.usda.gov/sites/default/files/2023-11/nrcs-greater-sage-grouse-scorecard-2022-web.pdf",
+      "region": "USA",
+      "category": "global_and_scientific_benchmarks",
+      "what_it_covers": "Working-lands contracts for sage-grouse habitat, including prescribed grazing, conifer removal and protection of intact rangeland from cultivation.",
+      "used_in_project": true,
+      "project_references": ["Half-wild land"]
     }
   ],
   "regenerative_agronomy_practitioners": [
