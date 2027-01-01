@@ -108,8 +108,9 @@ close(num(central.perm_grass_used_mha) + num(central.perm_grass_freed_mha), 43.0
 close(num(central.total_cropland_mha) + num(central.perm_grass_used_mha), num(central.total_productive_mha), 0.02, "productive land");
 close(num(central.usable_mha) - num(central.total_productive_mha), num(central.rewilding_mha), 0.02, "rewilding");
 close(num(central.strict_nature_mha), 17.71, 0.02, "strict nature land");
-close(num(central.half_wild_mha), 11.56, 0.02, "half-wild land");
-close(num(central.farmland_mha), 128.13, 0.02, "farmland");
+close(num(central.half_wild_mha), 17.07, 0.02, "half-wild land");
+close(num(central.farmland_mha), 122.62, 0.02, "farmland");
+close(11.56 + 2.40 + 3.11, 17.07, 0.001, "half-wild builds from grassland, Romania and dehesa");
 close(num(central.farmland_mha) + num(central.half_wild_mha), num(central.total_productive_mha), 0.02, "food land is farmland plus half-wild");
 close(num(central.farmland_mha) + num(central.half_wild_mha) + num(central.strict_nature_mha), 157.40, 0.02, "EU land classes add to UAA");
 close(num(central.farmland_grass_mha) + num(central.half_wild_mha), num(central.perm_grass_used_mha), 0.02, "grazed grass splits into farmland pasture and half-wild");
@@ -132,25 +133,34 @@ for (const row of regionRows) {
 }
 const euHalf = regionRows.reduce((sum, row) => sum + num(row.half_wild_mha), 0);
 const euFarm = regionRows.reduce((sum, row) => sum + num(row.farmland_mha), 0);
-close(euHalf, 11.56, 0.03, "regional half-wild sum");
-close(euFarm, 128.13, 0.05, "regional farmland sum");
+close(euHalf, 17.07, 0.03, "regional half-wild sum");
+close(euFarm, 122.62, 0.05, "regional farmland sum");
+const iberia = regionRows.find((row) => row.region_id === "R08");
+const romania = regionRows.find((row) => row.region_id === "R11");
+if (!(num(iberia.half_wild_mha) >= 3.11)) fail("Iberia half-wild must include dehesa and montado");
+if (!(num(romania.half_wild_mha) >= 2.40)) fail("Romania and Bulgaria half-wild must include Romania HNV grassland");
 
 const usaScenarios = csv("usa-scenarios-sensitivity.csv");
 const usaCentral = usaScenarios.find((row) => row.scenario_key === "Central");
 close(num(usaCentral.farmland_mha) + num(usaCentral.half_wild_mha) + num(usaCentral.strict_nature_mha), 313.74, 0.03, "US land classes add to private UAA");
-close(num(usaCentral.half_wild_mha), 99.00, 0.02, "US half-wild land");
-close(num(usaCentral.farmland_mha), 101.72, 0.02, "US farmland");
-close(num(usaCentral.strict_nature_mha), 113.02, 0.02, "US strict nature");
-close(num(usaCentral.food_farmland_mha) + num(usaCentral.arid_range_used_mha), num(usaCentral.total_productive_mha), 0.03, "US food farmland plus forage range");
+close(num(usaCentral.half_wild_mha), 95.99, 0.02, "US half-wild land");
+close(num(usaCentral.farmland_mha), 167.81, 0.02, "US farmland");
+close(num(usaCentral.strict_nature_mha), 49.94, 0.02, "US strict nature");
 close(num(usaCentral.open_range_2050_mha) + num(usaCentral.wood_pasture_2050_mha), num(usaCentral.half_wild_mha), 0.02, "US half-wild split");
 if (!(num(usaCentral.half_wild_counted_yield_t_ha) < num(usaCentral.arid_range_dm_t_ha))) fail("US half-wild counted yield must be below the 0.50 forage yield");
 const usaRegions = csv("usa-regions.csv").filter((row) => String(row.region_id).startsWith("US0"));
 for (const row of usaRegions) {
   close(num(row.farmland_mha) + num(row.half_wild_mha) + num(row.strict_nature_mha), num(row.uaa_mha), 0.03, `US region land classes ${row.region_id}`);
 }
-close(usaRegions.reduce((sum, row) => sum + num(row.farmland_mha), 0), 101.72, 0.05, "US regional farmland sum");
-close(usaRegions.reduce((sum, row) => sum + num(row.half_wild_mha), 0), 99.00, 0.05, "US regional half-wild sum");
-close(usaRegions.reduce((sum, row) => sum + num(row.strict_nature_mha), 0), 113.02, 0.05, "US regional strict nature sum");
+close(usaRegions.reduce((sum, row) => sum + num(row.farmland_mha), 0), 167.81, 0.05, "US regional farmland sum");
+close(usaRegions.reduce((sum, row) => sum + num(row.half_wild_mha), 0), 95.99, 0.05, "US regional half-wild sum");
+close(usaRegions.reduce((sum, row) => sum + num(row.strict_nature_mha), 0), 49.94, 0.05, "US regional strict nature sum");
+const croplandFloor = { US01: 35.05, US02: 34.14, US03: 31.41, US04: 9.98, US05: 12.03, US06: 19.60, US07: 6.26, US08: 4.47 };
+for (const row of usaRegions) {
+  if (num(row.farmland_mha) + 0.001 < croplandFloor[row.region_id]) fail(`farmland below 2022 cropland in ${row.region_id}`);
+}
+if (!(num(usaRegions.find((row) => row.region_id === "US02").half_wild_mha) > 20)) fail("Northern Great Plains half-wild is not on the range");
+if (!(num(usaRegions.find((row) => row.region_id === "US03").half_wild_mha) > 20)) fail("Prairie Gateway half-wild is not on the range");
 
 const beforeAfter = Object.fromEntries(cattle.map((row) => [row.metric, row]));
 if (beforeAfter["Suckler cows"]?.after !== "2.40") fail("cattle balance suckler cows");
