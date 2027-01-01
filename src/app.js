@@ -18,6 +18,7 @@ const FILES = [
   "usa-species-feed-omega3.csv",
   "usa-regions.csv",
   "usa-farm-bill-costs.csv",
+  "land-classes-reforestation.csv",
 ];
 
 const COUNTRY_REGION = {
@@ -179,16 +180,16 @@ function renderKpis() {
   if (state.region === "usa") {
     host.innerHTML = `
       <div class="kpi"><b>342.3M</b><span>${esc(t("js.peopleFedUsa"))}</span></div>
-      <div class="kpi"><b>${num(row.total_productive_mha)}M ha</b><span>${esc(t("js.productiveLandAcres", { scenario: scenarioLabel(row.scenario_label), acres: num(row.total_productive_mac) }))}</span></div>
-      <div class="kpi"><b>${signed(row.total_surplus_mha)}M ha</b><span>${esc(t("js.privateSurplus", { acres: signed(row.total_surplus_mac) }))}</span></div>
-      <div class="kpi"><b>2,273.0</b><span>${esc(t("js.kcalProtein"))}</span></div>`;
+      <div class="kpi"><b>${num(row.farmland_mha)}M ha</b><span>${esc(t("js.farmlandKpi"))}</span></div>
+      <div class="kpi"><b>${num(row.half_wild_mha)}M ha</b><span>${esc(t("js.halfWildKpi"))}</span></div>
+      <div class="kpi"><b>${num(row.strict_nature_mha)}M ha</b><span>${esc(t("js.strictNatureOnlyKpi"))}</span></div>`;
     return;
   }
   host.innerHTML = `
     <div class="kpi"><b>449.20M</b><span>${esc(t("js.peopleFedEu"))}</span></div>
-    <div class="kpi"><b>${num(row.total_productive_mha)}M ha</b><span>${esc(t("js.productiveLand", { scenario: scenarioLabel(row.scenario_label) }))}</span></div>
-    <div class="kpi"><b>${num(row.strict_nature_mha)}M ha</b><span>${esc(t("js.strictNatureKpi", { grazed: num(row.grazed_habitat_mha), total: num(row.habitat_including_grazed_mha) }))}</span></div>
-    <div class="kpi"><b>2,272.6</b><span>${esc(t("js.kcalProtein"))}</span></div>`;
+    <div class="kpi"><b>${num(row.farmland_mha)}M ha</b><span>${esc(t("js.farmlandKpi"))}</span></div>
+    <div class="kpi"><b>${num(row.half_wild_mha)}M ha</b><span>${esc(t("js.halfWildKpi"))}</span></div>
+    <div class="kpi"><b>${num(row.strict_nature_mha)}M ha</b><span>${esc(t("js.strictNatureOnlyKpi"))}</span></div>`;
 }
 
 function dietRows(rows, todayKey, eatenKey, suppliedKey) {
@@ -267,9 +268,11 @@ function renderScenarios() {
     line(t("js.usableLand"), "usable_mha"),
     line(t("js.surplusDeficit"), "rewilding_mha"),
     line(t("js.habitatReserve"), "habitat_mha"),
+    line(t("js.farmlandMha"), "farmland_mha"),
+    line(t("js.halfWildMha"), "half_wild_mha"),
     line(t("js.totalNature"), "strict_nature_mha"),
-    line(t("js.grazedHabitat"), "grazed_habitat_mha"),
-    line(t("js.habitatIncludingGrazed"), "habitat_including_grazed_mha"),
+    line(t("js.halfWildYield"), "half_wild_yield_t_ha"),
+    line(t("js.farmlandGrassYield"), "farmland_grass_yield_t_ha"),
     line(t("js.dairyCows"), "dairy_cows_m"),
     line(t("js.forageDemand"), "forage_dm_demand_w_buffer_mt", 1),
   ]);
@@ -291,8 +294,10 @@ function renderScenarios() {
       usLine(t("js.croplandHeadroom"), "cropland_headroom_mha"),
       usLine(t("js.humidPastureUsed"), "humid_grass_used_mha"),
       usLine(t("js.aridRangeUsed"), "arid_range_used_mha"),
+      usLine(t("js.farmlandMha"), "farmland_mha"),
+      usLine(t("js.halfWildMha"), "half_wild_mha"),
+      usLine(t("js.totalNature"), "strict_nature_mha"),
       usLine(t("js.productiveLandMha"), "total_productive_mha"),
-      usLine(t("js.productiveLandMac"), "total_productive_mac"),
       usLine(t("js.privateSurplusMha"), "total_surplus_mha"),
       usLine(t("js.privateSurplusMac"), "total_surplus_mac"),
       usLine(t("js.regenExport"), "regen_export_mha"),
@@ -314,29 +319,53 @@ function renderScenarios() {
   }
 }
 
+function classBar(row) {
+  if (!row || row.farmland_mha === "" || row.farmland_mha == null) return "";
+  const parts = [
+    [t("js.farmlandShort"), Number(row.farmland_mha), "#D68033"],
+    [t("js.halfWildShort"), Number(row.half_wild_mha), "#6b8f3c"],
+    [t("js.strictNatureShort"), Number(row.strict_nature_mha), "#085738"],
+  ];
+  const total = parts.reduce((sum, part) => sum + part[1], 0) || 1;
+  return `<div class="stack" role="img" aria-label="${esc(t("js.centralLandSplit"))}">${parts.map((part) => `<span style="width:${(part[1] / total) * 100}%;background:${part[2]}" title="${esc(part[0])}"></span>`).join("")}</div>`
+    + `<div class="legend">${parts.map((part) => `<span><i class="swatch" style="background:${part[2]}"></i>${esc(part[0])} ${num(part[1])}M ha</span>`).join("")}</div>`;
+}
+
+function renderLandClasses() {
+  const host = $("land-class-regions");
+  const tableHost = $("reforest-table");
+  if (!host || !state.data) return;
+  const rows = state.region === "usa"
+    ? state.data.usaRegions.filter((r) => String(r.region_id).startsWith("US0") || r.region_id === "US_TOTAL")
+    : state.data.euRegions.filter((r) => String(r.region_id).startsWith("R") || r.region_id === "EU27_TOTAL");
+  host.innerHTML = rows.map((r) => `<div class="class-region"><strong>${esc(r.region_name)}</strong>${classBar(r)}</div>`).join("");
+  if (!tableHost || !state.data.reforestation) return;
+  const key = state.region === "usa" ? "USA" : "EU-27";
+  const row = state.data.reforestation.find((r) => r.region === key);
+  if (!row) { tableHost.innerHTML = ""; return; }
+  tableHost.innerHTML = table(
+    [{ label: t("js.metric") }, { label: t("js.value"), num: true }],
+    [
+      [t("js.halfWildMha"), row.half_wild_mha],
+      [t("js.openBy2050"), row.open_by_2050_mha],
+      [t("js.wood2030"), row.wood_pasture_by_2030_mha],
+      [t("js.wood2040"), row.wood_pasture_by_2040_mha],
+      [t("js.wood2050"), row.wood_pasture_by_2050_mha],
+      [t("js.closedWood"), row.closed_woodland_mha],
+    ],
+  ) + `<p class="note">${esc(t(state.region === "usa" ? "plan.reforest-assumption-us" : "plan.reforest-assumption-eu"))}</p>`;
+}
+
 function renderLandBars() {
   const host = $("land-bars");
   const row = scenarioRow();
   if (!host) return;
   if (!row) { host.innerHTML = ""; return; }
-  const parts = state.region === "usa"
-    ? [
-        [t("js.arableFoodShort"), row.arable_food_mha, "#D68033"],
-        [t("js.pigPoultryFeedShort"), row.mono_feed_mha, "#A85A22"],
-        [t("js.aquaFeedShort"), row.aqua_feed_mha, "#085738"],
-        [t("js.fertilityLeysShort"), row.fertility_leys_mha, "#0F804C"],
-        [t("js.permCropsShort"), row.perm_crops_mha, "#014B33"],
-        [t("js.humidPasture"), row.humid_grass_used_mha, "#0F804C"],
-        [t("js.aridRangeland"), row.arid_range_used_mha, "#3d7a55"],
-      ]
-    : [
-        [t("js.arableFoodShort"), row.arable_food_mha, "#D68033"],
-        [t("js.pigPoultryFeedShort"), row.mono_feed_mha, "#A85A22"],
-        [t("js.aquaFeedShort"), row.aqua_feed_mha, "#085738"],
-        [t("js.fertilityLeysShort"), row.fertility_leys_mha, "#0F804C"],
-        [t("js.permCropsShort"), row.perm_crops_mha, "#014B33"],
-        [t("js.permGrassland"), row.perm_grass_used_mha, "#0F804C"],
-      ];
+  const parts = [
+    [t("js.farmlandShort"), row.farmland_mha, "#D68033"],
+    [t("js.halfWildShort"), row.half_wild_mha, "#6b8f3c"],
+    [t("js.strictNatureShort"), row.strict_nature_mha, "#085738"],
+  ];
   const total = parts.reduce((sum, part) => sum + Number(part[1] || 0), 0) || 1;
   host.innerHTML = `<div class="stack" role="img" aria-label="${esc(t("js.landSplit"))}">${parts.map((part) => `<span style="width:${(Number(part[1]) / total) * 100}%;background:${part[2]}" title="${esc(part[0])}"></span>`).join("")}</div>`
     + `<div class="legend">${parts.map((part) => `<span><i class="swatch" style="background:${part[2]}"></i>${esc(part[0])} ${num(part[1])}M ha</span>`).join("")}</div>`;
@@ -362,13 +391,13 @@ function renderSpecies() {
 function renderRegions() {
   const eu = state.data.euRegions.filter((r) => r.region_id === "EU27_TOTAL" || String(r.region_id).startsWith("R") || String(r.region_id).startsWith("ANNEX"));
   $("eu-region-table").innerHTML = table(
-    [{ label: t("js.id") }, { label: t("js.region") }, { label: t("js.uaaMha"), num: true }, { label: t("js.habitatMha"), num: true }, { label: t("js.productiveMha"), num: true }, { label: t("js.rewildingMha"), num: true }, { label: t("js.role") }],
-    eu.map((r) => [r.region_id, r.region_name, r.uaa_mha, r.habitat_10pct_mha, r.central_productive_mha, r.central_rewilding_mha, r.agronomic_role_and_constraints]),
+    [{ label: t("js.id") }, { label: t("js.region") }, { label: t("js.uaaMha"), num: true }, { label: t("js.farmlandMha"), num: true }, { label: t("js.halfWildMha"), num: true }, { label: t("js.totalNature"), num: true }, { label: t("js.role") }],
+    eu.map((r) => [r.region_id, r.region_name, r.uaa_mha, r.farmland_mha, r.half_wild_mha, r.strict_nature_mha, r.agronomic_role_and_constraints]),
   ) + `<p class="note">${esc(t("js.annexNote"))}</p>`;
   const us = state.data.usaRegions;
   $("us-region-table").innerHTML = table(
-    [{ label: t("js.id") }, { label: t("js.region") }, { label: t("js.uaaMha"), num: true }, { label: t("js.uaaMac"), num: true }, { label: t("js.habitatMha"), num: true }, { label: t("js.productiveMha"), num: true }, { label: t("js.surplusMha"), num: true }, { label: t("js.tomorrow") }],
-    us.map((r) => [r.region_id, r.region_name, r.uaa_mha, r.uaa_mac, r.habitat_10pct_mha, r.central_productive_mha, r.central_surplus_mha, r.regenerative_shift]),
+    [{ label: t("js.id") }, { label: t("js.region") }, { label: t("js.uaaMha"), num: true }, { label: t("js.farmlandMha"), num: true }, { label: t("js.halfWildMha"), num: true }, { label: t("js.totalNature"), num: true }, { label: t("js.tomorrow") }],
+    us.map((r) => [r.region_id, r.region_name, r.uaa_mha, r.farmland_mha, r.half_wild_mha, r.strict_nature_mha, r.regenerative_shift]),
   );
   $("ua-table").innerHTML = table(
     [{ label: t("js.metric") }, { label: t("js.value"), num: true }, { label: t("js.unit") }, { label: t("js.notes") }],
@@ -501,6 +530,7 @@ function renderPanel() {
       <p class="note">${esc(texasNote)}</p>
       <div class="pair"><div><strong>${esc(t("js.today"))}</strong><p>${esc(usaCopy(area.id, "today", area.todayText))}</p></div><div><strong>${esc(t("js.tomorrow"))}</strong><p>${esc(usaCopy(area.id, "tomorrow", area.tomorrowText))}</p></div></div>
       <p>${esc(t("js.usaFarmland", { ha: row.uaa_mha, ac: row.uaa_mac, hab: row.habitat_10pct_mha, prod: row.central_productive_mha, sur: row.central_surplus_mha }))}</p>
+      ${classBar(row)}
       <p class="note">${esc(row.current_crops)} ${esc(row.regenerative_shift)}</p>
       <p class="note">${esc(row.productivity_and_water_impact)}</p>
       <p class="note">${esc(t("js.blmNote"))}</p>`;
@@ -524,6 +554,7 @@ function renderPanel() {
     <div class="pair"><div><strong>${esc(t("js.today"))}</strong><p>${esc(todayText)}</p></div><div><strong>${esc(t("js.tomorrow"))}</strong><p>${esc(tomorrowText)}</p></div></div>
     ${area && area.note ? `<p class="note">${esc(area.id ? areaNote(area.id, area.note) : area.note)}</p>` : ""}
     <p>${esc(pyrenees ? t("js.pyreneesLand") : t("js.euFarmland", { ha: row.uaa_mha, hab: row.habitat_10pct_mha, prod: row.central_productive_mha, re: row.central_rewilding_mha }))}</p>
+    ${pyrenees || annex ? "" : classBar(row)}
     ${zone && !pyrenees ? `<p class="note">${esc(t("js.zoneTotalsNote", { region: row.region_name }))}</p>` : ""}
     ${annex ? "" : `<p class="note">${esc(t("js.grazedHabitatPanel"))}</p>`}
     ${pyrenees ? "" : `<p class="note">${esc(row.agronomic_role_and_constraints)}</p>`}
@@ -836,7 +867,7 @@ function renderUkraineCap() {
 }
 
 function renderDownloads() {
-  const files = FILES.filter((name) => state.region === "usa" ? name.startsWith("usa-") : name.startsWith("v2-"));
+  const files = FILES.filter((name) => name.startsWith("land-classes") || (state.region === "usa" ? name.startsWith("usa-") : name.startsWith("v2-")));
   $("downloads").innerHTML = files.map((name) => `<a href="/data/${name}" download>${name}</a>`).join("");
 }
 
@@ -868,6 +899,7 @@ function renderAll() {
   syncControls();
   renderKpis();
   renderScenarios();
+  renderLandClasses();
   renderMap();
   renderUkraineCap();
   renderDownloads();
@@ -907,6 +939,7 @@ async function load() {
     usaSpecies: raw["usa-species-feed-omega3.csv"],
     usaRegions: raw["usa-regions.csv"],
     usaBill: raw["usa-farm-bill-costs.csv"],
+    reforestation: raw["land-classes-reforestation.csv"],
   };
   renderDiet();
   renderSpecies();

@@ -1,16 +1,16 @@
-region_id,scope,region_name,uaa_mha,habitat_10pct_mha,central_productive_mha,central_rewilding_mha,agronomic_role_and_constraints
-R01,EU-27,Ireland,4.5,0.45,3.86,0.19,High-rain grass dairy/beef; 0.70M ha drained peatland & upland rewetting; Nitrates derogation phase-out post-2028
-R02,EU-27,"Netherlands, Belgium & Luxembourg",3.25,0.33,2.81,0.12,Exit hyper-intensive pig/poultry/dairy CAFOs; rewet drained peat polders; cut N runoff by >60%
-R03,EU-27,"France (Paris Basin, Brittany, Massif Central, South)",27.3,2.73,24.42,0.14,Breadbasket + pasture dairy/beef; Brittany exits pig/poultry CAFOs; high cereal & legume fertility-ley output
-R04,EU-27,Germany & Austria,19.2,1.92,17.03,0.25,Retire 1.5M ha biogas maize; rewet peatlands (Moorboden); convert monoculture spruce to mixed Dauerwald
-R05,EU-27,"Denmark & Baltic States (EE, LV, LT)",8.15,0.81,7.12,0.22,Denmark exits factory pork (30M pigs/yr) & implements green livestock tax; Baltic peatland & boreal wetland restoration
-R06,EU-27,Sweden & Finland,5.27,0.53,4.53,0.21,"Short growing season oats, rye, forage dairy; forest conversion from spruce/pine monocultures to mixed forestry"
-R07,EU-27,Poland & Czechia,18.0,1.8,16.08,0.12,"Core Central European grain, potato, rapeseed, apple & pasture-dairy belt; high organic conversion potential"
-R08,EU-27,Spain & Portugal (Iberia),27.8,2.78,24.64,0.38,"Dehesa/montado silvopasture, rain-fed olives/almonds, strict aquifer caps; grazed firebreaks on abandoned scrub"
-R09,EU-27,Italy,12.5,1.25,11.17,0.08,"Po Valley exits factory pig/dairy smog; Mediterranean olives, fruit, veg, durum wheat, sheep & alpine pasture"
-R10,EU-27,"Hungary, Slovakia, Slovenia & Croatia",10.1,1.01,9.04,0.05,"Pannonian Basin prime chernozem loams; high-yield organic cereals, legumes, pumpkin/sunflower & pasture livestock"
-R11,EU-27,Romania & Bulgaria,17.7,1.77,15.78,0.15,Europe's largest surviving biodiverse hay meadows & smallholder mosaics; massive soil-organic-matter upside
-R12,EU-27,"Greece, Cyprus & Malta",3.63,0.36,3.21,0.06,"Rain-fed olive groves, sheep/goat upland grazing, Mediterranean pulses & strict summer water metering"
-EU27_TOTAL,EU-27,EU-27 Total (Canonical),157.4,15.74,139.69,1.97,Canonical EU-27 Eurostat UAA (157.40M ha); cropland headroom +1.11M ha; zero grassland plowed; suckler herd 2.40M cows on grassland that cannot be cropped
-ANNEX_UK,Non-EU Annex (Net Importer),United Kingdom,16.8,1.68,13.6,1.52,"Net food importer (~6-7M ha grain/pulse/oil equiv from EU-27/Ukraine); domestic pasture, peatland & ELMS restoration funded nationally"
-ANNEX_CH_NO,Non-EU Annex (Net Importer),Switzerland & Norway,2.02,0.2,1.64,0.18,Alpine/fjord forage dairy & sheep; net cropland importer (~1M ha equiv); national agricultural budgets fund domestic pasture/habitat
+region_id,scope,region_name,uaa_mha,habitat_10pct_mha,central_productive_mha,central_rewilding_mha,agronomic_role_and_constraints,farmland_mha,half_wild_mha,strict_nature_mha,wood_pasture_2050_mha,open_grass_2050_mha
+R01,EU-27,Ireland,4.5,0.45,3.86,0.19,High-rain grass dairy/beef; 0.70M ha drained peatland & upland rewetting; Nitrates derogation phase-out post-2028,2.89,0.97,0.64,0.15,0.82
+R02,EU-27,"Netherlands, Belgium & Luxembourg",3.25,0.33,2.81,0.12,Exit hyper-intensive pig/poultry/dairy CAFOs; rewet drained peat polders; cut N runoff by >60%,2.46,0.34,0.45,0.05,0.29
+R03,EU-27,"France (Paris Basin, Brittany, Massif Central, South)",27.3,2.73,24.42,0.14,Breadbasket + pasture dairy/beef; Brittany exits pig/poultry CAFOs; high cereal & legume fertility-ley output,22.00,2.43,2.87,0.36,2.07
+R04,EU-27,Germany & Austria,19.2,1.92,17.03,0.25,Retire 1.5M ha biogas maize; rewet peatlands (Moorboden); convert monoculture spruce to mixed Dauerwald,15.48,1.55,2.17,0.23,1.32
+R05,EU-27,"Denmark & Baltic States (EE, LV, LT)",8.15,0.81,7.12,0.22,Denmark exits factory pork (30M pigs/yr) & implements green livestock tax; Baltic peatland & boreal wetland restoration,6.65,0.47,1.03,0.07,0.40
+R06,EU-27,Sweden & Finland,5.27,0.53,4.53,0.21,"Short growing season oats, rye, forage dairy; forest conversion from spruce/pine monocultures to mixed forestry",4.40,0.13,0.74,0.02,0.11
+R07,EU-27,Poland & Czechia,18.0,1.8,16.08,0.12,"Core Central European grain, potato, rapeseed, apple & pasture-dairy belt; high organic conversion potential",14.98,1.10,1.92,0.16,0.94
+R08,EU-27,Spain & Portugal (Iberia),27.8,2.78,24.64,0.38,"Dehesa/montado silvopasture, rain-fed olives/almonds, strict aquifer caps; grazed firebreaks on abandoned scrub",22.14,2.50,3.16,0.39,2.11
+R09,EU-27,Italy,12.5,1.25,11.17,0.08,"Po Valley exits factory pig/dairy smog; Mediterranean olives, fruit, veg, durum wheat, sheep & alpine pasture",10.35,0.82,1.33,0.12,0.70
+R10,EU-27,"Hungary, Slovakia, Slovenia & Croatia",10.1,1.01,9.04,0.05,"Pannonian Basin prime chernozem loams; high-yield organic cereals, legumes, pumpkin/sunflower & pasture livestock",8.50,0.54,1.06,0.08,0.46
+R11,EU-27,Romania & Bulgaria,17.7,1.77,15.78,0.15,Europe's largest surviving biodiverse hay meadows & smallholder mosaics; massive soil-organic-matter upside,15.48,0.30,1.92,0.04,0.26
+R12,EU-27,"Greece, Cyprus & Malta",3.63,0.36,3.21,0.06,"Rain-fed olive groves, sheep/goat upland grazing, Mediterranean pulses & strict summer water metering",2.80,0.41,0.42,0.06,0.35
+EU27_TOTAL,EU-27,EU-27 Total (Canonical),157.4,15.74,139.69,1.97,Canonical EU-27 Eurostat UAA (157.40M ha); cropland headroom +1.11M ha; zero grassland plowed; suckler herd 2.40M cows on grassland that cannot be cropped,128.13,11.56,17.71,1.73,9.83
+ANNEX_UK,Non-EU Annex (Net Importer),United Kingdom,16.8,1.68,13.6,1.52,"Net food importer (~6-7M ha grain/pulse/oil equiv from EU-27/Ukraine); domestic pasture, peatland & ELMS restoration funded nationally",,,,,
+ANNEX_CH_NO,Non-EU Annex (Net Importer),Switzerland & Norway,2.02,0.2,1.64,0.18,Alpine/fjord forage dairy & sheep; net cropland importer (~1M ha equiv); national agricultural budgets fund domestic pasture/habitat,,,,,

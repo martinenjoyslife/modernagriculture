@@ -12,6 +12,7 @@ Productive land,132.94,139.69,M ha,Cropland unchanged. Extra land is grassland k
 Rewilding land,8.72,1.97,M ha,Falls because less grassland is released from grazing.
 Nature land including habitat,24.46,17.71,M ha,Habitat reserve stays 15.74 M ha.
 "Enteric methane, suckler system estimate",145,250,kt CH4,"Tier 1 other-cattle factor 52 kg/head, times 2.0 head per suckler cow. Estimate, not a national inventory."
-Strict nature land,24.46,17.71,M ha,Habitat reserve 15.74 plus rewilding 1.97. Unchanged by the grazed-habitat overlap.
-Grazed habitat,0.00,11.56,M ha,"Annex I grassland habitat, EU-27 excluding Romania. Also counted as farmland. Not added to the 157.40 M ha land total."
-Habitat including grazed habitat,24.46,29.27,M ha,Strict nature land plus grazed habitat. The 11.56 M ha overlap is shown separately and is not a second land total.
+Strict nature land,24.46,17.71,M ha,Habitat reserve 15.74 plus rewilding 1.97. No grazing for food.
+Farmland,132.94,128.13,M ha,Central food land 139.69 minus half-wild land 11.56.
+Half-wild land,0.00,11.56,M ha,"Annex I grassland habitat, EU-27 excluding Romania. Grazed at low density. Counted once, outside farmland."
+Land total,157.40,157.40,M ha,Farmland 128.13 + half-wild land 11.56 + strict nature land 17.71.
