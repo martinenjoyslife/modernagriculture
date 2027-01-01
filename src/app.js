@@ -12,6 +12,7 @@ const FILES = [
   "v2-eurostat-regions.csv",
   "v2-eu-costs-and-cap.csv",
   "v2-ukraine-accession.csv",
+  "v2-cattle-balance.csv",
   "usa-diet-and-land.csv",
   "usa-scenarios-sensitivity.csv",
   "usa-species-feed-omega3.csv",
@@ -186,7 +187,7 @@ function renderKpis() {
   host.innerHTML = `
     <div class="kpi"><b>449.20M</b><span>${esc(t("js.peopleFedEu"))}</span></div>
     <div class="kpi"><b>${num(row.total_productive_mha)}M ha</b><span>${esc(t("js.productiveLand", { scenario: scenarioLabel(row.scenario_label) }))}</span></div>
-    <div class="kpi"><b>${signed(row.rewilding_mha)}M ha</b><span>${esc(t("js.surplusHabitat"))}</span></div>
+    <div class="kpi"><b>${num(row.strict_nature_mha)}M ha</b><span>${esc(t("js.strictNatureKpi", { grazed: num(row.grazed_habitat_mha), total: num(row.habitat_including_grazed_mha) }))}</span></div>
     <div class="kpi"><b>2,272.6</b><span>${esc(t("js.kcalProtein"))}</span></div>`;
 }
 
@@ -258,11 +259,17 @@ function renderScenarios() {
     line(t("js.totalCropland"), "total_cropland_mha"),
     line(t("js.croplandHeadroom"), "cropland_headroom_mha"),
     line(t("js.permGrassUsed"), "perm_grass_used_mha"),
+    line(t("js.permGrassFreed"), "perm_grass_freed_mha"),
+    line(t("js.sucklerCows"), "suckler_cows_m"),
+    line(t("js.sucklerBeef"), "suckler_beef_mt", 3),
+    line(t("js.forageBuffer"), "forage_buffer_pct", 0),
     line(t("js.totalProductive"), "total_productive_mha"),
     line(t("js.usableLand"), "usable_mha"),
     line(t("js.surplusDeficit"), "rewilding_mha"),
     line(t("js.habitatReserve"), "habitat_mha"),
-    line(t("js.totalNature"), "total_nature_mha"),
+    line(t("js.totalNature"), "strict_nature_mha"),
+    line(t("js.grazedHabitat"), "grazed_habitat_mha"),
+    line(t("js.habitatIncludingGrazed"), "habitat_including_grazed_mha"),
     line(t("js.dairyCows"), "dairy_cows_m"),
     line(t("js.forageDemand"), "forage_dm_demand_w_buffer_mt", 1),
   ]);
@@ -343,6 +350,13 @@ function renderSpecies() {
   const rows = (list, outputKey) => list.map((r) => [r.species, r[outputKey], r.basis, r.central_fcr_or_dm_ratio, r.forage_offset_pct, r.net_feed_or_dm_mt, r.arable_feed_or_grass_mha, r.target_n6_n3_ratio, r.biosecurity_and_nutrition_notes]);
   $("eu-species").innerHTML = table(headers, rows(state.data.euSpecies, "eu27_primary_output_mt"));
   $("us-species").innerHTML = table(headers, rows(state.data.usaSpecies, "us_primary_output_mt"));
+  const cattle = $("eu-cattle-balance");
+  if (cattle && state.data.euCattle) {
+    cattle.innerHTML = table(
+      [{ label: t("js.metric") }, { label: t("js.before"), num: true }, { label: t("js.after"), num: true }, { label: t("js.unit") }, { label: t("js.notes") }],
+      state.data.euCattle.map((r) => [r.metric, r.before, r.after, r.unit, r.notes]),
+    );
+  }
 }
 
 function renderRegions() {
@@ -504,12 +518,15 @@ function renderPanel() {
   const todayText = zone ? zoneCopy(state.selected, "today", zone.todayText) : euSystemText(regionId, "today", sys.todayText);
   const tomorrowText = zone ? zoneCopy(state.selected, "tomorrow", zone.tomorrowText) : euSystemText(regionId, "tomorrow", sys.tomorrowText);
   const title = area ? (area.id ? areaName(area.id, area.name) : area.name) : row.region_name;
+  const pyrenees = state.selected === "pyrenees";
   panel.innerHTML = `<button class="sheet-close" type="button" data-sheet-close>${esc(t("js.close"))}</button><h3>${esc(title)}</h3>
-    <p class="note">${esc(row.region_name)}. ${esc(t("js.centralScenario"))}${annex ? esc(t("js.annexPanel")) : esc(t("js.zonePanel"))}</p>
+    <p class="note">${esc(pyrenees ? t("js.pyreneesScope") : row.region_name)}. ${esc(t("js.centralScenario"))}${annex ? esc(t("js.annexPanel")) : esc(t("js.zonePanel"))}</p>
     <div class="pair"><div><strong>${esc(t("js.today"))}</strong><p>${esc(todayText)}</p></div><div><strong>${esc(t("js.tomorrow"))}</strong><p>${esc(tomorrowText)}</p></div></div>
     ${area && area.note ? `<p class="note">${esc(area.id ? areaNote(area.id, area.note) : area.note)}</p>` : ""}
-    <p>${esc(t("js.euFarmland", { ha: row.uaa_mha, hab: row.habitat_10pct_mha, prod: row.central_productive_mha, re: row.central_rewilding_mha }))}</p>
-    <p class="note">${esc(row.agronomic_role_and_constraints)}</p>
+    <p>${esc(pyrenees ? t("js.pyreneesLand") : t("js.euFarmland", { ha: row.uaa_mha, hab: row.habitat_10pct_mha, prod: row.central_productive_mha, re: row.central_rewilding_mha }))}</p>
+    ${zone && !pyrenees ? `<p class="note">${esc(t("js.zoneTotalsNote", { region: row.region_name }))}</p>` : ""}
+    ${annex ? "" : `<p class="note">${esc(t("js.grazedHabitatPanel"))}</p>`}
+    ${pyrenees ? "" : `<p class="note">${esc(row.agronomic_role_and_constraints)}</p>`}
     <p class="note">${esc(annex ? t("js.noPrice") : t("js.euCostChange"))}</p>`;
 }
 
@@ -884,6 +901,7 @@ async function load() {
     euRegions: raw["v2-eurostat-regions.csv"],
     euCap: raw["v2-eu-costs-and-cap.csv"],
     ukraine: raw["v2-ukraine-accession.csv"],
+    euCattle: raw["v2-cattle-balance.csv"],
     usaDiet: raw["usa-diet-and-land.csv"],
     usaScenarios: raw["usa-scenarios-sensitivity.csv"],
     usaSpecies: raw["usa-species-feed-omega3.csv"],
