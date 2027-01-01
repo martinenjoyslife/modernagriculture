@@ -260,6 +260,8 @@ caption { caption-side: top; text-align: left; padding: 0 0 8px; color: var(--mu
 .scope-disclaimer { margin: 0 0 16px; }
 .map-frame path[role="button"]:hover, .map-frame path[role="button"]:focus { stroke: var(--ink); stroke-width: 1.4; outline: none; }
 .map-frame path:focus, .map-frame path:focus-visible { outline: none; }
+.class-region { margin: 14px 0 18px; }
+.class-region .stack { margin-top: 6px; }
 .stack { display: flex; height: 18px; margin: 16px 0 8px; background: #eceae3; }
 .stack span { display: block; height: 18px; }
 details { margin: 12px 0 8px; }
