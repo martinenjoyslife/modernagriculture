@@ -107,6 +107,12 @@ close(num(ley.central_eu27_primary_mt_yr) + num(grass.central_eu27_primary_mt_yr
 close(num(central.perm_grass_used_mha) + num(central.perm_grass_freed_mha), 43.02, 0.02, "grassland cap");
 close(num(central.total_cropland_mha) + num(central.perm_grass_used_mha), num(central.total_productive_mha), 0.02, "productive land");
 close(num(central.usable_mha) - num(central.total_productive_mha), num(central.rewilding_mha), 0.02, "rewilding");
+close(num(central.strict_nature_mha), 17.71, 0.02, "strict nature land");
+close(num(central.grazed_habitat_mha), 11.56, 0.02, "grazed habitat");
+close(num(central.habitat_including_grazed_mha), 29.27, 0.02, "habitat including grazed habitat");
+close(num(central.total_productive_mha) + num(central.strict_nature_mha), 157.40, 0.02, "land total without double counting grazed habitat");
+if (num(central.grazed_habitat_mha) >= num(central.perm_grass_used_mha)) fail("grazed habitat must be smaller than all grazed grassland");
+close(115616 / 10000, 11.5616, 0.001, "Annex I grassland km2 to million ha");
 close(num(total.central_eu27_land_mha), num(central.total_productive_mha), 0.02, "diet land matches Central");
 
 const regionRows = regions.filter((row) => row.region_id.startsWith("R"));

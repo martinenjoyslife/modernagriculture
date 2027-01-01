@@ -187,7 +187,7 @@ function renderKpis() {
   host.innerHTML = `
     <div class="kpi"><b>449.20M</b><span>${esc(t("js.peopleFedEu"))}</span></div>
     <div class="kpi"><b>${num(row.total_productive_mha)}M ha</b><span>${esc(t("js.productiveLand", { scenario: scenarioLabel(row.scenario_label) }))}</span></div>
-    <div class="kpi"><b>${signed(row.rewilding_mha)}M ha</b><span>${esc(t("js.surplusHabitat"))}</span></div>
+    <div class="kpi"><b>${num(row.strict_nature_mha)}M ha</b><span>${esc(t("js.strictNatureKpi", { grazed: num(row.grazed_habitat_mha), total: num(row.habitat_including_grazed_mha) }))}</span></div>
     <div class="kpi"><b>2,272.6</b><span>${esc(t("js.kcalProtein"))}</span></div>`;
 }
 
@@ -267,7 +267,9 @@ function renderScenarios() {
     line(t("js.usableLand"), "usable_mha"),
     line(t("js.surplusDeficit"), "rewilding_mha"),
     line(t("js.habitatReserve"), "habitat_mha"),
-    line(t("js.totalNature"), "total_nature_mha"),
+    line(t("js.totalNature"), "strict_nature_mha"),
+    line(t("js.grazedHabitat"), "grazed_habitat_mha"),
+    line(t("js.habitatIncludingGrazed"), "habitat_including_grazed_mha"),
     line(t("js.dairyCows"), "dairy_cows_m"),
     line(t("js.forageDemand"), "forage_dm_demand_w_buffer_mt", 1),
   ]);
@@ -523,6 +525,7 @@ function renderPanel() {
     ${area && area.note ? `<p class="note">${esc(area.id ? areaNote(area.id, area.note) : area.note)}</p>` : ""}
     <p>${esc(pyrenees ? t("js.pyreneesLand") : t("js.euFarmland", { ha: row.uaa_mha, hab: row.habitat_10pct_mha, prod: row.central_productive_mha, re: row.central_rewilding_mha }))}</p>
     ${zone && !pyrenees ? `<p class="note">${esc(t("js.zoneTotalsNote", { region: row.region_name }))}</p>` : ""}
+    ${annex ? "" : `<p class="note">${esc(t("js.grazedHabitatPanel"))}</p>`}
     ${pyrenees ? "" : `<p class="note">${esc(row.agronomic_role_and_constraints)}</p>`}
     <p class="note">${esc(annex ? t("js.noPrice") : t("js.euCostChange"))}</p>`;
 }

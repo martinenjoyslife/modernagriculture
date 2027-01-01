@@ -671,6 +671,42 @@
       "project_references": [
         "Europe suckler herd"
       ]
+    },
+    {
+      "name": "Nature restoration impact assessment, grassland habitats",
+      "organization_or_author": "European Commission",
+      "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:52022SC0167",
+      "region": "Europe",
+      "category": "statistical_data_europe",
+      "what_it_covers": "SWD(2022) 167, using EEA figures from April 2021. Annex I grassland habitats cover 115,616 km2 in EU-27 excluding Romania, of which 49,041 km2 lie inside Natura 2000.",
+      "used_in_project": true,
+      "project_references": [
+        "Europe grazed habitat"
+      ]
+    },
+    {
+      "name": "Areas facing natural constraints factsheet",
+      "organization_or_author": "European Commission",
+      "url": "https://agriculture.ec.europa.eu/system/files/2023-12/factsheet-income-supprt-ancs_en.pdf",
+      "region": "Europe",
+      "category": "statistical_data_europe",
+      "what_it_covers": "Areas facing natural or other specific constraints cover about 58% of EU utilised agricultural area, including mountain areas.",
+      "used_in_project": true,
+      "project_references": [
+        "Europe grazed habitat"
+      ]
+    },
+    {
+      "name": "High Nature Value farmland",
+      "organization_or_author": "European Environment Agency",
+      "url": "https://www.eea.europa.eu/en/datahub/datahubitem-view/1bd26e8f-8ea0-45e0-b6bf-9ed2baff5d28",
+      "region": "Europe",
+      "category": "statistical_data_europe",
+      "what_it_covers": "EEA maps of high-nature-value farmland. Used to show that HNV farmland overlaps mountain and constrained grassland and is not added on top of the Annex I grassland figure.",
+      "used_in_project": true,
+      "project_references": [
+        "Europe grazed habitat"
+      ]
     }
   ],
   "statistical_data_usa": [
