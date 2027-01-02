@@ -707,6 +707,114 @@
       "project_references": [
         "Europe grazed habitat"
       ]
+    },
+    {
+      "name": "EU cattle population falls again in December 2025",
+      "organization_or_author": "AHDB, using Eurostat",
+      "url": "https://ahdb.org.uk/news/eu-cattle-population-falls-again-in-december-2025-as-breeding-herd-continues-to-shrink",
+      "region": "Europe",
+      "category": "statistical_data_europe",
+      "what_it_covers": "EU cattle herd in 2025: 71.58 million head, suckler herd 10.08 million cows, down 6.6% since 2015. France holds 3.63 million beef cows.",
+      "used_in_project": true,
+      "project_references": [
+        "Europe cattle herd"
+      ]
+    },
+    {
+      "name": "Bovins viande : un rebond inédit depuis dix ans",
+      "organization_or_author": "Agra, reporting Idele",
+      "url": "https://agra.fr/articles/bovins-viande-un-rebond-inedit-depuis-dix-ans",
+      "region": "Europe",
+      "category": "statistical_data_europe",
+      "what_it_covers": "French suckler herd at 3.359 million cows on 1 October 2026, up 1.3% on the year after a decade of decline. Dairy herd still falling.",
+      "used_in_project": true,
+      "project_references": [
+        "Europe cattle herd"
+      ]
+    },
+    {
+      "name": "Le rendement des prairies permanentes est le plus bas depuis 40 ans",
+      "organization_or_author": "La France Agricole, reporting Agreste",
+      "url": "https://www.lafranceagricole.fr/prairies-et-fourrages/article/907146/le-rendement-des-prairies-permanentes-est-le-plus-bas-depuis-40-ans",
+      "region": "Europe",
+      "category": "statistical_data_europe",
+      "what_it_covers": "Reports the Agreste finding that French permanent-pasture production in 2026 was the lowest in at least 40 years. The site uses the Agreste November bulletin for the 40% deficit on 20 November 2026.",
+      "used_in_project": true,
+      "project_references": [
+        "Europe forage reserve"
+      ]
+    },
+    {
+      "name": "Agreste ISOP, pousse de l'herbe au 20 novembre 2026",
+      "organization_or_author": "Agreste",
+      "url": "https://agreste.agriculture.gouv.fr/agreste-web/download/publication/publie/IraPra26154/2026-154inforapprairies.pdf",
+      "region": "Europe",
+      "category": "statistical_data_europe",
+      "what_it_covers": "At 20 November 2026, cumulative grass growth on French permanent pasture was 40% below the 1989-2018 reference, the lowest production in at least 40 years.",
+      "used_in_project": true,
+      "project_references": [
+        "Europe forage reserve"
+      ]
+    },
+    {
+      "name": "Recensement agricole 2020, âge des exploitants",
+      "organization_or_author": "Agreste",
+      "url": "https://agreste.agriculture.gouv.fr/agreste-web/download/publication/publie/Pri2210/Primeur%202022-10_RA_Age%20des%20exploitations.pdf",
+      "region": "Europe",
+      "category": "statistical_data_europe",
+      "what_it_covers": "496,365 farm heads in metropolitan France in 2020, average age 51.4, 43% aged 55 or over. Half of farms had at least one farmer aged 55 or over.",
+      "used_in_project": true,
+      "project_references": [
+        "Europe who will farm"
+      ]
+    },
+    {
+      "name": "MSA installations 2023",
+      "organization_or_author": "Mutualité sociale agricole",
+      "url": "https://statistiques.msa.fr/wp-content/uploads/2025/03/Info-Stat-installations-Edition-2025.pdf",
+      "region": "Europe",
+      "category": "statistical_data_europe",
+      "what_it_covers": "13,621 new farm heads in 2023. The replacement rate, counting all entries against exits, was 83.4% in the MSA chiffres utiles.",
+      "used_in_project": true,
+      "project_references": [
+        "Europe who will farm"
+      ]
+    },
+    {
+      "name": "Proposition de loi n° 1736, diagnostic de la santé des sols",
+      "organization_or_author": "Assemblée nationale",
+      "url": "https://www.assemblee-nationale.fr/dyn/16/dossiers/instaurer_diagnostic_sante_sol",
+      "region": "Europe",
+      "category": "statistical_data_europe",
+      "what_it_covers": "Bill tabled on 12 October 2023 to require a soil-health diagnosis on sale or lease of unbuilt agricultural, natural or forest land. Referred to committee, never adopted, lapsed on 9 June 2024.",
+      "used_in_project": true,
+      "project_references": [
+        "Europe who will farm"
+      ]
+    },
+    {
+      "name": "Directive (EU) 2025/2360, Soil Monitoring Law",
+      "organization_or_author": "European Union",
+      "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32025L2360",
+      "region": "Europe",
+      "category": "statistical_data_europe",
+      "what_it_covers": "Soil monitoring and resilience directive, in force since 16 December 2025. Member states must transpose it by 17 December 2028.",
+      "used_in_project": true,
+      "project_references": [
+        "Europe who will farm"
+      ]
+    },
+    {
+      "name": "Exportations françaises de broutards 2025",
+      "organization_or_author": "FranceAgriMer, in the Agreste 2025 cattle review",
+      "url": "https://agreste.agriculture.gouv.fr/agreste-web/download/publication/publie/BilanConj2025-annee-complete/Bilan_conjoncturel_2025_Complet_Bovins.pdf",
+      "region": "Europe",
+      "category": "statistical_data_europe",
+      "what_it_covers": "France exported 941,000 store cattle in 2025, of which 751,000 went to Italy.",
+      "used_in_project": true,
+      "project_references": [
+        "Europe cattle health"
+      ]
     }
   ],
   "statistical_data_usa": [
@@ -716,7 +824,7 @@
       "url": "https://www.nass.usda.gov/publications/agcensus/2022",
       "region": "USA",
       "category": "statistical_data_usa",
-      "what_it_covers": "Counts US farmland, cropland, pasture and livestock. Provides the starting land area for the US model.",
+      "what_it_covers": "Counts US farmland, cropland, pasture and livestock. Provides the starting land area for the US model. The 2022 census also reports an average producer age of 58.1 and 1.01 million beginning producers.",
       "used_in_project": true,
       "project_references": [
         "US S10"
@@ -1771,6 +1879,66 @@
       "used_in_project": true,
       "project_references": [
         "Europe spec"
+      ]
+    },
+    {
+      "name": "Jaime Elizondo, planned grazing and standing forage",
+      "organization_or_author": "Jaime Elizondo",
+      "url": "https://www.rwranching.com/",
+      "region": "Global",
+      "category": "regenerative_agronomy_practitioners",
+      "what_it_covers": "Practitioner account of planned grazing, high grass use and a standing forage reserve. His claim that mature standing grass builds stable soil carbon is reported as a practitioner claim, not as a model result.",
+      "used_in_project": true,
+      "project_references": [
+        "Europe winter grazing"
+      ]
+    },
+    {
+      "name": "Graeme Hand, grazing and recovery",
+      "organization_or_author": "Graeme Hand",
+      "url": "https://www.graemehand.com.au/",
+      "region": "Australia",
+      "category": "regenerative_agronomy_practitioners",
+      "what_it_covers": "Australian grazing advice built on high utilisation followed by full pasture recovery.",
+      "used_in_project": true,
+      "project_references": [
+        "Europe winter grazing"
+      ]
+    },
+    {
+      "name": "Stanley et al. 2018, AMP grazing and soil carbon",
+      "organization_or_author": "Stanley, Rowntree, Beede, DeLonge and Hamm",
+      "url": "https://doi.org/10.1016/j.agsy.2018.02.003",
+      "region": "USA",
+      "category": "regenerative_agronomy_practitioners",
+      "what_it_covers": "Michigan study reporting large soil-carbon gains under adaptive multi-paddock grazing. The rate is contested and is not used as a carbon credit in the model.",
+      "used_in_project": true,
+      "project_references": [
+        "Europe winter grazing"
+      ]
+    },
+    {
+      "name": "Grazed and confused?",
+      "organization_or_author": "Tara Garnett and colleagues, Food Climate Research Network",
+      "url": "https://www.tabledebates.org/publication/fcrn-gnc-report",
+      "region": "Global",
+      "category": "regenerative_agronomy_practitioners",
+      "what_it_covers": "2017 review finding that soil-carbon gains from grazing are limited, uneven and reversible, and do not offset livestock methane.",
+      "used_in_project": true,
+      "project_references": [
+        "Europe winter grazing"
+      ]
+    },
+    {
+      "name": "New Zealand Dairy Statistics 2024-25",
+      "organization_or_author": "DairyNZ and Livestock Improvement Corporation",
+      "url": "https://www.dairynz.co.nz/media/oglesqfm/nz-dairy-statistics-24-25.pdf",
+      "region": "New Zealand",
+      "category": "regenerative_agronomy_practitioners",
+      "what_it_covers": "1,580 herd-owning sharemilkers in 2024/25, down from 1,771 in 2023/24. Sharemilking remains a ladder into dairy farming, and a narrower one.",
+      "used_in_project": true,
+      "project_references": [
+        "Europe who will farm"
       ]
     }
   ],
